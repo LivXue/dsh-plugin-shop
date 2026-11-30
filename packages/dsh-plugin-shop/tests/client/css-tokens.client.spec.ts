@@ -1092,3 +1092,32 @@ describe('the icon tile (design 2026-10-23 §8.3)', () => {
     expect(header).toMatch(/padding:\s*10px 12px 2px/)
   })
 })
+
+describe('filled controls read their foreground from the foreground token', () => {
+  // `--dsw-alias-bg-base` is the page-surface token. A host that injects a
+  // wallpaper resolves it to a transparent value (dsh-go Android 1.4.1 does),
+  // and a foreground painted with it disappears into its fill. Issue #145:
+  // the install button rendered as a solid blue block with no label, and the
+  // on-state switch as an empty green pill. This is the only lane that can
+  // see it: jsdom composites no colours, so the component tests pass either
+  // way.
+  it('never paints text with the surface token', () => {
+    const offenders = everyRule(css)
+      .filter(rule => declarationsOf(rule.body).some(d => d.prop === 'color' && /--dsw-alias-bg-base/.test(d.value)))
+      .map(rule => rule.selector)
+    expect(offenders).toEqual([])
+  })
+
+  it('paints the install, confirm and refused labels with the foreground token', () => {
+    for (const selector of ['.installButton', '.confirmButton', '.refusedLabel']) {
+      expect(rules.get(selector) ?? '', `${selector} must paint its label with the foreground token`)
+        .toMatch(/color:\s*var\(--dsw-alias-label-primary-foreground\)/)
+    }
+  })
+
+  it('paints the on-state switch knob with the foreground token', () => {
+    const on = rules.get('.switchOn .switchKnob') ?? ''
+    expect(on).toMatch(/background:\s*var\(--dsw-alias-label-primary-foreground\)/)
+    expect(on, 'the page surface is transparent on a wallpaper host').not.toMatch(/--dsw-alias-bg-base/)
+  })
+})

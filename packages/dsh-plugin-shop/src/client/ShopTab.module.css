@@ -1718,10 +1718,15 @@
   cursor: pointer;
 }
 
+/* The label reads on the brand fill through the theme's foreground token.
+ * `bg-base` is the page-surface token: a host that injects a wallpaper
+ * resolves it to a transparent value (dsh-go Android 1.4.1), and a
+ * foreground painted with it disappears into the fill (issue #145). The
+ * stock themes resolve the two alike, so nothing moves on desktop. */
 .installButton {
   border-color: var(--dsw-alias-brand-primary);
   background: var(--dsw-alias-brand-primary);
-  color: var(--dsw-alias-bg-base);
+  color: var(--dsw-alias-label-primary-foreground);
 }
 
 /* Between the click and the host's answer. The flow ignores a repeat start for
@@ -1739,7 +1744,7 @@
 .confirmButton {
   border: 1px solid var(--dsw-alias-brand-primary);
   background: var(--dsw-alias-brand-primary);
-  color: var(--dsw-alias-bg-base);
+  color: var(--dsw-alias-label-primary-foreground);
 }
 
 .confirmButton:hover {
@@ -1777,15 +1782,19 @@
 
 /* The refused Install/Update button's replacement: the same box as the button
  * (the geometry rule above), filled solid red, not pressable. The fill is the
- * derived red rather than the raw token because text sits on it — bg-base on
- * `--shop-error` measures 5.31:1 light and 6.14:1 dark — and the raw error red
- * under bg-base text measures 4.498:1, the miss this whole family of fixes
- * exists for. Nothing here changes on hover: it is a statement, not a control,
- * so it keeps the default cursor and its colours. */
+ * derived red rather than the raw token because text sits on it - the
+ * foreground token on `--shop-error` measures 5.31:1 light and at least
+ * 6.14:1 dark - and the raw error red under it measures 4.498:1, the miss
+ * this whole family of fixes exists for. The foreground is
+ * `label-primary-foreground`, not `bg-base`: the stock themes resolve the two
+ * alike, but `bg-base` is the page surface and goes transparent on a host
+ * that injects a wallpaper (dsh-go Android 1.4.1), where this label read as
+ * an empty red box (issue #145). Nothing here changes on hover: it is a
+ * statement, not a control, so it keeps the default cursor and its colours. */
 .refusedLabel {
   border-color: var(--shop-error);
   background: var(--shop-error);
-  color: var(--dsw-alias-bg-base);
+  color: var(--dsw-alias-label-primary-foreground);
   white-space: nowrap;
 }
 
@@ -2216,9 +2225,13 @@
   transition: transform 120ms ease, background 120ms ease;
 }
 
+/* The on-state knob takes the foreground token, not `bg-base`: the latter is
+ * the page surface and goes transparent on a host that injects a wallpaper
+ * (dsh-go Android 1.4.1), which left the knob invisible on the green track
+ * (issue #145). */
 .switchOn .switchKnob {
   transform: translateX(14px);
-  background: var(--dsw-alias-bg-base);
+  background: var(--dsw-alias-label-primary-foreground);
 }
 
 .switch:focus-visible {
