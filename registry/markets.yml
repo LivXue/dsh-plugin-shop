@@ -199,6 +199,11 @@
   by: human
   reason: "Verified plugin marketplace for DeepSeek Harness: discover, inspect, install, and remove DSH plugins from the Web UI"
 
+- name: "@rainoffire/dsh-plugin-store"
+  market: true
+  by: llm
+  reason: "Judged a dsh plugin market from: Plugin Store tab for the DSH Plugins page: browses plugins discovered in the GitHub dsh-plugin topic, classified into the community catalog categories."
+
 - name: "@ruihuahe/dsh-plugin-marketplace"
   market: true
   by: human
@@ -399,6 +404,11 @@
   by: human
   reason: "全网最强 DeepSeek Harness 插件商场：全量收录 GitHub #dsh-plugin 生态插件，五维实用评分雷达图，智能搜索（AI 理解需求）、智能安装/更新/卸载（AI 装前审查+装后诊断）、一键批量更新、编辑精选与个性化推荐，自带 Skills 工具与 dsh-mall 技能，中"
 
+- name: "dsh-market-hub"
+  market: true
+  by: llm
+  reason: "Judged a dsh plugin market from: Aggregated plugin discovery for DeepSeek Harness: merges every configured plugin index into one deduplicated, cached list, and installs through a floating dock that never covers your workspace."
+
 - name: "dsh-market-plus"
   market: true
   by: human
@@ -504,6 +514,11 @@
   by: human
   reason: "7 repos publish this name; all are plugin markets. A loud GitHub plugin radar for DeepSeek Harness."
 
+- name: "dsh-plugin-market-deepseek"
+  market: false
+  by: llm
+  reason: "Judged NOT a dsh plugin market from: 非官方第三方 DSH 插件核验站：55 条真机装机核验，记录版本、风险点、隐私分级与替代品；提供可搜索的报错诊断器、DSH 市场索引（format 1）与可嵌入核验徽章。"
+
 - name: "dsh-plugin-market-entry"
   market: false
   by: llm
@@ -518,6 +533,11 @@
   market: false
   by: llm
   reason: "Judged NOT a dsh plugin market from: Market Intelligence Analysis Expert for DeepSeek Harness — CaSee (凯见) market/competition/customer intelligence retrieval with two-stage trusted sourcing and T-Score credibility grading."
+
+- name: "dsh-plugin-market-launch"
+  market: false
+  by: llm
+  reason: "Judged NOT a dsh plugin market from: DSH plugin: Read-only generator of market-submission material: summarizes plugin name, category, install command and evidence from session metadata."
 
 - name: "dsh-plugin-market-monorepo"
   market: true
