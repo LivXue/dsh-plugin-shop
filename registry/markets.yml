@@ -169,6 +169,11 @@
   by: llm
   reason: "Judged a dsh plugin market from: Adds the deepseekbase plugin market index to DeepSeek Harness: 4,367 DSH plugins with real sandbox install verdicts. Installs the Discover tab and points it at the index, so no manual configuration is needed."
 
+- name: "@local/dsh-plugin-market"
+  market: true
+  by: llm
+  reason: "Judged a dsh plugin market from: A sidebar plugin market for DeepSeek Harness: browse 7,557 DSH plugins and install, update, enable, or remove them in one click."
+
 - name: "@local/dsh-skill-market"
   market: false
   by: llm
@@ -384,6 +389,11 @@
   by: llm
   reason: "Judged NOT a dsh plugin market from: A game store for DeepSeek Harness: browse the catalog, read about a game, install, play, update and uninstall"
 
+- name: "dsh-github-market"
+  market: true
+  by: llm
+  reason: "Judged a dsh plugin market from: DSH 插件市场 · Plugin marketplace for DeepSeek Harness：在 Plugins 页面浏览 GitHub topic dsh-plugin，搜索、排序并一键安装插件。"
+
 - name: "dsh-invest-market"
   market: false
   by: llm
@@ -548,6 +558,11 @@
   market: true
   by: llm
   reason: "Judged a dsh plugin market from: A self-hosted, internal DSH plugin marketplace supporting plugin publishing, discovery, distribution, access control, and plugin recall/retrieval."
+
+- name: "dsh-plugin-market-sidebar"
+  market: true
+  by: llm
+  reason: "Judged a dsh plugin market from: 左侧栏插件市场：浏览插件索引、安装插件、管理索引源 / Plugin market in the left sidebar: browse plugin indexes, install bundles, and manage index sources"
 
 - name: "dsh-plugin-market-zh"
   market: true
@@ -773,6 +788,11 @@
   market: true
   by: human
   reason: "KPM'H 纪代插件市场（Hub）：侧边栏一键启动的独立全屏市场页，支持多源目录（GitHub/npm/awesome）、一键安装、已装管理与卸载、孤儿插件扫描、通用安全防线（审计/入口校验/运行时兼容/自动修补）。"
+
+- name: "mydsh-plugin-market"
+  market: true
+  by: llm
+  reason: "Judged a dsh plugin market from: MyDSH 非官方社区插件市场：4 万+ 插件候选、分类/AI 搜索、声明校验与安装/生命周期管理。"
 
 - name: "omnimux-market"
   market: false
