@@ -114,7 +114,8 @@
  *   its text 更多) and `openSettings` presses its `menuitem` 设置
  * - settings modal: `page.getByRole('dialog', { name: '设置' })`
  * - plugins section: `dialog.getByRole('button', { name: PLUGINS_SECTION })` —
- *   插件 on 0.1.5-rc.3, 内置插件 from 0.1.7-rc.2 on (see the constant)
+ *   插件 on 0.1.5-rc.3, 内置插件 from 0.1.7-rc.2, and 插件管理 from
+ *   0.2.3-alpha.3. The last opens the main Plugins page and closes Settings.
  * - shop page: `openShopPage` presses the sidebar row
  *   (`page.getByRole('button', { name: '插件商店', exact: true })`, glyph
  *   `[data-shop-glyph]`), its own row since 0.9.0, directly under dsh's
@@ -148,8 +149,11 @@
  * - restart gate: `[data-shop-restart-gate]`, which the §8 offer opens, its
  *   title the first paragraph and 取消 closing it again
  * - uninstall: `[data-shop-uninstall]`; done view `[data-shop-uninstall-done]`
- * - loader inventory: `openPluginList` (插件列表: a bare page from 0.1.7-rc.2
- *   on; on 0.1.5-rc.3 the second tab of a bar that opens on 插件配置), then
+ * - loader inventory from 0.2.3-alpha.3: read the `pluginInventory.list`
+ *   response requested by the main Plugins page. The page shows bundles,
+ *   while the response exposes each Loader entry's enablement and phase.
+ * - loader inventory on older harnesses: `openPluginList` (插件列表: a bare
+ *   page from 0.1.7-rc.2; on 0.1.5-rc.3 the second tab beside 插件配置), then
  *   `expandGlobalPlane` — the tab splits into 会话插件 (the selected agent
  *   preset's composition rows) and 全局插件 (the Loader entries), and the second
  *   is COLLAPSED whenever a preset roster exists. The `include:` prefix on the
@@ -380,6 +384,35 @@ async function closeSettings(app: Page): Promise<void> {
   await settings.waitFor({ state: 'hidden', timeout: 10_000 })
 }
 
+/** The Settings section on 0.2.3-alpha.3 opens the sidebar's Plugins page. */
+async function openManagedPluginsPage(app: Page, dialog: Locator): Promise<void> {
+  await dialog.getByRole('button', { name: '插件管理', exact: true }).click({ timeout: 15_000 })
+  await dialog.waitFor({ state: 'hidden', timeout: 15_000 })
+  await app.getByRole('button', { name: '插件', exact: true }).and(app.locator('[aria-current="page"]'))
+    .waitFor({ state: 'visible', timeout: 15_000 })
+}
+
+/** Read the real Loader snapshot from a fresh page's first visit to Plugins. */
+async function readManagedInventory(app: Page, dialog: Locator) {
+  const endpoint = new URL('/api/pluginInventory/list', app.url()).href
+  const [response] = await Promise.all([
+    app.waitForResponse(candidate => candidate.request().method() === 'POST' && candidate.url() === endpoint,
+      { timeout: 15_000 }),
+    openManagedPluginsPage(app, dialog),
+  ])
+  expect(response.ok(), `Plugin inventory HTTP status ${response.status()}`).toBe(true)
+  const { result } = await response.json() as {
+    result: { ok: false } | {
+      ok: true
+      value: { entries: Array<{ entryId: string; enabled: boolean; fiberPhase: string | null }> }
+    }
+  }
+  if (!result.ok) throw new Error("dsh's pluginInventory.list failed")
+  const { entries } = result.value
+  expect(entries.some(entry => entry.entryId.startsWith('include:'))).toBe(true)
+  return entries
+}
+
 /** Open 插件/内置插件 on its plugin list. Without the shop, 0.1.7-rc.2 and
  * later hold 插件列表 alone there and render its page with no tab bar;
  * 0.1.5-rc.3 also registers 插件配置, at order 0, so its bar opens on that
@@ -398,14 +431,7 @@ import { DEFAULT_ICON_DATA_URL } from '../../src/client/EntryIcon.tsx'
 import { startLocalRegistry, type LocalRegistry } from '../fixtures/local-registry.ts'
 import { welcomeNoticeVersion } from '../fixtures/onboarding.ts'
 
-/** The Settings section that renders `settings.plugins.tab`, where the shop
- * was a tab until 2026-10-15; since then it holds dsh's own tabs alone.
- * Harness 0.1.5-rc.3 labels it 插件; 0.1.7-rc.2 relabels the same section
- * 内置插件 (`dsh-client-ui-settings-plugins`, `nav`), because 插件 now names
- * the sidebar's own plugin-manager page. The slot is the same on each
- * harness, so the one anchored alternation keeps every call site valid on
- * all of them without matching anything else in the dialog. */
-const PLUGINS_SECTION = /^(?:插件|内置插件)$/
+const PLUGINS_SECTION = /^(?:插件|内置插件|插件管理)$/
 
 /**
  * Stop dsh and everything it spawned.
@@ -1460,29 +1486,29 @@ describe.skipIf(!hasDsh || !hasChromium)('web full flow', () => {
     return existsSync(file) ? readFileSync(file, 'utf8').split('\n').filter(line => line !== '') : []
   }
 
-  /**
-   * Require the Loader entry `entryId` live: listed in the loader inventory,
-   * tagged as enabled, and in the active phase. Written once for the two
-   * cases that read it, so both read liveness the same way.
-   *
-   * Read on a FRESH page, which opens Settings from nothing on either
-   * harness. 0.1.7-rc.2 keeps a Settings tab it has shown mounted (hidden,
-   * holding the snapshot it fetched when first shown), and while the shop
-   * was a tab beside 插件列表 (until 2026-10-15) the main page's dialog had
-   * shown the list before the install, so clicking back to it showed that
-   * stale snapshot. A fresh page does not depend on what the main page's
-   * dialog has shown.
-   */
-  const expectLiveInInventory = async (entryId: string): Promise<void> => {
+  /** Check a fresh Loader snapshot. Both the legacy Settings tab and the
+   * main Plugins page can keep the snapshot they last showed. */
+  const expectInventoryEntry = async (entryId: string, state: 'active' | 'absent'): Promise<void> => {
     const probe = await browser!.newPage({ locale: 'zh-CN', viewport: { width: 1680, height: 1000 } })
     try {
       await probe.goto(webUrl, { waitUntil: 'load' })
       await waitForFirstRun(probe, launchedDshVersion)
       await probe.waitForSelector('[class*="frame"]', { timeout: 30_000 })
       const inventory = await openSettings(probe, launchedDshVersion)
+      if (gte(launchedDshVersion, '0.2.3-alpha.3')) {
+        const entries = await readManagedInventory(probe, inventory)
+        const entry = entries.find(candidate => candidate.entryId === entryId)
+        if (state === 'absent') expect(entry, entryId).toBeUndefined()
+        else expect(entry, entryId).toMatchObject({ enabled: true, fiberPhase: 'active' })
+        return
+      }
       await openPluginList(inventory)
       await expandGlobalPlane(inventory)
       const liveEntry = inventory.locator(`[data-plugin-entry="${entryId}"]`)
+      if (state === 'absent') {
+        expect(await liveEntry.count(), entryId).toBe(0)
+        return
+      }
       await liveEntry.waitFor({ state: 'visible', timeout: 15_000 })
       const cardButton = liveEntry.getByRole('button', { name: /已启用/ })
       await cardButton.waitFor({ state: 'visible', timeout: 15_000 })
@@ -1976,7 +2002,7 @@ describe.skipIf(!hasDsh || !hasChromium)('web full flow', () => {
 
   it(
     'hot-mounts a simple-patch fixture: install done without a restart, the loader inventory lists it live, uninstall stops it immediately',
-    async () => {
+    async ({ onTestFinished }) => {
       expect(page).toBeDefined()
       const app = page!
 
@@ -1992,6 +2018,12 @@ describe.skipIf(!hasDsh || !hasChromium)('web full flow', () => {
       // 2026-10-16-shop-sidebar-page §5): the search text and the category
       // are kept, and the install, polled while no page showed it, has its
       // receipt waiting.
+      onTestFinished(async () => {
+        // The store persists these filters across navigation and test cases.
+        const shelf = await openShopPage(app)
+        await shelf.locator('input[type="search"]').fill('', { timeout: 5000 })
+        await shelf.locator('[data-shop-category-all]').click({ timeout: 5000 })
+      })
       await shop.locator('input[type="search"]').fill('e2e-live')
       // A derived entry, as every fixture is, reads as `other` (present.ts
       // `categoryKey`), so this category keeps the card on the shelf.
@@ -2039,7 +2071,7 @@ describe.skipIf(!hasDsh || !hasChromium)('web full flow', () => {
       // dsh composes the bundle itself, at the root of its plugin tree, so
       // the entry is the fixture's own row, beside the boot-composed ones.
       const liveId = managerPath ? 'include:e2e-live' : 'include:shop:mkt-e2e-live'
-      await expectLiveInInventory(liveId)
+      await expectInventoryEntry(liveId, 'active')
       await openShopPage(app)
       expect(await shop.locator('input[type="search"]').inputValue()).toBe('e2e-live')
       expect(await other.getAttribute('aria-pressed')).toBe('true')
@@ -2063,19 +2095,18 @@ describe.skipIf(!hasDsh || !hasChromium)('web full flow', () => {
           .toBe("via dsh's plugin manager: install dsh-shop-e2e-live@1.0.0")
       }
 
-      // Settings opens over the shop page, which stays mounted beneath it:
-      // Built-in plugins is read there, and Settings closes again. The
-      // in-place re-read itself (G-9) is the unit case in
-      // ShopTab.client.spec.tsx.
       const settings = await openSettings(app, launchedDshVersion)
-      await openPluginList(settings)
-      // What Built-in plugins holds without the shop (design §5.1, amended
-      // 2026-10-15), read on every leg: 0.1.7-rc.2 and later register
-      // 插件列表 alone and draw its page with no tab bar; 0.1.5-rc.3 also
-      // registers 插件配置, at order 0, so its bar keeps two tabs.
-      const pluginTabs = (await settings.getByRole('tab').allTextContents()).map(text => text.trim())
-      expect(pluginTabs).toEqual(gte(launchedDshVersion, '0.1.7-rc.2') ? [] : ['插件配置', '插件列表'])
-      await closeSettings(app)
+      if (gte(launchedDshVersion, '0.2.3-alpha.3')) {
+        await openManagedPluginsPage(app, settings)
+        await openShopPage(app)
+      } else {
+        // 0.1.5-rc.3 shows two tabs. Later legacy dialogs render 插件列表
+        // alone, with no tab bar. Closing either dialog reveals the shop.
+        await openPluginList(settings)
+        const pluginTabs = (await settings.getByRole('tab').allTextContents()).map(text => text.trim())
+        expect(pluginTabs).toEqual(gte(launchedDshVersion, '0.1.7-rc.2') ? [] : ['插件配置', '插件列表'])
+        await closeSettings(app)
+      }
       const card2 = shop.locator('[data-shop-entry="dsh-shop-e2e-live"]')
       await card2.waitFor({ state: 'visible', timeout: 15_000 })
       const uninstall = card2.locator('[data-shop-uninstall]')
@@ -2133,20 +2164,7 @@ describe.skipIf(!hasDsh || !hasChromium)('web full flow', () => {
       // is the only assertion that an uninstall did not report `restart`.
       expect(await card2.locator('[data-shop-restart], [data-shop-restart-disabled]').count()).toBe(0)
 
-      // The hot fiber is gone: a fresh settings mount takes a fresh inventory
-      // snapshot (the tab's list() runs per mount), which no longer lists the
-      // entry. What proves the snapshot rendered is `expandGlobalPlane`'s own
-      // postcondition, a visible card whose id carries the `include:` prefix,
-      // so the absence below is an absence and not an unrendered list.
-      const settings3 = await openSettings(app, launchedDshVersion)
-      await openPluginList(settings3)
-      await expandGlobalPlane(settings3)
-      expect(await settings3.locator(`[data-plugin-entry="${liveId}"]`).count()).toBe(0)
-      // The next case starts from an unfiltered shelf: the store kept this
-      // search and this category.
-      await closeSettings(app)
-      await shop.locator('input[type="search"]').fill('')
-      await shop.locator('[data-shop-category-all]').click()
+      await expectInventoryEntry(liveId, 'absent')
     },
     120_000,
   )
@@ -2159,7 +2177,9 @@ describe.skipIf(!hasDsh || !hasChromium)('web full flow', () => {
 
       const shop = await openShopPage(app)
       const card = shop.locator('[data-shop-entry="dsh-shop-e2e-config"]')
-      await card.waitFor({ state: 'visible', timeout: 15_000 })
+      // The taller alpha.3 shell can leave this content-visibility card
+      // outside the viewport after the previous case.
+      await card.scrollIntoViewIfNeeded({ timeout: 15_000 })
 
       // Install: the same one click and poll.
       await card.locator('[data-shop-install]').click()
@@ -2175,7 +2195,7 @@ describe.skipIf(!hasDsh || !hasChromium)('web full flow', () => {
         expect(await notice.textContent()).toContain('已安装并生效')
         // Both offers, for the reason the hot-mount case states.
         expect(await card.locator('[data-shop-restart], [data-shop-restart-disabled]').count()).toBe(0)
-        await expectLiveInInventory('include:e2e-config')
+        await expectInventoryEntry('include:e2e-config', 'active')
       } else {
         // The config-row patch is a valid bundle-layer patch the shop's hot
         // tree cannot replicate, so the install reports done with activation
@@ -2187,14 +2207,7 @@ describe.skipIf(!hasDsh || !hasChromium)('web full flow', () => {
         // host allows it on THIS platform; see `expectRestartOffer`.
         await expectRestartOffer(shop, card)
 
-        // Nothing is live: a fresh settings mount takes a fresh inventory
-        // snapshot, and the config fixture has no hot entry in it.
-        // `expandGlobalPlane`'s postcondition is again what separates that
-        // from a Loader plane that simply has not rendered.
-        const settings = await openSettings(app, launchedDshVersion)
-        await openPluginList(settings)
-        await expandGlobalPlane(settings)
-        expect(await settings.locator('[data-plugin-entry="include:shop:mkt-e2e-config"]').count()).toBe(0)
+        await expectInventoryEntry('include:shop:mkt-e2e-config', 'absent')
       }
     },
     120_000,
