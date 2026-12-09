@@ -144,6 +144,11 @@
   by: human
   reason: "恢恢量化 A-share quant data plugin over an MCP bridge. \"market\" is the STOCK market."
 
+- name: "@huaqiu/dsh-plugin-market"
+  market: true
+  by: llm
+  reason: "Judged a dsh plugin market from: Huaqiu Plugin Market for DSH: discover approved plugins, install their signed ZIPs locally, and share an installed plugin as a distributable artifact."
+
 - name: "@hydrogenoxide18/dsh-plugin-market"
   market: true
   by: human
@@ -293,6 +298,11 @@
   market: true
   by: llm
   reason: "Judged a dsh plugin market from: e宝工坊，简单易用的数字员工"
+
+- name: "dcode-community-market"
+  market: false
+  by: llm
+  reason: "Judged NOT a dsh plugin market from: DCode: a native desktop client for the DeepSeek Harness"
 
 - name: "deepseek-plugin-store"
   market: true
@@ -713,6 +723,11 @@
   market: false
   by: human
   reason: "存茶指南 — a guide to storing tea. \"store\" is the verb."
+
+- name: "dsh-tencent-meeting-market"
+  market: true
+  by: llm
+  reason: "Judged a dsh plugin market from: A curated DeepSeek Harness plugin index, maintained by ikevss. Adds a second source to Plugins → Discover."
 
 - name: "dsh-tui-market"
   market: true
