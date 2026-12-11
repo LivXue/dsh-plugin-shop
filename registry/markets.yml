@@ -129,6 +129,11 @@
   by: human
   reason: "Plugin market for DeepSeek Harness: browse npm, inspect details, install into the current profile"
 
+- name: "@filtmall/dsh-shop"
+  market: false
+  by: llm
+  reason: "Judged NOT a dsh plugin market from: Filtmall shopping inside DSH: one persistent right-sidebar page with internal product, cart, address, checkout, order and service views, plus conversation cards."
+
 - name: "@gausszhou/dsh-market"
   market: true
   by: llm
@@ -374,6 +379,11 @@
   by: human
   reason: "A safety-first plugin marketplace for the DeepSeek Harness web GUI: a curated community shortlist, and an install that starts with a security review"
 
+- name: "dsh-dianshu-market"
+  market: false
+  by: llm
+  reason: "Judged NOT a dsh plugin market from: DeepSeek Harness 插件：在会话与设置页里直接使用典枢数据平台（登录、搜索、下载解密、数据 API、本地分析）。DSH plugin for the Dianshu data marketplace."
+
 - name: "dsh-dify-marketplace"
   market: true
   by: llm
@@ -453,6 +463,11 @@
   market: true
   by: llm
   reason: "Judged a dsh plugin market from: MCP Marketplace toolkit for dsh - Model Context Protocol server directory. Name reserved; first release in development."
+
+- name: "dsh-mcp-store"
+  market: false
+  by: llm
+  reason: "Judged NOT a dsh plugin market from: MCP Store for DeepSeek Harness: a sidebar console to add, edit, enable, test, and reconnect MCP servers, browse the MCP tools each server provides, inspect every active plugin, and install MCP servers from the domestic open-source ModelScope MCP plaza plu"
 
 - name: "dsh-memory-store"
   market: false
