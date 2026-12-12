@@ -439,6 +439,11 @@
   by: llm
   reason: "Judged a dsh plugin market from: Aggregated plugin discovery for DeepSeek Harness: merges every configured plugin index into one deduplicated, cached list, and installs through a floating dock that never covers your workspace."
 
+- name: "dsh-market-panel"
+  market: true
+  by: llm
+  reason: "Judged a dsh plugin market from: DSH 侧栏插件市场：浏览 dsh-plugin.org 的社区插件目录，经官方插件管理器安装 / 启停 / 卸载 · Community plugin directory browser for DeepSeek Harness"
+
 - name: "dsh-market-plus"
   market: true
   by: human
