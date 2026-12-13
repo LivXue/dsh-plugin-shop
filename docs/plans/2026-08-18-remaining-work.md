@@ -273,6 +273,7 @@ These block a real launch, not the code.
     a 0.3.0-rc.1 leg on both platforms; 0.2.2-rc.5 stays because it is
     `latest`.
     [2026-12-13-dsh-030-rc1.md](../design/2026-12-13-dsh-030-rc1.md).
+    **Shipped as 0.9.6 on 2026-12-13** (npm `latest`, tag `v0.9.6`).
     No open item.
 
 ## P1 — the Host half (done 2026-08-25)
