@@ -353,6 +353,13 @@ stands, because strict semver admits a prerelease only on a comparator's
 own [major.minor.patch], 0.1.1 and 0.3.0 here. The minor-line move this check
 warns of is now 0.3.
 
+**Amended 2026-12-13.** The range moved to `>=0.1.1-rc.2 <0.4.0-0` when dsh
+0.3.0-rc.1 was measured (`2026-12-13-dsh-030-rc1.md`). The old upper bound
+refused it; the new one admits it under `includePrerelease`, and every strict
+verdict above stands, because strict semver admits a prerelease only on a
+comparator's own [major.minor.patch], 0.1.1 and 0.4.0 here. The minor-line
+move this check warns of is now 0.4.
+
 **Warn once, loudly; never throw.** One message per load naming each
 mismatch with its declared range and the version found. Refusing to load
 would cost the user the entire shop, which is worse than a degraded one,

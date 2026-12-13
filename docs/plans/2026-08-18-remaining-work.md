@@ -257,6 +257,23 @@ These block a real launch, not the code.
     450 tag-pinned entries resolve to commits at harvest.
     [2026-11-12-market-index-format-1.md](../design/2026-11-12-market-index-format-1.md).
     Open: the one question left in its §8.
+15. **dsh 0.3.0-rc.1 — 2026-12-13.** dsh 0.3.0-rc.1 is npm's `next` tag
+    (published 2026-12-12); `latest` is still 0.2.2-rc.5. This is the first
+    minor-line move since 0.2: the shop's harness peers widen from
+    `<0.3.0-0` to `<0.4.0-0`, because dsh 0.3.0-rc.1 refuses the old manifest
+    before a browser opens. Every host surface the shop reads moved
+    additively — `dsh-app-boot` 57→58, `dsh-official-bundles` 12→15,
+    `dsh-home-paths` 16→17, `dsh-plugin-manager` 6→7, `PluginManager` 40→42
+    members, none removed — and `PROFILE_TEMPLATES` gains `sdk-preset`.
+    0.3.0-alpha.1 also removed Settings' Plugin Manager entry and its Plugins
+    page reads `pluginManager.listPlugins` instead of `pluginInventory.list`,
+    which the e2e now follows; no shop source changed. The full suite is
+    green against rc.1: 57 files / 2031 tests, 0 skipped, including 12/12 e2e
+    and 3/3 real-install with `DSH_SHOP_EXPECT_DSH` set. The CI matrix gains
+    a 0.3.0-rc.1 leg on both platforms; 0.2.2-rc.5 stays because it is
+    `latest`.
+    [2026-12-13-dsh-030-rc1.md](../design/2026-12-13-dsh-030-rc1.md).
+    No open item.
 
 ## P1 — the Host half (done 2026-08-25)
 
