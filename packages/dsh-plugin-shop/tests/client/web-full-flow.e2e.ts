@@ -90,7 +90,7 @@
  * arms were asserted by nothing, and the divergence they now pin was found
  * as an opaque 10s timeout on a host behaving exactly as designed.
  *
- * Written against harnesses 0.1.5-rc.3, 0.1.7-rc.2, 0.2.0-rc.2, 0.2.1-rc.5 and 0.2.2-rc.5:
+ * Written against harnesses 0.1.5-rc.3, 0.1.7-rc.2, 0.2.0-rc.2, 0.2.1-rc.5, 0.2.2-rc.5 and 0.3.0-rc.1:
  * the versions `.github/workflows/plugin.yml` installs globally, one per leg of
  * its `dsh` matrix, and therefore the ones every selector below was measured
  * on. The two are held together mechanically: `repo-guards.test.ts` fails the
@@ -115,7 +115,9 @@
  * - settings modal: `page.getByRole('dialog', { name: '设置' })`
  * - plugins section: `dialog.getByRole('button', { name: PLUGINS_SECTION })` —
  *   插件 on 0.1.5-rc.3, 内置插件 from 0.1.7-rc.2, and 插件管理 from
- *   0.2.3-alpha.3. The last opens the main Plugins page and closes Settings.
+ *   0.2.3-alpha.3 (it opens the main Plugins page and closes Settings). From
+ *   0.3.0-alpha.1 dsh removes the section entirely: the sidebar's 插件 row is
+ *   the way into the Plugins page, and Settings asserts the absence.
  * - shop page: `openShopPage` presses the sidebar row
  *   (`page.getByRole('button', { name: '插件商店', exact: true })`, glyph
  *   `[data-shop-glyph]`), its own row since 0.9.0, directly under dsh's
@@ -152,6 +154,9 @@
  * - loader inventory from 0.2.3-alpha.3: read the `pluginInventory.list`
  *   response requested by the main Plugins page. The page shows bundles,
  *   while the response exposes each Loader entry's enablement and phase.
+ *   The page is reached through Settings' 插件管理 through 0.2.x and from the
+ *   sidebar's 插件 row at 0.3.0-alpha.1, which is where dsh removed that
+ *   Settings entry.
  * - loader inventory on older harnesses: `openPluginList` (插件列表: a bare
  *   page from 0.1.7-rc.2; on 0.1.5-rc.3 the second tab beside 插件配置), then
  *   `expandGlobalPlane` — the tab splits into 会话插件 (the selected agent
@@ -384,31 +389,48 @@ async function closeSettings(app: Page): Promise<void> {
   await settings.waitFor({ state: 'hidden', timeout: 10_000 })
 }
 
-/** The Settings section on 0.2.3-alpha.3 opens the sidebar's Plugins page. */
-async function openManagedPluginsPage(app: Page, dialog: Locator): Promise<void> {
-  await dialog.getByRole('button', { name: '插件管理', exact: true }).click({ timeout: 15_000 })
-  await dialog.waitFor({ state: 'hidden', timeout: 15_000 })
+/** The Settings section on 0.2.3-alpha.3 opens the sidebar's Plugins page.
+ * 0.3.0-alpha.1 removed that entry entirely (release notes: "remove the
+ * Plugin Manager entry from Settings"), leaving the sidebar row as the only
+ * way in, so the dialog is closed and the row pressed instead. */
+async function openManagedPluginsPage(app: Page, dialog: Locator, dshVersion: string): Promise<void> {
+  if (gte(dshVersion, '0.3.0-alpha.1')) {
+    await closeSettings(app)
+    await app.getByRole('button', { name: '插件', exact: true }).click({ timeout: 15_000 })
+  } else {
+    await dialog.getByRole('button', { name: '插件管理', exact: true }).click({ timeout: 15_000 })
+    await dialog.waitFor({ state: 'hidden', timeout: 15_000 })
+  }
   await app.getByRole('button', { name: '插件', exact: true }).and(app.locator('[aria-current="page"]'))
     .waitFor({ state: 'visible', timeout: 15_000 })
 }
 
-/** Read the real Loader snapshot from a fresh page's first visit to Plugins. */
-async function readManagedInventory(app: Page, dialog: Locator) {
-  const endpoint = new URL('/api/pluginInventory/list', app.url()).href
+/** Read the real Loader snapshot from a fresh page's first visit to Plugins.
+ * Through 0.2.x the page reads `pluginInventory.list`. From 0.3.0-alpha.1 it
+ * reads `pluginManager.listPlugins` (whose `PluginInfo` extends the inventory
+ * entry) and asks `pluginInventory.list` only when that read fails, so the
+ * older endpoint produces no response on a healthy harness. */
+async function readManagedInventory(app: Page, dialog: Locator, dshVersion: string) {
+  const endpoint = new URL(
+    gte(dshVersion, '0.3.0-alpha.1') ? '/api/pluginManager/listPlugins' : '/api/pluginInventory/list',
+    app.url(),
+  ).href
   const [response] = await Promise.all([
     app.waitForResponse(candidate => candidate.request().method() === 'POST' && candidate.url() === endpoint,
       { timeout: 15_000 }),
-    openManagedPluginsPage(app, dialog),
+    openManagedPluginsPage(app, dialog, dshVersion),
   ])
   expect(response.ok(), `Plugin inventory HTTP status ${response.status()}`).toBe(true)
   const { result } = await response.json() as {
     result: { ok: false } | {
       ok: true
       value: { entries: Array<{ entryId: string; enabled: boolean; fiberPhase: string | null }> }
+        | Array<{ entryId: string; enabled: boolean; fiberPhase: string | null }>
     }
   }
-  if (!result.ok) throw new Error("dsh's pluginInventory.list failed")
-  const { entries } = result.value
+  if (!result.ok) throw new Error("dsh's plugin inventory read failed")
+  const value = result.value
+  const entries = Array.isArray(value) ? value : value.entries
   expect(entries.some(entry => entry.entryId.startsWith('include:'))).toBe(true)
   return entries
 }
@@ -1496,7 +1518,7 @@ describe.skipIf(!hasDsh || !hasChromium)('web full flow', () => {
       await probe.waitForSelector('[class*="frame"]', { timeout: 30_000 })
       const inventory = await openSettings(probe, launchedDshVersion)
       if (gte(launchedDshVersion, '0.2.3-alpha.3')) {
-        const entries = await readManagedInventory(probe, inventory)
+        const entries = await readManagedInventory(probe, inventory, launchedDshVersion)
         const entry = entries.find(candidate => candidate.entryId === entryId)
         if (state === 'absent') expect(entry, entryId).toBeUndefined()
         else expect(entry, entryId).toMatchObject({ enabled: true, fiberPhase: 'active' })
@@ -1745,15 +1767,23 @@ describe.skipIf(!hasDsh || !hasChromium)('web full flow', () => {
         expect(await pluginsRow.count()).toBe(0)
       }
       // Settings has no shop section any more (design
-      // 2026-10-16-shop-sidebar-page §2).
+      // 2026-10-16-shop-sidebar-page §2). Through 0.2.2 it still holds dsh's
+      // own plugin section; 0.3.0-alpha.1 removed that entry too, leaving the
+      // sidebar row as the only management surface, so from there the absence
+      // is asserted instead of the presence.
       const settings = await openSettings(app, launchedDshVersion)
-      // Read once the dialog shows its plugins section, so each absence below
-      // is read off a drawn section list rather than an empty one.
-      await settings.getByRole('button', { name: PLUGINS_SECTION }).waitFor({ state: 'visible', timeout: 10_000 })
-      expect(await settings.getByRole('button', { name: '插件商店', exact: true }).count()).toBe(0)
-      // The nav's own labels as well, once they are shown to hold that section.
+      // Read once the nav has drawn a row, so an absence below is read off a
+      // drawn section list rather than an empty one.
+      await settings.locator('nav button').first().waitFor({ state: 'visible', timeout: 10_000 })
       const navLabels = (await settings.locator('nav button').allTextContents()).map(text => text.trim())
-      expect(navLabels.some(label => PLUGINS_SECTION.test(label)), JSON.stringify(navLabels)).toBe(true)
+      if (gte(launchedDshVersion, '0.3.0-alpha.1')) {
+        expect(await settings.getByRole('button', { name: PLUGINS_SECTION }).count()).toBe(0)
+        expect(navLabels.some(label => PLUGINS_SECTION.test(label)), JSON.stringify(navLabels)).toBe(false)
+      } else {
+        await settings.getByRole('button', { name: PLUGINS_SECTION }).waitFor({ state: 'visible', timeout: 10_000 })
+        expect(navLabels.some(label => PLUGINS_SECTION.test(label)), JSON.stringify(navLabels)).toBe(true)
+      }
+      expect(await settings.getByRole('button', { name: '插件商店', exact: true }).count()).toBe(0)
       expect(navLabels, JSON.stringify(navLabels)).not.toContain('插件商店')
       await closeSettings(app)
       const shop = await openShopPage(app)
@@ -2097,7 +2127,7 @@ describe.skipIf(!hasDsh || !hasChromium)('web full flow', () => {
 
       const settings = await openSettings(app, launchedDshVersion)
       if (gte(launchedDshVersion, '0.2.3-alpha.3')) {
-        await openManagedPluginsPage(app, settings)
+        await openManagedPluginsPage(app, settings, launchedDshVersion)
         await openShopPage(app)
       } else {
         // 0.1.5-rc.3 shows two tabs. Later legacy dialogs render 插件列表
