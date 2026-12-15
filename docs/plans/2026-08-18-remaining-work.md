@@ -274,6 +274,14 @@ These block a real launch, not the code.
     `latest`.
     [2026-12-13-dsh-030-rc1.md](../design/2026-12-13-dsh-030-rc1.md).
     **Shipped as 0.9.6 on 2026-12-13** (npm `latest`, tag `v0.9.6`).
+    **2026-12-15: the 0.3.0 leg now runs rc.2.** dsh 0.3.0-rc.2 is npm's
+    `latest` and `next` (published 2026-12-14). Its changes are the Computer
+    Use bundle move and a legacy-profile migration inside dsh; the
+    shop-facing surfaces hold, and the existing `<0.4.0-0` range admits it.
+    The full suite is green against rc.2: 57 files / 2031 tests, 0 skipped,
+    including 12/12 e2e and 3/3 real-install with
+    `DSH_SHOP_EXPECT_DSH=0.3.0-rc.2`.
+    [2026-12-15-dsh-030-rc2.md](../design/2026-12-15-dsh-030-rc2.md).
     No open item.
 
 ## P1 — the Host half (done 2026-08-25)
