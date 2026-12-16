@@ -729,6 +729,11 @@
   by: human
   reason: "DeepSeek Harness 插件商店：npm 权威源 + awesome 精选 + 自动雷达（550+ 插件、11 分类、运行级验证），官方 dsh plugin add/remove 一键安装卸载，dsh 原生 UI"
 
+- name: "dsh-store-arthur0724"
+  market: true
+  by: llm
+  reason: "Judged a dsh plugin market from: dsh-store-arthur0724 — App Store-inspired plugin storefront for DeepSeek Harness: Today, Top, Library, Search, README previews, full details, background installs, pre-install Git manifest checks, and automatic npm fallback."
+
 - name: "dsh-stream-market"
   market: true
   by: llm
@@ -818,6 +823,11 @@
   market: true
   by: llm
   reason: "Judged a dsh plugin market from: DeepSeek Harness 插件市场"
+
+- name: "impact-dsh-plugin-market"
+  market: false
+  by: llm
+  reason: "Judged NOT a dsh plugin market from: 英派插件市场 · 从 Gitee 添加和更新 DSH 技能"
 
 - name: "kidai-plugin-market-hub"
   market: true

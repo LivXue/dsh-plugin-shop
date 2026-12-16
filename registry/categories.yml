@@ -291,8 +291,6 @@
   category: ui
 - name: "@adamcjm/dsh-memo"
   category: integration
-- name: "@adamcjm/dsh-workspace-visibility"
-  category: ui
 - name: "@adaptiqai/deepseek-harness"
   category: provider
 - name: "@addozhang/dsh-discord"
@@ -1903,8 +1901,6 @@
   category: tool
 - name: "@cocop1l0t/dsh-resource-monitor"
   category: ui
-- name: "@codando/dsh-codando-monitor"
-  category: integration
 - name: "@code-new-bie/dsh-opendesign-go"
   category: provider
 - name: "@code4lala/dsh-plugin-workspace-path"
@@ -4333,6 +4329,8 @@
   category: provider
 - name: "@eliterncn/aegisharness-dsh"
   category: workflow
+- name: "@elixir03/dsh-remote-control"
+  category: tool
 - name: "@elsebit/dsh-ikuncode-usage"
   category: ui
 - name: "@elves-ai/dsh-web-search-firecrawl"
@@ -4701,6 +4699,8 @@
   category: tool
 - name: "@fqiang/dsh-local-memory"
   category: tool
+- name: "@fqiang/dsh-markitdown"
+  category: tool
 - name: "@francescoli/dsh-quota"
   category: tool
 - name: "@frederickimanuels/dsh-skill-forge"
@@ -4833,6 +4833,8 @@
   category: ui
 - name: "@garyliug/dsh-hardware-monitor"
   category: ui
+- name: "@gauss_world/dsh-plugin-kicad-guided-routing"
+  category: integration
 - name: "@gausszhou/dsh-market"
   category: ui
 - name: "@gausszhou/dsh-opencode-session-id"
@@ -4929,6 +4931,8 @@
   category: tool
 - name: "@gl070900/dsh-usage-meter"
   category: ui
+- name: "@glacier202612/dsh-drift-guard"
+  category: workflow
 - name: "@gluztm/dsh-guard"
   category: tool
 - name: "@gm-hz/agent-dag-workflow"
@@ -5051,6 +5055,8 @@
   category: workflow
 - name: "@gooftoken/dsh-actual-history"
   category: ui
+- name: "@gooftoken/dsh-codex"
+  category: workflow
 - name: "@gooftoken/dsh-gooftoken-plugin"
   category: integration
 - name: "@gooftoken/dsh-gooftoken-ui"
@@ -5121,6 +5127,16 @@
   category: theme
 - name: "@gulagala001/dsh-undo-plugin"
   category: tool
+- name: "@gundyagi/dsh-btw"
+  category: ui
+- name: "@gundyagi/dsh-codex-mode"
+  category: workflow
+- name: "@gundyagi/dsh-commandcode"
+  category: provider
+- name: "@gundyagi/dsh-session-delete"
+  category: ui
+- name: "@gundyagi/dsh-web-search-exa"
+  category: provider
 - name: "@guo-chsh/dsh-projects"
   category: ui
 - name: "@guojin-ai/dsh-plugin-guard"
@@ -5271,6 +5287,8 @@
   category: ui
 - name: "@hanphone/dsh-a2a"
   category: integration
+- name: "@hanpu5838/recallnest"
+  category: tool
 - name: "@hanxu131/dsh-autotitle"
   category: tool
 - name: "@hanxu131/dsh-notice"
@@ -5429,6 +5447,8 @@
   category: tool
 - name: "@hexiaowu/dsh-web-search-zai"
   category: provider
+- name: "@hexperus/dsh-modulo"
+  category: ui
 - name: "@heyvin/dsh-community-market-test"
   category: other
 - name: "@hfshfg/dsh-aigc"
@@ -5509,6 +5529,8 @@
   category: other
 - name: "@hongmaple0820/dsh-cicd"
   category: other
+- name: "@hongmaple0820/dsh-memloom"
+  category: tool
 - name: "@hongmaple0820/dsh-remote"
   category: other
 - name: "@hongmaple0820/dsh-sidebar-layout"
@@ -5517,6 +5539,8 @@
   category: other
 - name: "@hongmaple0820/dsh-wxmp"
   category: other
+- name: "@hongmaple0820/memloom"
+  category: tool
 - name: "@honlnk/dsh-input-assist"
   category: ui
 - name: "@honor-99/dsh-feishu-bridge"
@@ -5534,6 +5558,8 @@
 - name: "@hosisora_ling/dsh-amphoreus"
   category: integration
 - name: "@hotpot1993/dsh-pocket"
+  category: ui
+- name: "@howardwu20/dsh-gomoku"
   category: ui
 - name: "@howillmakeit/skills-dsh"
   category: tool
@@ -5767,6 +5793,8 @@
   category: ui
 - name: "@hust-open-atom-club/dsh-plugin-pwnhustcollege"
   category: integration
+- name: "@hustlecoding/pstack-dsh"
+  category: workflow
 - name: "@huxy/dsh-lan"
   category: tool
 - name: "@huxy/dsh-proxy"
@@ -5793,6 +5821,8 @@
   category: tool
 - name: "@hy-sde-org/dsh-memory"
   category: tool
+- name: "@hy-sde-org/dsh-orchestration-ledger"
+  category: workflow
 - name: "@hy-sde-org/dsh-pi-durable"
   category: provider
 - name: "@hy-sde-org/dsh-session-intelligence"
@@ -5847,6 +5877,8 @@
   category: ui
 - name: "@hzpeng/dsh-lens-rail"
   category: ui
+- name: "@hzs1/dsh-swarm"
+  category: workflow
 - name: "@iamroven/dsh-web-file-upload"
   category: ui
 - name: "@iamsuosi/dsh-ppt-studio"
@@ -5861,6 +5893,8 @@
   category: integration
 - name: "@iasiv5/dsh-obmc-web"
   category: integration
+- name: "@iasiv5/dsh-sidebar-pins"
+  category: ui
 - name: "@iasiv5/dsh-skills"
   category: tool
 - name: "@iasiv5/dsh-skins"
@@ -5910,6 +5944,8 @@
 - name: "@iggylove/dsh-sheets"
   category: tool
 - name: "@ignotuss/dsh-desktop-bridge"
+  category: tool
+- name: "@ihorleleka/wiki-kit"
   category: tool
 - name: "@ikauann/dsh-opentunnel"
   category: tool
@@ -7503,6 +7539,10 @@
   category: ui
 - name: "@lingfengmow/dsh-vault"
   category: tool
+- name: "@lingwindg/shell-kit"
+  category: tool
+- name: "@lingwindg/theme-switch"
+  category: theme
 - name: "@lingxinsuixing/dsh-agnes"
   category: integration
 - name: "@lininn/ds-bot"
@@ -7556,6 +7596,8 @@
 - name: "@lipisutra/dsh-lipi"
   category: tool
 - name: "@liren2272/dsh-mcp-manager-ui"
+  category: ui
+- name: "@lishuangxi/dsh-toolgate"
   category: ui
 - name: "@lisihao/dsh-solar-bench"
   category: tool
@@ -7639,6 +7681,8 @@
   category: tool
 - name: "@liuhange/dsh-city-data-classifier"
   category: tool
+- name: "@liuhange/dsh-clean"
+  category: tool
 - name: "@liuhange/dsh-client-deliverable-pipeline"
   category: workflow
 - name: "@liuhange/dsh-clinic-intake"
@@ -7685,10 +7729,14 @@
   category: tool
 - name: "@liuhange/dsh-design-audit-to-code"
   category: tool
+- name: "@liuhange/dsh-doctor"
+  category: tool
 - name: "@liuhange/dsh-dream-reflect-lite"
   category: workflow
 - name: "@liuhange/dsh-fin-aml-checker"
   category: tool
+- name: "@liuhange/dsh-first-run"
+  category: workflow
 - name: "@liuhange/dsh-generate-registration-docs"
   category: tool
 - name: "@liuhange/dsh-geo-data-quality-inspector"
@@ -7707,6 +7755,10 @@
   category: tool
 - name: "@liuhange/dsh-patient-education"
   category: tool
+- name: "@liuhange/dsh-permit"
+  category: tool
+- name: "@liuhange/dsh-pick"
+  category: other
 - name: "@liuhange/dsh-registration-precheck"
   category: tool
 - name: "@liuhange/dsh-research-data-provenance"
@@ -7795,11 +7847,29 @@
   category: ui
 - name: "@lixiangzhong/dsh-tunnel"
   category: integration
+- name: "@lixinyue1218/dsh-theme-four-gentlemen"
+  category: theme
 - name: "@lixklv/dsh-hello"
   category: ui
 - name: "@liyuera/dsh-orchestrator"
   category: workflow
 - name: "@liyuk/dsh-neonforge"
+  category: theme
+- name: "@liyuk/dsh-quota-router"
+  category: provider
+- name: "@liyuk/dsh-skin-chatlab"
+  category: theme
+- name: "@liyuk/dsh-skin-chatlab-core"
+  category: theme
+- name: "@liyuk/dsh-skin-dingtalk"
+  category: theme
+- name: "@liyuk/dsh-skin-feishu"
+  category: theme
+- name: "@liyuk/dsh-skin-slack"
+  category: theme
+- name: "@liyuk/dsh-skin-telegram"
+  category: theme
+- name: "@liyuk/dsh-skin-wecom"
   category: theme
 - name: "@lizhecome/dsh-flowchart"
   category: tool
@@ -7889,6 +7959,8 @@
   category: ui
 - name: "@local/anime-mascot"
   category: theme
+- name: "@local/answer-typography"
+  category: theme
 - name: "@local/apk-lab"
   category: ui
 - name: "@local/approval-alert"
@@ -7917,6 +7989,8 @@
   category: ui
 - name: "@local/background-image"
   category: theme
+- name: "@local/balance-badge"
+  category: ui
 - name: "@local/bandizip"
   category: tool
 - name: "@local/bearing-notes"
@@ -8033,6 +8107,8 @@
   category: ui
 - name: "@local/desktop-notify"
   category: ui
+- name: "@local/desktop-quit-guard"
+  category: ui
 - name: "@local/digikam-tools"
   category: integration
 - name: "@local/ding-chime"
@@ -8071,6 +8147,8 @@
   category: other
 - name: "@local/dsh-admin-mode"
   category: ui
+- name: "@local/dsh-aesthetic-profile"
+  category: tool
 - name: "@local/dsh-agent-browser"
   category: tool
 - name: "@local/dsh-agent-bus"
@@ -8149,6 +8227,8 @@
   category: other
 - name: "@local/dsh-balance"
   category: ui
+- name: "@local/dsh-balance-chip"
+  category: ui
 - name: "@local/dsh-balance-ledger"
   category: ui
 - name: "@local/dsh-balance-monitor"
@@ -8191,6 +8271,8 @@
   category: tool
 - name: "@local/dsh-breeze-voice"
   category: provider
+- name: "@local/dsh-brep"
+  category: tool
 - name: "@local/dsh-browser-mode"
   category: other
 - name: "@local/dsh-browser-use"
@@ -8234,6 +8316,8 @@
 - name: "@local/dsh-cds-mode"
   category: workflow
 - name: "@local/dsh-chat-find"
+  category: ui
+- name: "@local/dsh-chat-image-zoom"
   category: ui
 - name: "@local/dsh-chat-left-align"
   category: ui
@@ -8285,6 +8369,8 @@
   category: tool
 - name: "@local/dsh-code-toolkit"
   category: integration
+- name: "@local/dsh-code2video"
+  category: tool
 - name: "@local/dsh-codex-bridge"
   category: integration
 - name: "@local/dsh-codex-gui"
@@ -8367,6 +8453,8 @@
   category: workflow
 - name: "@local/dsh-ctf-preset"
   category: workflow
+- name: "@local/dsh-cua-glow"
+  category: ui
 - name: "@local/dsh-cultivation-chronicle"
   category: ui
 - name: "@local/dsh-custom-auto-review"
@@ -8471,6 +8559,8 @@
   category: ui
 - name: "@local/dsh-element-context"
   category: tool
+- name: "@local/dsh-endfield-theme"
+  category: theme
 - name: "@local/dsh-enhance"
   category: tool
 - name: "@local/dsh-enhanced-prompt"
@@ -8515,6 +8605,8 @@
   category: ui
 - name: "@local/dsh-file-to-chat"
   category: ui
+- name: "@local/dsh-fit"
+  category: tool
 - name: "@local/dsh-focuscapture"
   category: tool
 - name: "@local/dsh-font-settings"
@@ -8583,6 +8675,8 @@
   category: integration
 - name: "@local/dsh-hermes-skin"
   category: theme
+- name: "@local/dsh-hide-update-button"
+  category: ui
 - name: "@local/dsh-hindsight-board"
   category: integration
 - name: "@local/dsh-history-search"
@@ -8617,6 +8711,8 @@
   category: tool
 - name: "@local/dsh-infuse-companion"
   category: integration
+- name: "@local/dsh-inherit-guard"
+  category: tool
 - name: "@local/dsh-inline-cards"
   category: ui
 - name: "@local/dsh-inline-images"
@@ -8662,6 +8758,8 @@
 - name: "@local/dsh-latex"
   category: tool
 - name: "@local/dsh-latex-live-preview"
+  category: tool
+- name: "@local/dsh-lazy-plugins"
   category: tool
 - name: "@local/dsh-lean-preset"
   category: tool
@@ -8742,6 +8840,8 @@
 - name: "@local/dsh-mcp-switch"
   category: ui
 - name: "@local/dsh-mcu-debug"
+  category: tool
+- name: "@local/dsh-mech"
   category: tool
 - name: "@local/dsh-media"
   category: provider
@@ -8889,6 +8989,8 @@
   category: tool
 - name: "@local/dsh-parent-instructions"
   category: workflow
+- name: "@local/dsh-pdf-reader"
+  category: tool
 - name: "@local/dsh-peak-indicator"
   category: ui
 - name: "@local/dsh-peak-reminder"
@@ -8901,6 +9003,8 @@
   category: theme
 - name: "@local/dsh-performance-monitor"
   category: tool
+- name: "@local/dsh-permission-guard"
+  category: ui
 - name: "@local/dsh-permission-manager"
   category: ui
 - name: "@local/dsh-persona"
@@ -9045,6 +9149,8 @@
   category: tool
 - name: "@local/dsh-provider-usage"
   category: ui
+- name: "@local/dsh-ptc-creator"
+  category: tool
 - name: "@local/dsh-ptcc-mode"
   category: workflow
 - name: "@local/dsh-pubmed"
@@ -9115,6 +9221,8 @@
   category: tool
 - name: "@local/dsh-rightbar-exit-strip"
   category: ui
+- name: "@local/dsh-rigid"
+  category: tool
 - name: "@local/dsh-rtl"
   category: ui
 - name: "@local/dsh-rtl-bidi"
@@ -9269,12 +9377,16 @@
   category: ui
 - name: "@local/dsh-sketch"
   category: integration
+- name: "@local/dsh-skill-autotune"
+  category: workflow
 - name: "@local/dsh-skill-market"
   category: integration
 - name: "@local/dsh-skill-panel"
   category: ui
 - name: "@local/dsh-skill-picker"
   category: ui
+- name: "@local/dsh-skill-policy"
+  category: tool
 - name: "@local/dsh-skill-recommend"
   category: ui
 - name: "@local/dsh-skill-workspace"
@@ -9303,6 +9415,8 @@
   category: ui
 - name: "@local/dsh-ssh"
   category: tool
+- name: "@local/dsh-starry-bg"
+  category: theme
 - name: "@local/dsh-startup-skip"
   category: ui
 - name: "@local/dsh-startup-splash"
@@ -9455,8 +9569,6 @@
   category: other
 - name: "@local/dsh-tool-deepseek-balance"
   category: tool
-- name: "@local/dsh-tool-disclosure"
-  category: tool
 - name: "@local/dsh-tool-imagegen"
   category: tool
 - name: "@local/dsh-tool-pairing-guard"
@@ -9464,6 +9576,8 @@
 - name: "@local/dsh-tool-slice"
   category: workflow
 - name: "@local/dsh-toolcall-compat"
+  category: tool
+- name: "@local/dsh-topopt"
   category: tool
 - name: "@local/dsh-trae-vault"
   category: tool
@@ -9575,8 +9689,6 @@
   category: other
 - name: "@local/dsh-whale-computer"
   category: tool
-- name: "@local/dsh-whale-dialog"
-  category: ui
 - name: "@local/dsh-whale-pet"
   category: ui
 - name: "@local/dsh-whale-reader"
@@ -9585,6 +9697,8 @@
   category: tool
 - name: "@local/dsh-win-mingw"
   category: tool
+- name: "@local/dsh-windows-notify"
+  category: ui
 - name: "@local/dsh-work-team"
   category: workflow
 - name: "@local/dsh-workbench"
@@ -9616,6 +9730,8 @@
 - name: "@local/dsh-workspace-status"
   category: ui
 - name: "@local/dsh-workspace-status-board"
+  category: ui
+- name: "@local/dsh-workspace-view-tools"
   category: ui
 - name: "@local/dsh-wrongbook"
   category: tool
@@ -9789,6 +9905,8 @@
   category: ui
 - name: "@local/market-verdict"
   category: tool
+- name: "@local/mcp-hub-sandbox"
+  category: other
 - name: "@local/mcp-manager"
   category: tool
 - name: "@local/mermaid-chat"
@@ -10209,6 +10327,8 @@
   category: ui
 - name: "@longbowzz/dsh-codegraph"
   category: ui
+- name: "@longbowzz/dsh-task-voice"
+  category: provider
 - name: "@longjiaqiuu/dsh-plugins-ui"
   category: ui
 - name: "@longnb47/dsh-agent-gateway"
@@ -10687,8 +10807,6 @@
   category: ui
 - name: "@magica-chen/dsh-plugin-herdr"
   category: integration
-- name: "@magica-chen/dsh-plugin-kicad-guided-routing"
-  category: integration
 - name: "@magma27/dsh-calendar"
   category: ui
 - name: "@mailly/dsh"
@@ -10729,6 +10847,8 @@
   category: tool
 - name: "@manbaout-08/dsh-setting"
   category: ui
+- name: "@manbaout-08/dsh-virtual-desktop"
+  category: tool
 - name: "@mangoc/dsh-sub2api-sync"
   category: provider
 - name: "@maofuxing/mfx-ds-bot"
@@ -11267,6 +11387,8 @@
   category: ui
 - name: "@moonsand/dsh-ui-optimize"
   category: ui
+- name: "@mootingmozart/dsh-agent-company"
+  category: workflow
 - name: "@mophone/dsh-keepawake"
   category: tool
 - name: "@mophone/feynman-answer"
@@ -11577,6 +11699,8 @@
   category: tool
 - name: "@nergous/dsh-telegram-bridge"
   category: integration
+- name: "@netaudio/dsh-session-search"
+  category: ui
 - name: "@netcatty/dsh-guard"
   category: tool
 - name: "@netcatty/dsh-mcp"
@@ -11836,6 +11960,8 @@
 - name: "@omegalab/dsh-superagent"
   category: workflow
 - name: "@omicverse/dsh-omicos"
+  category: tool
+- name: "@omnireason/dsh"
   category: tool
 - name: "@omnisurge/dsh-subagent-devin"
   category: integration
@@ -12384,8 +12510,6 @@
 - name: "@quanzaiyu/dsh-creative-studio"
   category: provider
 - name: "@qubyyang/awesome-ios-sim"
-  category: tool
-- name: "@que2333/dsh-agent-features"
   category: tool
 - name: "@quekenao/dsh-auto-continue-community"
   category: workflow
@@ -13595,6 +13719,8 @@
   category: tool
 - name: "@steerloop/dsh-plugin"
   category: integration
+- name: "@stellane/harness-plugin"
+  category: integration
 - name: "@stellarie/dsh-session-bridge"
   category: integration
 - name: "@stellarytoucher/dsh-muse-code"
@@ -14059,8 +14185,6 @@
   category: provider
 - name: "@tianxiaohei6/dsh-smarthome"
   category: integration
-- name: "@tianxie2026/agnes-image-gen"
-  category: provider
 - name: "@tianxuan/dsh-mimo-proxy-panel"
   category: provider
 - name: "@tianyulinfeng1/dsh-plugin-deepseek-chat"
@@ -14112,6 +14236,8 @@
 - name: "@tmmk/media-runninghub"
   category: integration
 - name: "@tmmk/media-suite"
+  category: provider
+- name: "@tnj2026/dsh-plugin-vc"
   category: provider
 - name: "@tobewin/dsh-developer-workbench"
   category: tool
@@ -16187,6 +16313,8 @@
   category: ui
 - name: "@zhiqiangme/dsh-tavily-search"
   category: provider
+- name: "@zhishi3312/dsh-session-trash"
+  category: tool
 - name: "@zhiyu.pub/dsh-skill-router"
   category: tool
 - name: "@zhiyu.pub/dsh-token-bill"
@@ -16515,6 +16643,8 @@
   category: tool
 - name: "agent-aimail"
   category: integration
+- name: "agent-beat"
+  category: tool
 - name: "agent-body"
   category: other
 - name: "agent-bridge"
@@ -16767,6 +16897,8 @@
   category: tool
 - name: "avoid-ai-writing-cn"
   category: tool
+- name: "awesome-btw"
+  category: tool
 - name: "awesome-dsh"
   category: tool
 - name: "awesome-dsh-background-plugin"
@@ -16825,6 +16957,8 @@
   category: other
 - name: "better-dsh"
   category: provider
+- name: "better-dsh-compact"
+  category: tool
 - name: "better-dsh-pet"
   category: ui
 - name: "better-dsh-session-cleaner"
@@ -17054,6 +17188,8 @@
 - name: "cn-linebreak"
   category: tool
 - name: "cnki-batch-download"
+  category: integration
+- name: "cocos-to-playable"
   category: integration
 - name: "code-ownership-audit"
   category: tool
@@ -17599,6 +17735,8 @@
   category: ui
 - name: "dsa2a-im"
   category: integration
+- name: "dsbot-hive"
+  category: workflow
 - name: "dsbot-hub"
   category: integration
 - name: "dsbot-monitoring"
@@ -17655,6 +17793,8 @@
   category: ui
 - name: "dsh-3d-whale-pet"
   category: ui
+- name: "dsh-3dppt"
+  category: tool
 - name: "dsh-404-panic-lock"
   category: tool
 - name: "dsh-429-guard"
@@ -17760,6 +17900,8 @@
 - name: "dsh-abstract-index"
   category: other
 - name: "dsh-abyss"
+  category: theme
+- name: "dsh-abyssal-whale"
   category: theme
 - name: "dsh-ac-save"
   category: tool
@@ -18295,6 +18437,8 @@
   category: tool
 - name: "dsh-agent-preset-branch"
   category: tool
+- name: "dsh-agent-preset-claude"
+  category: other
 - name: "dsh-agent-preset-codex"
   category: tool
 - name: "dsh-agent-preset-coordinator"
@@ -18599,6 +18743,8 @@
   category: provider
 - name: "dsh-agy-safe"
   category: provider
+- name: "dsh-agy-skill-sync"
+  category: integration
 - name: "dsh-agy-staff"
   category: tool
 - name: "dsh-agy-swarm"
@@ -18767,8 +18913,6 @@
   category: tool
 - name: "dsh-ai-with-u"
   category: tool
-- name: "dsh-ai-work-pip"
-  category: ui
 - name: "dsh-ai-workbench"
   category: ui
 - name: "dsh-ai-worker"
@@ -19146,8 +19290,6 @@
 - name: "dsh-antigravity-boost"
   category: tool
 - name: "dsh-antigravity-bridge"
-  category: integration
-- name: "dsh-antigravity-compat"
   category: integration
 - name: "dsh-antigravity-direct"
   category: provider
@@ -19685,8 +19827,6 @@
   category: other
 - name: "dsh-argp"
   category: tool
-- name: "dsh-argus"
-  category: integration
 - name: "dsh-ariadne"
   category: workflow
 - name: "dsh-aris"
@@ -20853,6 +20993,8 @@
   category: ui
 - name: "dsh-ballute"
   category: tool
+- name: "dsh-bamboo"
+  category: integration
 - name: "dsh-banana-canvas"
   category: tool
 - name: "dsh-bandu"
@@ -21109,6 +21251,10 @@
   category: ui
 - name: "dsh-better-classifier"
   category: ui
+- name: "dsh-better-compaction-for-local"
+  category: tool
+- name: "dsh-better-conversation-turn-jump"
+  category: ui
 - name: "dsh-better-copilot"
   category: integration
 - name: "dsh-better-debug"
@@ -21158,6 +21304,8 @@
 - name: "dsh-better-quark-drive"
   category: integration
 - name: "dsh-better-quotes"
+  category: ui
+- name: "dsh-better-rail"
   category: ui
 - name: "dsh-better-reasoning-effort"
   category: other
@@ -21337,8 +21485,6 @@
   category: integration
 - name: "dsh-bili-eyes"
   category: integration
-- name: "dsh-bili-faship"
-  category: workflow
 - name: "dsh-bili-feed"
   category: integration
 - name: "dsh-bili-fish"
@@ -21346,6 +21492,8 @@
 - name: "dsh-bili-fishman"
   category: integration
 - name: "dsh-bili-gate"
+  category: integration
+- name: "dsh-bili-hot-digest"
   category: integration
 - name: "dsh-bili-humanism"
   category: integration
@@ -21384,6 +21532,8 @@
 - name: "dsh-bili-pond"
   category: integration
 - name: "dsh-bili-qq"
+  category: integration
+- name: "dsh-bili-recap"
   category: integration
 - name: "dsh-bili-reef"
   category: integration
@@ -21456,6 +21606,8 @@
 - name: "dsh-bilibili-subtitles"
   category: integration
 - name: "dsh-bilibili-summary"
+  category: integration
+- name: "dsh-bilibili-toolkit"
   category: integration
 - name: "dsh-bilibili-upload"
   category: integration
@@ -21697,6 +21849,8 @@
   category: tool
 - name: "dsh-bmp-memory"
   category: tool
+- name: "dsh-bnnqqbot"
+  category: integration
 - name: "dsh-board"
   category: ui
 - name: "dsh-board-bridge"
@@ -21737,6 +21891,8 @@
   category: tool
 - name: "dsh-book-tutor"
   category: workflow
+- name: "dsh-bookberth"
+  category: ui
 - name: "dsh-bookkeeping"
   category: tool
 - name: "dsh-bookmark"
@@ -21989,6 +22145,8 @@
   category: other
 - name: "dsh-brew-method"
   category: tool
+- name: "dsh-brewpage"
+  category: integration
 - name: "dsh-brewreel"
   category: tool
 - name: "dsh-brickplus"
@@ -22036,6 +22194,8 @@
 - name: "dsh-browser-annotation"
   category: tool
 - name: "dsh-browser-automation"
+  category: tool
+- name: "dsh-browser-bidi"
   category: tool
 - name: "dsh-browser-bookmarks"
   category: ui
@@ -22249,8 +22409,6 @@
   category: tool
 - name: "dsh-bundle-default-workspace"
   category: tool
-- name: "dsh-bundle-manager"
-  category: tool
 - name: "dsh-bundle-memory"
   category: tool
 - name: "dsh-bundle-presets"
@@ -22411,6 +22569,8 @@
   category: tool
 - name: "dsh-caibaoct"
   category: tool
+- name: "dsh-caileme"
+  category: integration
 - name: "dsh-cairo-city"
   category: tool
 - name: "dsh-cait"
@@ -22434,6 +22594,8 @@
 - name: "dsh-calendar-diary"
   category: ui
 - name: "dsh-calendar-dock"
+  category: ui
+- name: "dsh-calendar-lite"
   category: ui
 - name: "dsh-calendar-pro"
   category: tool
@@ -22475,6 +22637,8 @@
   category: tool
 - name: "dsh-camera-bridge"
   category: other
+- name: "dsh-camera-button"
+  category: ui
 - name: "dsh-cameroon"
   category: tool
 - name: "dsh-camp-food"
@@ -22504,6 +22668,8 @@
 - name: "dsh-candidate-pool"
   category: other
 - name: "dsh-candle-make"
+  category: tool
+- name: "dsh-cangjie"
   category: tool
 - name: "dsh-cangjie-highlight"
   category: ui
@@ -22617,6 +22783,8 @@
   category: other
 - name: "dsh-card-library"
   category: ui
+- name: "dsh-card-notify"
+  category: ui
 - name: "dsh-card-panel"
   category: ui
 - name: "dsh-card-studio"
@@ -22693,6 +22861,8 @@
   category: integration
 - name: "dsh-cc-auto-memory"
   category: tool
+- name: "dsh-cc-bridge"
+  category: provider
 - name: "dsh-cc-ecosystem"
   category: other
 - name: "dsh-cc-hooks"
@@ -22723,6 +22893,8 @@
   category: integration
 - name: "dsh-ccode"
   category: provider
+- name: "dsh-ccpg-scheme"
+  category: integration
 - name: "dsh-ccswitch-sync"
   category: integration
 - name: "dsh-ccx"
@@ -22771,6 +22943,8 @@
   category: other
 - name: "dsh-cetacea-preset"
   category: other
+- name: "dsh-cete"
+  category: workflow
 - name: "dsh-cf-access"
   category: integration
 - name: "dsh-cf-handoff"
@@ -22796,6 +22970,8 @@
 - name: "dsh-chain-shared"
   category: tool
 - name: "dsh-chain-toggle-all"
+  category: ui
+- name: "dsh-chamber"
   category: ui
 - name: "dsh-chang-kaishen"
   category: ui
@@ -24567,8 +24743,6 @@
   category: tool
 - name: "dsh-collab-dev"
   category: workflow
-- name: "dsh-collab-pair"
-  category: workflow
 - name: "dsh-collab-review"
   category: workflow
 - name: "dsh-collab-workbench"
@@ -25200,8 +25374,6 @@
 - name: "dsh-config-git-sync"
   category: tool
 - name: "dsh-config-guard"
-  category: tool
-- name: "dsh-config-importer"
   category: tool
 - name: "dsh-config-manager"
   category: tool
@@ -26103,8 +26275,6 @@
   category: ui
 - name: "dsh-cot-translation-custom"
   category: tool
-- name: "dsh-cot-translation-fast"
-  category: tool
 - name: "dsh-cot-translation-reader"
   category: ui
 - name: "dsh-cot-translator-plus"
@@ -26195,6 +26365,8 @@
   category: tool
 - name: "dsh-crate-web"
   category: ui
+- name: "dsh-crawl4ai"
+  category: integration
 - name: "dsh-crawshrimp-browser"
   category: tool
 - name: "dsh-crawshrimp-data"
@@ -26222,6 +26394,8 @@
 - name: "dsh-creator-mode-plus"
   category: workflow
 - name: "dsh-credential-hub"
+  category: tool
+- name: "dsh-credential-manager"
   category: tool
 - name: "dsh-credential-retirement-proof"
   category: other
@@ -26357,6 +26531,8 @@
   category: tool
 - name: "dsh-ctx-log"
   category: tool
+- name: "dsh-ctx-manager"
+  category: tool
 - name: "dsh-ctx-probe"
   category: tool
 - name: "dsh-ctx-trim"
@@ -26374,6 +26550,8 @@
 - name: "dsh-cu"
   category: tool
 - name: "dsh-cua"
+  category: tool
+- name: "dsh-cua-auto-allow"
   category: tool
 - name: "dsh-cua-drive"
   category: tool
@@ -26398,6 +26576,8 @@
 - name: "dsh-cubox"
   category: integration
 - name: "dsh-cuda"
+  category: tool
+- name: "dsh-cue"
   category: tool
 - name: "dsh-cue-bank"
   category: tool
@@ -26529,6 +26709,8 @@
   category: ui
 - name: "dsh-custom-model"
   category: provider
+- name: "dsh-custom-preset"
+  category: other
 - name: "dsh-custom-profile"
   category: ui
 - name: "dsh-custom-prompt"
@@ -26604,6 +26786,8 @@
 - name: "dsh-cx-learn"
   category: integration
 - name: "dsh-cxas"
+  category: tool
+- name: "dsh-cy-boot"
   category: tool
 - name: "dsh-cyb-zzhl-r"
   category: ui
@@ -26697,6 +26881,8 @@
   category: tool
 - name: "dsh-dafeiyu-voice-chat"
   category: provider
+- name: "dsh-dafeiyu-workspace"
+  category: workflow
 - name: "dsh-dag-orchestrator"
   category: workflow
 - name: "dsh-dageban"
@@ -26729,6 +26915,8 @@
   category: tool
 - name: "dsh-daily-fortune"
   category: ui
+- name: "dsh-daily-journal"
+  category: workflow
 - name: "dsh-daily-ledger"
   category: tool
 - name: "dsh-daily-life"
@@ -26737,6 +26925,8 @@
   category: ui
 - name: "dsh-daily-memory"
   category: tool
+- name: "dsh-daily-news"
+  category: workflow
 - name: "dsh-daily-plan"
   category: other
 - name: "dsh-daily-push"
@@ -26761,11 +26951,15 @@
   category: ui
 - name: "dsh-dailyboard"
   category: ui
+- name: "dsh-dailycycle"
+  category: workflow
 - name: "dsh-daiyi-aimy-skill"
   category: tool
 - name: "dsh-dajiangjun"
   category: tool
 - name: "dsh-damage-pulse"
+  category: ui
+- name: "dsh-damping"
   category: ui
 - name: "dsh-dance-basic"
   category: other
@@ -26835,6 +27029,8 @@
   category: tool
 - name: "dsh-data-structures"
   category: other
+- name: "dsh-data-twin"
+  category: tool
 - name: "dsh-data-use"
   category: tool
 - name: "dsh-data-visualization"
@@ -26879,6 +27075,8 @@
   category: tool
 - name: "dsh-daydream-break"
   category: tool
+- name: "dsh-daylens"
+  category: workflow
 - name: "dsh-db"
   category: provider
 - name: "dsh-db-browser"
@@ -26921,6 +27119,8 @@
   category: integration
 - name: "dsh-deadman"
   category: workflow
+- name: "dsh-deai-style"
+  category: tool
 - name: "dsh-death-forensics"
   category: tool
 - name: "dsh-debate-simulator"
@@ -26969,6 +27169,8 @@
   category: tool
 - name: "dsh-deck-touch"
   category: ui
+- name: "dsh-deckcraft"
+  category: other
 - name: "dsh-deckforge"
   category: tool
 - name: "dsh-deckseek"
@@ -27007,6 +27209,8 @@
   category: tool
 - name: "dsh-deep-insight"
   category: workflow
+- name: "dsh-deep-learning-studio"
+  category: tool
 - name: "dsh-deep-notebook"
   category: workflow
 - name: "dsh-deep-opencode"
@@ -27051,6 +27255,8 @@
   category: tool
 - name: "dsh-deepcompute"
   category: ui
+- name: "dsh-deeper-ptc"
+  category: workflow
 - name: "dsh-deephub-share"
   category: integration
 - name: "dsh-deepleet"
@@ -27313,6 +27519,8 @@
   category: tool
 - name: "dsh-del-chat"
   category: tool
+- name: "dsh-del-msg"
+  category: tool
 - name: "dsh-delay-tools"
   category: tool
 - name: "dsh-delegate-router"
@@ -27328,6 +27536,8 @@
 - name: "dsh-delete-archived"
   category: tool
 - name: "dsh-delete-archived-session"
+  category: tool
+- name: "dsh-delete-center"
   category: tool
 - name: "dsh-delete-chat"
   category: tool
@@ -27366,8 +27576,6 @@
 - name: "dsh-deliverables-toggle"
   category: ui
 - name: "dsh-delivery-box"
-  category: ui
-- name: "dsh-delivery-cards"
   category: ui
 - name: "dsh-delivery-kit"
   category: tool
@@ -30539,6 +30747,8 @@
   category: ui
 - name: "dsh-focus-overlay"
   category: ui
+- name: "dsh-focus-world"
+  category: tool
 - name: "dsh-fofatoto"
   category: provider
 - name: "dsh-fold"
@@ -30629,6 +30839,8 @@
   category: workflow
 - name: "dsh-folotoy-ai-passport"
   category: integration
+- name: "dsh-fons-mnemosyne"
+  category: provider
 - name: "dsh-font-adjust"
   category: theme
 - name: "dsh-font-customizer"
@@ -30685,6 +30897,8 @@
   category: workflow
 - name: "dsh-force-motion"
   category: ui
+- name: "dsh-force-square"
+  category: theme
 - name: "dsh-forcnfps"
   category: tool
 - name: "dsh-forecast-penalty"
@@ -30701,6 +30915,10 @@
   category: ui
 - name: "dsh-forge"
   category: tool
+- name: "dsh-forge-gitcode"
+  category: integration
+- name: "dsh-forge-gitea"
+  category: integration
 - name: "dsh-forge-gitlab"
   category: integration
 - name: "dsh-forge-pack"
@@ -30745,6 +30963,8 @@
   category: tool
 - name: "dsh-format-gate"
   category: tool
+- name: "dsh-formation-skill"
+  category: workflow
 - name: "dsh-formula-docx"
   category: tool
 - name: "dsh-formula-editor"
@@ -30823,6 +31043,10 @@
   category: other
 - name: "dsh-free-model"
   category: provider
+- name: "dsh-free-model-dots"
+  category: ui
+- name: "dsh-free-model-finder"
+  category: tool
 - name: "dsh-free-model-router"
   category: provider
 - name: "dsh-free-models-hub"
@@ -30862,6 +31086,8 @@
 - name: "dsh-freedomchat"
   category: ui
 - name: "dsh-freehand"
+  category: tool
+- name: "dsh-freehand-context"
   category: tool
 - name: "dsh-freellmapi"
   category: provider
@@ -30923,6 +31149,8 @@
   category: tool
 - name: "dsh-frpc"
   category: integration
+- name: "dsh-frugal"
+  category: tool
 - name: "dsh-frutiger-aero"
   category: theme
 - name: "dsh-frx-bg"
@@ -30946,6 +31174,8 @@
 - name: "dsh-fs-search-plus"
   category: tool
 - name: "dsh-fs-search-timeout"
+  category: tool
+- name: "dsh-fua-almighty-plugin"
   category: tool
 - name: "dsh-fuck"
   category: ui
@@ -31085,6 +31315,8 @@
   category: ui
 - name: "dsh-gacha-calendar-go"
   category: ui
+- name: "dsh-gacha-hub"
+  category: integration
 - name: "dsh-gadget"
   category: ui
 - name: "dsh-gadgets"
@@ -31125,6 +31357,8 @@
   category: other
 - name: "dsh-game-archive"
   category: tool
+- name: "dsh-game-asset-forge"
+  category: tool
 - name: "dsh-game-batto-neko"
   category: other
 - name: "dsh-game-center"
@@ -31139,6 +31373,8 @@
   category: ui
 - name: "dsh-game-forge"
   category: integration
+- name: "dsh-game-hand"
+  category: tool
 - name: "dsh-game-hud"
   category: ui
 - name: "dsh-game-magic"
@@ -31235,6 +31471,8 @@
   category: ui
 - name: "dsh-geek2api"
   category: provider
+- name: "dsh-geist-theme"
+  category: theme
 - name: "dsh-gemini-argon"
   category: provider
 - name: "dsh-gemini-cat-theme"
@@ -31391,6 +31629,8 @@
   category: tool
 - name: "dsh-get-session-status"
   category: integration
+- name: "dsh-get-token-url"
+  category: tool
 - name: "dsh-getnote"
   category: integration
 - name: "dsh-getyoutubetranscript"
@@ -31471,6 +31711,8 @@
   category: integration
 - name: "dsh-git-bash"
   category: tool
+- name: "dsh-git-board"
+  category: ui
 - name: "dsh-git-branch"
   category: ui
 - name: "dsh-git-branch-manage"
@@ -31853,12 +32095,16 @@
   category: tool
 - name: "dsh-global-persona"
   category: ui
+- name: "dsh-global-pinned-sessions"
+  category: ui
 - name: "dsh-global-preset"
   category: ui
 - name: "dsh-global-prompt"
   category: tool
 - name: "dsh-global-prompt-and-compress"
   category: tool
+- name: "dsh-global-proxy-router"
+  category: provider
 - name: "dsh-global-rules"
   category: ui
 - name: "dsh-global-rules-panel"
@@ -31945,6 +32191,8 @@
   category: tool
 - name: "dsh-go-mode"
   category: ui
+- name: "dsh-go-models-sync"
+  category: integration
 - name: "dsh-go-money-meter"
   category: ui
 - name: "dsh-go-notes"
@@ -32103,8 +32351,6 @@
   category: integration
 - name: "dsh-goofish-mcp"
   category: integration
-- name: "dsh-google-ai-ultra"
-  category: provider
 - name: "dsh-google-chrome-use"
   category: integration
 - name: "dsh-google-drive"
@@ -33155,8 +33401,6 @@
   category: ui
 - name: "dsh-hongkong-city"
   category: tool
-- name: "dsh-hook"
-  category: ui
 - name: "dsh-hooks"
   category: workflow
 - name: "dsh-hooks-adapter"
@@ -34611,8 +34855,6 @@
   category: tool
 - name: "dsh-jev-loop"
   category: tool
-- name: "dsh-jev-mcp"
-  category: tool
 - name: "dsh-jev-mode"
   category: tool
 - name: "dsh-jev-plugin"
@@ -35523,8 +35765,6 @@
   category: ui
 - name: "dsh-layout-memory"
   category: ui
-- name: "dsh-layout-studio"
-  category: ui
 - name: "dsh-layout-tools"
   category: ui
 - name: "dsh-layout-tweaks"
@@ -35817,8 +36057,6 @@
   category: ui
 - name: "dsh-lightvela"
   category: provider
-- name: "dsh-lightweight-context"
-  category: workflow
 - name: "dsh-lightweight-plugin-enhance"
   category: tool
 - name: "dsh-lightweight-wallpaper"
@@ -36287,8 +36525,6 @@
   category: provider
 - name: "dsh-llm-injection-filter"
   category: tool
-- name: "dsh-llm-instructions-shim"
-  category: provider
 - name: "dsh-llm-key-loop"
   category: provider
 - name: "dsh-llm-key-pool"
@@ -38107,8 +38343,6 @@
   category: tool
 - name: "dsh-memory-neurode"
   category: tool
-- name: "dsh-memory-nian"
-  category: tool
 - name: "dsh-memory-notes"
   category: tool
 - name: "dsh-memory-observer"
@@ -39453,8 +39687,6 @@
   category: ui
 - name: "dsh-modular-scale"
   category: tool
-- name: "dsh-moduleapi"
-  category: provider
 - name: "dsh-moe-clean"
   category: theme
 - name: "dsh-mojibake-interceptor"
@@ -39865,6 +40097,8 @@
   category: ui
 - name: "dsh-my-rules-plugin"
   category: tool
+- name: "dsh-my-schedule"
+  category: ui
 - name: "dsh-my-skill-library"
   category: ui
 - name: "dsh-my-workbench"
@@ -40225,6 +40459,8 @@
   category: ui
 - name: "dsh-next-festival"
   category: ui
+- name: "dsh-next-footer"
+  category: ui
 - name: "dsh-next-hint"
   category: ui
 - name: "dsh-next-input"
@@ -40311,6 +40547,12 @@
   category: tool
 - name: "dsh-niu-lai"
   category: other
+- name: "dsh-niu-shell"
+  category: tool
+- name: "dsh-niub"
+  category: tool
+- name: "dsh-niubash"
+  category: tool
 - name: "dsh-niubash-only"
   category: tool
 - name: "dsh-niubash-shell"
@@ -40464,6 +40706,8 @@
 - name: "dsh-notice-card"
   category: ui
 - name: "dsh-notice-center"
+  category: ui
+- name: "dsh-notice-helper"
   category: ui
 - name: "dsh-notice-hooks"
   category: workflow
@@ -40735,6 +40979,8 @@
   category: ui
 - name: "dsh-nuwa"
   category: tool
+- name: "dsh-nuwa-personas"
+  category: ui
 - name: "dsh-nvc"
   category: tool
 - name: "dsh-nvidia-models-panel"
@@ -40769,7 +41015,7 @@
   category: tool
 - name: "dsh-objective-router"
   category: workflow
-- name: "dsh-obscura-plugin"
+- name: "dsh-obs-screen"
   category: integration
 - name: "dsh-obscura-reader"
   category: tool
@@ -41009,6 +41255,10 @@
   category: theme
 - name: "dsh-oip-app-factory"
   category: workflow
+- name: "dsh-oip-communicate"
+  category: integration
+- name: "dsh-oip-orginone"
+  category: integration
 - name: "dsh-okf"
   category: tool
 - name: "dsh-okf-knowledge"
@@ -41063,6 +41313,8 @@
   category: integration
 - name: "dsh-omni-bridge"
   category: integration
+- name: "dsh-omni-browser"
+  category: tool
 - name: "dsh-omni-find"
   category: ui
 - name: "dsh-omni-launcher"
@@ -41117,6 +41369,8 @@
   category: ui
 - name: "dsh-one-pack"
   category: integration
+- name: "dsh-one-person-company"
+  category: workflow
 - name: "dsh-one-rep-max"
   category: tool
 - name: "dsh-onebot"
@@ -41170,6 +41424,8 @@
 - name: "dsh-onfail"
   category: integration
 - name: "dsh-onlineoutline"
+  category: ui
+- name: "dsh-only-chat"
   category: ui
 - name: "dsh-onto-space-panel"
   category: ui
@@ -41247,6 +41503,8 @@
   category: ui
 - name: "dsh-open-in-app-off"
   category: ui
+- name: "dsh-open-in-clion"
+  category: integration
 - name: "dsh-open-in-codebuddy"
   category: integration
 - name: "dsh-open-in-dsh"
@@ -41411,6 +41669,8 @@
   category: integration
 - name: "dsh-opencode-go-session-cost"
   category: integration
+- name: "dsh-opencode-go-status"
+  category: ui
 - name: "dsh-opencode-go-strip"
   category: ui
 - name: "dsh-opencode-go-sub"
@@ -41447,6 +41707,8 @@
   category: provider
 - name: "dsh-opencode-quota"
   category: ui
+- name: "dsh-opencode-quota-full"
+  category: ui
 - name: "dsh-opencode-quota-hud"
   category: ui
 - name: "dsh-opencode-quota-panel"
@@ -41463,6 +41725,8 @@
   category: integration
 - name: "dsh-opencode-session-header"
   category: tool
+- name: "dsh-opencode-slim"
+  category: workflow
 - name: "dsh-opencode-sounds"
   category: ui
 - name: "dsh-opencode-status"
@@ -41497,12 +41761,16 @@
   category: integration
 - name: "dsh-opencontext"
   category: integration
+- name: "dsh-opendesign"
+  category: integration
 - name: "dsh-opendesign-corouter"
   category: provider
 - name: "dsh-opendesign-go"
   category: provider
 - name: "dsh-opendesign-limit"
   category: ui
+- name: "dsh-opendesign-plus"
+  category: integration
 - name: "dsh-opendesign-quota-card"
   category: ui
 - name: "dsh-opendesign-runway"
@@ -41613,6 +41881,8 @@
   category: integration
 - name: "dsh-opg-usage"
   category: ui
+- name: "dsh-opper-balance"
+  category: ui
 - name: "dsh-ops"
   category: tool
 - name: "dsh-ops-console"
@@ -41629,13 +41899,19 @@
   category: tool
 - name: "dsh-ops-preset"
   category: tool
+- name: "dsh-ops-pure"
+  category: tool
 - name: "dsh-ops-runbook-check"
   category: workflow
+- name: "dsh-ops-surface"
+  category: tool
 - name: "dsh-ops-workbench"
   category: workflow
 - name: "dsh-ops-zx88"
   category: tool
 - name: "dsh-opticforge"
+  category: tool
+- name: "dsh-optics-bench"
   category: tool
 - name: "dsh-optimization-2027"
   category: other
@@ -41669,6 +41945,8 @@
   category: theme
 - name: "dsh-orca-terminal-status"
   category: tool
+- name: "dsh-orch-mode"
+  category: workflow
 - name: "dsh-orchestra"
   category: workflow
 - name: "dsh-orchestrator"
@@ -41815,6 +42093,8 @@
   category: tool
 - name: "dsh-overclock-preset"
   category: other
+- name: "dsh-overdrive-boot"
+  category: theme
 - name: "dsh-overdue-theme"
   category: theme
 - name: "dsh-overflow-fallback"
@@ -41837,6 +42117,8 @@
   category: tool
 - name: "dsh-owlrunkit"
   category: tool
+- name: "dsh-owned-skills"
+  category: ui
 - name: "dsh-ownsync"
   category: integration
 - name: "dsh-owui-chat2api"
@@ -42047,6 +42329,8 @@
   category: workflow
 - name: "dsh-paper-tools"
   category: tool
+- name: "dsh-paper-trans"
+  category: tool
 - name: "dsh-paper-translate"
   category: tool
 - name: "dsh-paper-translator"
@@ -42081,6 +42365,8 @@
   category: provider
 - name: "dsh-paperwriter"
   category: tool
+- name: "dsh-papilio-shadow"
+  category: tool
 - name: "dsh-pappers-hall"
   category: tool
 - name: "dsh-papua-guinea"
@@ -42101,6 +42387,8 @@
   category: workflow
 - name: "dsh-parallel-tools"
   category: tool
+- name: "dsh-parallel-workers"
+  category: workflow
 - name: "dsh-parallel-worktree"
   category: workflow
 - name: "dsh-param-repair"
@@ -42108,6 +42396,8 @@
 - name: "dsh-parchment-theme"
   category: theme
 - name: "dsh-pardofelis-widget"
+  category: ui
+- name: "dsh-parent-reference"
   category: ui
 - name: "dsh-paris-city"
   category: tool
@@ -42229,6 +42519,8 @@
   category: tool
 - name: "dsh-payroll-suggest"
   category: tool
+- name: "dsh-payslip-payroll-split-payslice"
+  category: tool
 - name: "dsh-pbr-material"
   category: tool
 - name: "dsh-pc-almanac"
@@ -42340,6 +42632,8 @@
 - name: "dsh-peak-hours"
   category: ui
 - name: "dsh-peak-hours-check"
+  category: ui
+- name: "dsh-peak-hours-timeline"
   category: ui
 - name: "dsh-peak-indicator"
   category: ui
@@ -42575,6 +42869,8 @@
   category: tool
 - name: "dsh-persistent-mode"
   category: workflow
+- name: "dsh-persistent-work"
+  category: tool
 - name: "dsh-persona"
   category: ui
 - name: "dsh-persona-anchor"
@@ -42609,6 +42905,8 @@
   category: integration
 - name: "dsh-persona-manager"
   category: ui
+- name: "dsh-persona-mem"
+  category: tool
 - name: "dsh-persona-memory"
   category: tool
 - name: "dsh-persona-memory-card"
@@ -42643,6 +42941,8 @@
   category: other
 - name: "dsh-persona-twin"
   category: tool
+- name: "dsh-persona5-v2"
+  category: theme
 - name: "dsh-personal-agent"
   category: integration
 - name: "dsh-personal-assistant"
@@ -42658,8 +42958,6 @@
 - name: "dsh-personal-settings"
   category: ui
 - name: "dsh-personal-skill-generator"
-  category: tool
-- name: "dsh-personal-system-rules"
   category: tool
 - name: "dsh-personal-todo"
   category: tool
@@ -42913,6 +43211,10 @@
   category: other
 - name: "dsh-philippines"
   category: other
+- name: "dsh-philosophical-annals"
+  category: tool
+- name: "dsh-philosophical-annals-preset"
+  category: other
 - name: "dsh-philosophy-terms"
   category: other
 - name: "dsh-phira-chart-ai"
@@ -42936,6 +43238,8 @@
 - name: "dsh-phone-cleanup"
   category: tool
 - name: "dsh-phone-control"
+  category: tool
+- name: "dsh-phone-draw"
   category: tool
 - name: "dsh-phone-drop"
   category: tool
@@ -42999,6 +43303,8 @@
   category: other
 - name: "dsh-physics-lab"
   category: ui
+- name: "dsh-pi-agent"
+  category: integration
 - name: "dsh-pi-agent-providers"
   category: provider
 - name: "dsh-pi-ai-compat"
@@ -43011,6 +43317,8 @@
   category: tool
 - name: "dsh-pi-bridge"
   category: integration
+- name: "dsh-pi-catalog-refresh"
+  category: provider
 - name: "dsh-pi-catalog-sync"
   category: provider
 - name: "dsh-pi-compatible"
@@ -43071,6 +43379,8 @@
   category: tool
 - name: "dsh-pijul"
   category: tool
+- name: "dsh-pikpak-drive"
+  category: integration
 - name: "dsh-piliaurora-wall"
   category: integration
 - name: "dsh-pilot"
@@ -43090,6 +43400,8 @@
 - name: "dsh-pin-session"
   category: tool
 - name: "dsh-pin-top"
+  category: ui
+- name: "dsh-pin-turn"
   category: ui
 - name: "dsh-pin-window"
   category: ui
@@ -43111,6 +43423,8 @@
   category: ui
 - name: "dsh-pinned-sessions"
   category: ui
+- name: "dsh-pinocchio"
+  category: tool
 - name: "dsh-pinpu"
   category: ui
 - name: "dsh-pins"
@@ -43210,6 +43524,8 @@
 - name: "dsh-pkg-atlas"
   category: tool
 - name: "dsh-pkg-info"
+  category: tool
+- name: "dsh-pkill-guard"
   category: tool
 - name: "dsh-pku-cluster"
   category: integration
@@ -43767,6 +44083,8 @@
   category: theme
 - name: "dsh-plugin-bulk-update"
   category: tool
+- name: "dsh-plugin-bulk-upgrade"
+  category: tool
 - name: "dsh-plugin-bulkpublish"
   category: integration
 - name: "dsh-plugin-burpsuite-mcp"
@@ -43897,6 +44215,8 @@
   category: tool
 - name: "dsh-plugin-codegraph"
   category: tool
+- name: "dsh-plugin-codegraph-index"
+  category: integration
 - name: "dsh-plugin-codegraph-project"
   category: integration
 - name: "dsh-plugin-codegraph-root"
@@ -43917,6 +44237,8 @@
   category: integration
 - name: "dsh-plugin-codex-link"
   category: integration
+- name: "dsh-plugin-codex-memory"
+  category: tool
 - name: "dsh-plugin-codex-mirror"
   category: integration
 - name: "dsh-plugin-codex-ui"
@@ -43939,6 +44261,8 @@
   category: ui
 - name: "dsh-plugin-command-deck"
   category: theme
+- name: "dsh-plugin-command-hider"
+  category: ui
 - name: "dsh-plugin-commands"
   category: tool
 - name: "dsh-plugin-community"
@@ -43997,6 +44321,8 @@
   category: tool
 - name: "dsh-plugin-context-studio"
   category: workflow
+- name: "dsh-plugin-context-tracer"
+  category: tool
 - name: "dsh-plugin-context-triage"
   category: tool
 - name: "dsh-plugin-context-trim"
@@ -44045,6 +44371,8 @@
   category: ui
 - name: "dsh-plugin-cost-tracker"
   category: tool
+- name: "dsh-plugin-cowork"
+  category: provider
 - name: "dsh-plugin-coyote"
   category: integration
 - name: "dsh-plugin-crafter"
@@ -44117,12 +44445,12 @@
   category: workflow
 - name: "dsh-plugin-deep-scan"
   category: integration
+- name: "dsh-plugin-deepdive"
+  category: tool
 - name: "dsh-plugin-deepeye"
   category: tool
 - name: "dsh-plugin-deepsearch"
   category: integration
-- name: "dsh-plugin-deepseek-balance"
-  category: ui
 - name: "dsh-plugin-deepseek-chat"
   category: ui
 - name: "dsh-plugin-deepseek-clock"
@@ -44237,6 +44565,8 @@
   category: tool
 - name: "dsh-plugin-doc-upload"
   category: ui
+- name: "dsh-plugin-doc-work"
+  category: tool
 - name: "dsh-plugin-dock"
   category: ui
 - name: "dsh-plugin-doctor"
@@ -44254,6 +44584,8 @@
 - name: "dsh-plugin-dracula-color-theme"
   category: theme
 - name: "dsh-plugin-drag-reference"
+  category: ui
+- name: "dsh-plugin-dragable"
   category: ui
 - name: "dsh-plugin-dreaming"
   category: workflow
@@ -44417,6 +44749,8 @@
   category: other
 - name: "dsh-plugin-foundry-preset"
   category: other
+- name: "dsh-plugin-four-seasons-train"
+  category: theme
 - name: "dsh-plugin-free-ai"
   category: provider
 - name: "dsh-plugin-free-model-advisor"
@@ -44473,6 +44807,8 @@
   category: tool
 - name: "dsh-plugin-git-commits"
   category: ui
+- name: "dsh-plugin-git-dev-kb"
+  category: tool
 - name: "dsh-plugin-git-graph"
   category: ui
 - name: "dsh-plugin-git-history"
@@ -44552,6 +44888,8 @@
 - name: "dsh-plugin-guide"
   category: tool
 - name: "dsh-plugin-guide-zh"
+  category: tool
+- name: "dsh-plugin-gzh-design"
   category: tool
 - name: "dsh-plugin-gzh-studio"
   category: workflow
@@ -44677,6 +45015,8 @@
   category: tool
 - name: "dsh-plugin-it-tools"
   category: tool
+- name: "dsh-plugin-jd-agent"
+  category: tool
 - name: "dsh-plugin-jev"
   category: tool
 - name: "dsh-plugin-jev-compaction"
@@ -44706,6 +45046,8 @@
 - name: "dsh-plugin-kanban"
   category: ui
 - name: "dsh-plugin-kannaka"
+  category: integration
+- name: "dsh-plugin-kasandbox"
   category: integration
 - name: "dsh-plugin-keeper"
   category: tool
@@ -44871,6 +45213,8 @@
   category: tool
 - name: "dsh-plugin-lx-music"
   category: integration
+- name: "dsh-plugin-lyrouter-media"
+  category: integration
 - name: "dsh-plugin-m10-erp"
   category: tool
 - name: "dsh-plugin-mac-notify"
@@ -44893,6 +45237,8 @@
   category: ui
 - name: "dsh-plugin-manager-companion"
   category: tool
+- name: "dsh-plugin-manager-enhancer"
+  category: ui
 - name: "dsh-plugin-manager-lite"
   category: ui
 - name: "dsh-plugin-manager-plus"
@@ -45004,8 +45350,6 @@
 - name: "dsh-plugin-message-board"
   category: ui
 - name: "dsh-plugin-message-edit"
-  category: ui
-- name: "dsh-plugin-message-edit-plus"
   category: ui
 - name: "dsh-plugin-message-history"
   category: ui
@@ -45777,8 +46121,6 @@
   category: tool
 - name: "dsh-plugin-seller-protocol"
   category: workflow
-- name: "dsh-plugin-semantic-memory"
-  category: tool
 - name: "dsh-plugin-send-image"
   category: tool
 - name: "dsh-plugin-sentinel"
@@ -48517,8 +48859,6 @@
   category: tool
 - name: "dsh-qq-tools"
   category: tool
-- name: "dsh-qq-video"
-  category: integration
 - name: "dsh-qq-voice"
   category: other
 - name: "dsh-qq-waifu"
@@ -49021,8 +49361,6 @@
   category: tool
 - name: "dsh-qwen-websearch"
   category: provider
-- name: "dsh-qwen38-local-qol"
-  category: tool
 - name: "dsh-qwen38-ninfer-compaction-fix"
   category: tool
 - name: "dsh-qwen4-effort"
@@ -50931,6 +51269,8 @@
   category: tool
 - name: "dsh-safe-plugin-manager"
   category: tool
+- name: "dsh-safe-plugin-updater"
+  category: tool
 - name: "dsh-safe-restart"
   category: tool
 - name: "dsh-safe-session-delete"
@@ -51009,6 +51349,10 @@
   category: other
 - name: "dsh-san-sheng-liu-bu"
   category: workflow
+- name: "dsh-sanctions"
+  category: tool
+- name: "dsh-sandai-video"
+  category: provider
 - name: "dsh-sandbox"
   category: tool
 - name: "dsh-sandbox-allowlist"
@@ -52139,7 +52483,11 @@
   category: ui
 - name: "dsh-session-fold"
   category: tool
+- name: "dsh-session-folder-symlink"
+  category: tool
 - name: "dsh-session-folders"
+  category: ui
+- name: "dsh-session-forest"
   category: ui
 - name: "dsh-session-fork-pr"
   category: ui
@@ -52157,6 +52505,8 @@
   category: tool
 - name: "dsh-session-gallery"
   category: ui
+- name: "dsh-session-gateway"
+  category: integration
 - name: "dsh-session-git"
   category: tool
 - name: "dsh-session-graph"
@@ -52319,6 +52669,8 @@
   category: tool
 - name: "dsh-session-manager-delete"
   category: tool
+- name: "dsh-session-manager-enhanced"
+  category: ui
 - name: "dsh-session-manager-plus"
   category: ui
 - name: "dsh-session-map"
@@ -52473,6 +52825,8 @@
   category: tool
 - name: "dsh-session-purge"
   category: tool
+- name: "dsh-session-purge-jh0oo"
+  category: ui
 - name: "dsh-session-purger"
   category: tool
 - name: "dsh-session-push"
@@ -52545,6 +52899,8 @@
   category: tool
 - name: "dsh-session-requirement"
   category: tool
+- name: "dsh-session-rescan"
+  category: tool
 - name: "dsh-session-rescue"
   category: workflow
 - name: "dsh-session-residue-cleanup"
@@ -52584,6 +52940,8 @@
 - name: "dsh-session-scratch"
   category: tool
 - name: "dsh-session-scrub"
+  category: tool
+- name: "dsh-session-scrub-rc2"
   category: tool
 - name: "dsh-session-search"
   category: tool
@@ -52646,6 +53004,8 @@
 - name: "dsh-session-stitch"
   category: tool
 - name: "dsh-session-strip"
+  category: ui
+- name: "dsh-session-studio"
   category: ui
 - name: "dsh-session-suite"
   category: workflow
@@ -52797,6 +53157,8 @@
   category: ui
 - name: "dsh-session-webhook"
   category: provider
+- name: "dsh-session-work-title"
+  category: ui
 - name: "dsh-session-workbench"
   category: tool
 - name: "dsh-session-workspace"
@@ -52887,8 +53249,6 @@
   category: tool
 - name: "dsh-settings-tidy"
   category: ui
-- name: "dsh-settings-ui"
-  category: ui
 - name: "dsh-settlement-docs"
   category: workflow
 - name: "dsh-seven-appearance"
@@ -52919,6 +53279,8 @@
   category: tool
 - name: "dsh-shanghaitech-genai"
   category: provider
+- name: "dsh-shangwuxing"
+  category: integration
 - name: "dsh-shanhai-kanban"
   category: workflow
 - name: "dsh-shanhai-pet"
@@ -53093,6 +53455,8 @@
   category: tool
 - name: "dsh-shop-translate"
   category: tool
+- name: "dsh-shore"
+  category: ui
 - name: "dsh-shorekeeper"
   category: ui
 - name: "dsh-shorekeeper-widget"
@@ -53152,6 +53516,8 @@
 - name: "dsh-showme-html"
   category: ui
 - name: "dsh-showreel"
+  category: tool
+- name: "dsh-showshowwei"
   category: tool
 - name: "dsh-shredder"
   category: ui
@@ -53331,6 +53697,8 @@
   category: ui
 - name: "dsh-sidebar-fold-zxp"
   category: ui
+- name: "dsh-sidebar-folders"
+  category: ui
 - name: "dsh-sidebar-footer-fold"
   category: ui
 - name: "dsh-sidebar-footer-rows"
@@ -53414,6 +53782,8 @@
 - name: "dsh-sidebar-pet"
   category: ui
 - name: "dsh-sidebar-pin"
+  category: ui
+- name: "dsh-sidebar-pin-persist"
   category: ui
 - name: "dsh-sidebar-pins"
   category: ui
@@ -53575,6 +53945,8 @@
   category: theme
 - name: "dsh-silence"
   category: workflow
+- name: "dsh-silent-capture"
+  category: tool
 - name: "dsh-silent-completion-guard"
   category: tool
 - name: "dsh-silent-pwsh"
@@ -53671,6 +54043,8 @@
   category: other
 - name: "dsh-sip-protocol"
   category: tool
+- name: "dsh-siqqis-pet"
+  category: integration
 - name: "dsh-siri"
   category: integration
 - name: "dsh-siri-bridge"
@@ -53761,8 +54135,6 @@
   category: tool
 - name: "dsh-skill-center"
   category: tool
-- name: "dsh-skill-center-url"
-  category: ui
 - name: "dsh-skill-cheatsheet"
   category: tool
 - name: "dsh-skill-cockpit"
@@ -53785,6 +54157,8 @@
   category: tool
 - name: "dsh-skill-curator"
   category: workflow
+- name: "dsh-skill-dashboard"
+  category: ui
 - name: "dsh-skill-deck"
   category: tool
 - name: "dsh-skill-desc-zh"
@@ -53807,8 +54181,6 @@
   category: tool
 - name: "dsh-skill-drawer"
   category: tool
-- name: "dsh-skill-easy"
-  category: ui
 - name: "dsh-skill-editor"
   category: tool
 - name: "dsh-skill-english-reading"
@@ -54575,8 +54947,6 @@
   category: tool
 - name: "dsh-soul"
   category: ui
-- name: "dsh-soul-core"
-  category: other
 - name: "dsh-soul-engine"
   category: tool
 - name: "dsh-soul-evolve"
@@ -56729,8 +57099,6 @@
   category: workflow
 - name: "dsh-tech-companion"
   category: other
-- name: "dsh-tech-pulse"
-  category: ui
 - name: "dsh-tech-splash"
   category: ui
 - name: "dsh-technical-bid-lite"
@@ -57347,6 +57715,8 @@
   category: tool
 - name: "dsh-thinking-cn"
   category: ui
+- name: "dsh-thinking-dial"
+  category: ui
 - name: "dsh-thinking-effort-autoswitcher"
   category: ui
 - name: "dsh-thinking-effort-slide-bar"
@@ -57653,6 +58023,8 @@
   category: ui
 - name: "dsh-titlebar-restart"
   category: ui
+- name: "dsh-titlebar-tabs"
+  category: ui
 - name: "dsh-titlebar-workspace"
   category: ui
 - name: "dsh-titlecase"
@@ -57663,8 +58035,6 @@
   category: provider
 - name: "dsh-tizi-switch"
   category: tool
-- name: "dsh-tjing-reading"
-  category: ui
 - name: "dsh-tjusai"
   category: integration
 - name: "dsh-tkinter-desktop"
@@ -58051,6 +58421,8 @@
   category: tool
 - name: "dsh-tokenshare-limiter"
   category: workflow
+- name: "dsh-tokilife"
+  category: integration
 - name: "dsh-tokmeter"
   category: ui
 - name: "dsh-tokscale-usage"
@@ -58432,6 +58804,8 @@
 - name: "dsh-tpm-quota-retry"
   category: tool
 - name: "dsh-tps"
+  category: ui
+- name: "dsh-tps-aurora"
   category: ui
 - name: "dsh-tps-history"
   category: ui
@@ -59695,6 +60069,8 @@
   category: ui
 - name: "dsh-useragent"
   category: tool
+- name: "dsh-useragents"
+  category: tool
 - name: "dsh-users-open-source"
   category: tool
 - name: "dsh-ustc-campus"
@@ -60201,6 +60577,8 @@
   category: tool
 - name: "dsh-visionplus"
   category: provider
+- name: "dsh-visor"
+  category: other
 - name: "dsh-vista"
   category: tool
 - name: "dsh-visual"
@@ -61209,8 +61587,6 @@
   category: tool
 - name: "dsh-web-tool-provider"
   category: provider
-- name: "dsh-web-tools"
-  category: provider
 - name: "dsh-web-tools-deepseek"
   category: provider
 - name: "dsh-web-tune"
@@ -61394,6 +61770,8 @@
 - name: "dsh-wechat-et"
   category: tool
 - name: "dsh-wechat-filehelper"
+  category: integration
+- name: "dsh-wechat-gateway"
   category: integration
 - name: "dsh-wechat-group"
   category: integration
@@ -61657,6 +62035,8 @@
   category: other
 - name: "dsh-whale-desktop-launcher"
   category: other
+- name: "dsh-whale-dialog"
+  category: ui
 - name: "dsh-whale-dive"
   category: tool
 - name: "dsh-whale-dots"
@@ -61729,6 +62109,8 @@
   category: ui
 - name: "dsh-whale-market"
   category: tool
+- name: "dsh-whale-mascot"
+  category: ui
 - name: "dsh-whale-memory"
   category: tool
 - name: "dsh-whale-merge"
@@ -61887,6 +62269,8 @@
   category: tool
 - name: "dsh-whats-up"
   category: tool
+- name: "dsh-wheel-menu"
+  category: ui
 - name: "dsh-when"
   category: tool
 - name: "dsh-where-did-my-tokens-go"
@@ -61897,6 +62281,8 @@
   category: workflow
 - name: "dsh-whileplay"
   category: ui
+- name: "dsh-whip-supervisor"
+  category: workflow
 - name: "dsh-whiskey-cocktail"
   category: tool
 - name: "dsh-whiskey-intro"
@@ -62049,6 +62435,8 @@
   category: ui
 - name: "dsh-window-wallpaper"
   category: theme
+- name: "dsh-window-zoom"
+  category: ui
 - name: "dsh-window98-theme"
   category: theme
 - name: "dsh-windows-acl-logon-dacl-fix"
@@ -62071,6 +62459,8 @@
   category: tool
 - name: "dsh-windows-mcp"
   category: tool
+- name: "dsh-windows-mcp-guard"
+  category: workflow
 - name: "dsh-windows-mcp-lite"
   category: integration
 - name: "dsh-windows-monitor"
@@ -62121,6 +62511,8 @@
   category: theme
 - name: "dsh-winui-skin"
   category: theme
+- name: "dsh-winui3-refresh"
+  category: theme
 - name: "dsh-wiper-replace"
   category: tool
 - name: "dsh-wire-gauge"
@@ -62131,6 +62523,8 @@
   category: integration
 - name: "dsh-wireshark-mcp"
   category: integration
+- name: "dsh-wisdom-hall"
+  category: workflow
 - name: "dsh-wish-bubble"
   category: ui
 - name: "dsh-wisp"
@@ -62196,8 +62590,6 @@
 - name: "dsh-work-chat"
   category: integration
 - name: "dsh-work-chat-switch"
-  category: ui
-- name: "dsh-work-companion"
   category: ui
 - name: "dsh-work-components"
   category: integration
@@ -62367,6 +62759,8 @@
   category: provider
 - name: "dsh-workbuddy-connect-functy"
   category: provider
+- name: "dsh-workbuddy-connect-plus"
+  category: integration
 - name: "dsh-workbuddy-console"
   category: tool
 - name: "dsh-workbuddy-cooldown"
@@ -62529,6 +62923,8 @@
   category: workflow
 - name: "dsh-workplan"
   category: workflow
+- name: "dsh-workrally"
+  category: integration
 - name: "dsh-workroom"
   category: ui
 - name: "dsh-works-gallery"
@@ -62715,6 +63111,8 @@
   category: ui
 - name: "dsh-workspace-lock"
   category: ui
+- name: "dsh-workspace-magic"
+  category: ui
 - name: "dsh-workspace-manager"
   category: tool
 - name: "dsh-workspace-mcp"
@@ -62747,6 +63145,8 @@
   category: ui
 - name: "dsh-workspace-normalizer"
   category: workflow
+- name: "dsh-workspace-only"
+  category: tool
 - name: "dsh-workspace-only-plugin"
   category: tool
 - name: "dsh-workspace-open"
@@ -62953,6 +63353,8 @@
   category: other
 - name: "dsh-world-humanlike"
   category: other
+- name: "dsh-worldbook"
+  category: tool
 - name: "dsh-worldquant"
   category: integration
 - name: "dsh-worldsense"
@@ -63841,8 +64243,6 @@
   category: integration
 - name: "dsh-zterm"
   category: tool
-- name: "dsh-zui"
-  category: ui
 - name: "dsh-zvec-memory-search"
   category: tool
 - name: "dsh-zyc"
@@ -64050,8 +64450,6 @@
 - name: "employed-dsh"
   category: integration
 - name: "empty-fort-strategy"
-  category: tool
-- name: "endless-math-physics"
   category: tool
 - name: "endless-memory"
   category: tool
@@ -64603,8 +65001,6 @@
   category: tool
 - name: "language-plugin-dsh"
   category: tool
-- name: "laowang-pojia"
-  category: tool
 - name: "last30days-skill-cn"
   category: workflow
 - name: "lawagent-ui"
@@ -64901,8 +65297,6 @@
   category: workflow
 - name: "metago-lifeform-dsh"
   category: ui
-- name: "metaontic-video"
-  category: provider
 - name: "metaontic-video-agent"
   category: workflow
 - name: "metavibe-dsh"
@@ -66927,8 +67321,6 @@
   category: ui
 - name: "zcode-usage-stats"
   category: ui
-- name: "zgs-ppt"
-  category: tool
 - name: "zhanshi"
   category: ui
 - name: "zhenxin-ai-video-manager"
