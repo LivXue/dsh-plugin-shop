@@ -776,6 +776,16 @@ its window`, or `released N judged pin(s) seeding no longer names`. One
 report releases through one exit only. (Amended 2026-10-22, PR #108
 review: both exits used to print the first half alone.)
 
+**Amendment (2026-12-16): a cell npm refuses for query length is skipped and
+reported.** npm's search API refuses a `text=` longer than 64 characters with
+400 `ERR_TEXT_LENGTH`: a publisher cell that renders longer than that is not
+sent at all and appears on the line as
+`skipped N publisher cell(s) over npm's 64-character search limit` (and in
+the handoff as the `overLimit` list). A skipped pin stays in the pinned set
+unprobed and unjudged; a skipped rotated cell still counts in `stepped`, so
+the cursor advances past it. This lets one long npm username fail its own
+cell rather than the whole harvest.
+
 **The inputs are reported, not only the results.** An empty vocabulary is a
 legal no-op: 0.8.1 shipped one and CI was green while the axis did nothing.
 `vocabulary 0` has to be visible as a value, not as an absent line.

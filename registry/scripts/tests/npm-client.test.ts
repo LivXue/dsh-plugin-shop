@@ -1368,11 +1368,24 @@ describe('parsePublisherAxisReport', () => {
   const record = {
     keyword: 'dsh-plugin', partitioned: true, seedingComplete: false, vocabulary: 3775, pinnedSet: 38,
     pinnedProbed: 38, pinnedSupplied: 0, cursor: 1305, rotatedProbed: 462,
-    rotatedSupplied: 7, stepped: 462, seeded: [], evicted: [], judged: [], atRiskNames: 81,
+    rotatedSupplied: 7, stepped: 462, seeded: [], evicted: [], judged: [], overLimit: [], atRiskNames: 81,
   }
 
   it('accepts a record the production path can actually emit', () => {
     expect(parsePublisherAxisReport(record, 'handoff.json').keyword).toBe('dsh-plugin')
+  })
+
+  it('reads the over-limit cells the run skipped, and refuses a malformed list', () => {
+    // Strict like `seeded` and `judged`: the handoff's report is what build.ts
+    // publishes as the publisher-axis line, so a field dropped or garbled on
+    // the way must not silently read as a run that skipped nothing.
+    expect(parsePublisherAxisReport({ ...record, overLimit: ['long-owner'] }, 'handoff.json').overLimit)
+      .toEqual(['long-owner'])
+    const { overLimit: _omitted, ...without } = record
+    expect(() => parsePublisherAxisReport(without, 'handoff.json'))
+      .toThrow(/has no `overLimit` array of maintainer usernames/)
+    expect(() => parsePublisherAxisReport({ ...record, overLimit: ['Not A Name'] }, 'handoff.json'))
+      .toThrow(/has no `overLimit` array of maintainer usernames/)
   })
 
   it('reads the pins the run judged, which build.ts releases when seeding does not name them', () => {
@@ -1451,7 +1464,15 @@ describe('describePublisherAxis', () => {
   const axis = (over: Partial<PublisherAxisReport> = {}): PublisherAxisReport => ({
     keyword: 'dsh-plugin', partitioned: true, seedingComplete: false, vocabulary: 0, pinnedSet: 0,
     pinnedProbed: 0, pinnedSupplied: 0, cursor: 0, rotatedProbed: 0, rotatedSupplied: 0,
-    stepped: 0, seeded: [], atRiskNames: 0, evicted: [], judged: [], ...over,
+    stepped: 0, seeded: [], atRiskNames: 0, evicted: [], judged: [], overLimit: [], ...over,
+  })
+
+  it('reports publisher cells skipped over npm search text limit', () => {
+    // npm answers a `text` query longer than 64 characters with a 400
+    // (`ERR_TEXT_LENGTH`): the cell can never be probed, so the run skips it
+    // and says so rather than failing the whole harvest on one long username.
+    const line = describePublisherAxis(axis({ overLimit: ['crispy-tender-mosquito-repellent'] }))
+    expect(line).toContain("skipped 1 publisher cell(s) over npm's 64-character search limit")
   })
 
   it('names the inputs, not only the results, so an inert axis is visible', () => {
@@ -3504,6 +3525,84 @@ describe('searchByKeywords', () => {
     const report = reports.find(r => r.keyword === 'deepseek-harness')
     expect(report?.seeded).toContain('residueowner')
     expect(report?.seeded).not.toContain('covered')
+  })
+
+  describe('publisher cells whose query exceeds npm search text limit', () => {
+    const longOwner = 'crispy-tender-mosquito-repellent'
+    /** Answers like npm's search API: any `text` over 64 characters is a 400
+     * `ERR_TEXT_LENGTH` before the registry ever sees the query. */
+    const rejectingFetch = (inner: typeof fetch, queries: string[]): typeof fetch =>
+      (async (url: string | URL, init?: RequestInit) => {
+        const query = new URL(String(url)).searchParams.get('text') ?? ''
+        queries.push(query)
+        if (query.length > 64) {
+          return new Response(JSON.stringify({
+            error: "The 'text' parameter must be between 2 and 64 characters",
+            code: 'ERR_TEXT_LENGTH',
+          }), { status: 400, headers: { 'content-type': 'application/json' } })
+        }
+        return inner(url, init)
+      }) as unknown as typeof fetch
+
+    it('skips a rotated publisher cell over the limit and reports it instead of failing', async () => {
+      const queries: string[] = []
+      const probed: string[] = []
+      const reports: PublisherAxisReport[] = []
+      const fetchImpl = rejectingFetch(recordingProbeStub(probed), queries)
+      await searchByKeywords(
+        fetchImpl, undefined, undefined, undefined, undefined,
+        () => {}, () => {}, { publishers: ['normal-owner', longOwner] }, 4,
+        r => reports.push(r),
+      )
+      const report = reports.find(r => r.keyword === 'deepseek-harness')
+      expect(queries.some(query => query.length > 64)).toBe(false)
+      expect(queries).toContain('keywords:deepseek-harness maintainer:normal-owner')
+      expect(queries).not.toContain(`keywords:deepseek-harness maintainer:${longOwner}`)
+      expect(report?.overLimit).toEqual([longOwner])
+      expect(report?.rotatedProbed).toBe(1)
+      // The skipped rotated cell still consumes its rotation position, so the
+      // cursor advances past it instead of re-meeting it forever.
+      expect(report?.stepped).toBe(2)
+      expect(describePublisherAxis(report as PublisherAxisReport))
+        .toContain("skipped 1 publisher cell(s) over npm's 64-character search limit")
+    })
+
+    it('skips a pinned cell over the limit without probing, evicting or judging it', async () => {
+      const queries: string[] = []
+      const probed: string[] = []
+      const reports: PublisherAxisReport[] = []
+      const fetchImpl = rejectingFetch(recordingProbeStub(probed), queries)
+      await searchByKeywords(
+        fetchImpl, undefined, undefined, undefined, undefined,
+        () => {}, () => {}, { publishers: [], pinned: { 'deepseek-harness': [longOwner] } }, 4,
+        r => reports.push(r),
+      )
+      const report = reports.find(r => r.keyword === 'deepseek-harness')
+      expect(queries.some(query => query.length > 64)).toBe(false)
+      expect(report?.overLimit).toEqual([longOwner])
+      expect(report?.pinnedProbed).toBe(0)
+      expect(report?.judged).toEqual([])
+      expect(report?.evicted).toEqual([])
+    })
+
+    it('sends a cell at exactly 64 characters and skips one at 65', async () => {
+      const fits = 'a'.repeat(27)
+      const over = 'b'.repeat(28)
+      const queries: string[] = []
+      const probed: string[] = []
+      const reports: PublisherAxisReport[] = []
+      const fetchImpl = rejectingFetch(recordingProbeStub(probed), queries)
+      await searchByKeywords(
+        fetchImpl, undefined, undefined, undefined, undefined,
+        () => {}, () => {}, { publishers: [], pinned: { 'deepseek-harness': [fits, over] } }, 4,
+        r => reports.push(r),
+      )
+      const report = reports.find(r => r.keyword === 'deepseek-harness')
+      expect(`keywords:deepseek-harness maintainer:${fits}`).toHaveLength(64)
+      expect(queries).toContain(`keywords:deepseek-harness maintainer:${fits}`)
+      expect(queries).not.toContain(`keywords:deepseek-harness maintainer:${over}`)
+      expect(report?.overLimit).toEqual([over])
+    })
   })
 
   describe('the publisher axis probes its pinned set first', () => {

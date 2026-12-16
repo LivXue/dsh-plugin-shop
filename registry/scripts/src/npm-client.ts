@@ -39,6 +39,17 @@ export const MAX_SEARCH_FROM = 5000
 export const SEARCH_WINDOW = MAX_SEARCH_FROM + PAGE_SIZE
 
 /**
+ * The longest `text=` value the npm search API accepts. Measured live
+ * 2026-12-16: a 69-character publisher query answers 400 with
+ * `{"error":"The 'text' parameter must be between 2 and 64 characters",
+ * "code":"ERR_TEXT_LENGTH"}`. A publisher cell whose rendered query is longer
+ * can never be probed, so `selectPublisherCells` skips it and records it in
+ * `PublisherAxisReport.overLimit` instead of letting one long username stop
+ * the whole harvest.
+ */
+export const MAX_SEARCH_TEXT_LENGTH = 64
+
+/**
  * A per-keyword allowance for count and paging noise, whether or not the
  * keyword fits one search window. Larger gaps need the tail coverage checks.
  *
@@ -475,6 +486,15 @@ export interface PublisherAxisReport extends AxisOutcome {
   readonly rotatedProbed: number
   readonly rotatedSupplied: number
   /**
+   * Publisher cells skipped without a probe because `cellQuery` renders
+   * longer than {@link MAX_SEARCH_TEXT_LENGTH}, which npm's search API refuses
+   * with 400 `ERR_TEXT_LENGTH`. A skipped pin is neither probed nor judged, so
+   * it stays in the pinned set; a skipped rotated cell consumes its rotation
+   * position (`stepped` still advances past it) but adds nothing to
+   * `rotatedProbed`.
+   */
+  readonly overLimit: readonly string[]
+  /**
    * The at-risk names this run saw that the change feed does not carry: the
    * population seeding read, and so the one {@link AxisOutcome.seeded} came
    * from (design
@@ -530,6 +550,9 @@ export function describePublisherAxis(report: PublisherAxisReport): string {
   // seeded owners come from one population, so a reader comparing the two is
   // not left to think seeding dropped owners it should have kept.
   parts.push(`seeded ${report.seeded.length} owner(s) from ${report.atRiskNames} at-risk name(s) the change feed does not carry, seen this run`)
+  if (report.overLimit.length > 0) {
+    parts.push(`skipped ${report.overLimit.length} publisher cell(s) over npm's ${MAX_SEARCH_TEXT_LENGTH}-character search limit`)
+  }
   if (report.evicted.length > 0) parts.push(`unpinned ${report.evicted.length} with no package left`)
   if (report.pinnedSet >= MAX_PINNED_PER_KEYWORD) parts.push(`pinned set is FULL at ${MAX_PINNED_PER_KEYWORD}`)
   // Escaped, like every other untrusted string this repo renders into the
@@ -614,6 +637,7 @@ export function parsePublisherAxisReport(value: unknown, where: string): Publish
   if (judged.length > pinnedProbed) {
     throw new Error(`${where}: publisher axis record for \`${r.keyword}\` judged ${judged.length} pin(s) but probed ${pinnedProbed}, and a pin is judged only by its own probe; re-run the harvest that wrote it`)
   }
+  const overLimit = names('overLimit')
   return {
     keyword: r.keyword,
     partitioned: r.partitioned,
@@ -629,6 +653,7 @@ export function parsePublisherAxisReport(value: unknown, where: string): Publish
     seeded: names('seeded'),
     evicted: names('evicted'),
     judged,
+    overLimit,
     atRiskNames: count('atRiskNames'),
   }
 }
@@ -3074,10 +3099,13 @@ export async function searchByKeywords(
      * of the ways a pin leaves — see the exit rules on `selectPublisherCells`
      * below. */
     const evicted: string[] = []
+    /** Publisher cells whose query is longer than npm's search API accepts,
+     * skipped without probing and reported on the axis line. */
+    const overLimit: string[] = []
     /**
-     * What each pin in `probeOrder`'s pinned half showed this run, keyed by
-     * maintainer in probe order: what `finish` hands `judgedPins` (pure,
-     * `publisher-state.ts`) to decide which pins the run JUDGED (design
+     * What each probed pin in `probeOrder`'s pinned half showed this run,
+     * keyed by maintainer in probe order: what `finish` hands `judgedPins`
+     * (pure, `publisher-state.ts`) to decide which pins the run JUDGED (design
      * `docs/design/2026-10-20-cross-keyword-credit-and-feed-aware-pins.md`,
      * §4.2). `selectPublisherCells` records every such pin's cell once,
      * whatever became of it, and `pagePublisherCell` adds each pass of a
@@ -3125,10 +3153,13 @@ export async function searchByKeywords(
      * window that is one of two exits: a pin also leaves when this run JUDGED
      * it and seeding did not name it (design
      * `docs/design/2026-10-20-cross-keyword-credit-and-feed-aware-pins.md`,
-     * §4.2), which is why every pin's cell is recorded in `pinSeen`, whatever
-     * became of it. `judgedPins` decides; this only measures: a skipped
-     * cell's total beside the names the window and refinement cells had
-     * served its owner, and each pass of a paged one (`pagePublisherCell`).
+     * §4.2), which is why every probed pin's cell is recorded in `pinSeen`,
+     * whatever became of it. `judgedPins` decides; this only measures: a
+     * skipped cell's total beside the names the window and refinement cells
+     * had served its owner, and each pass of a paged one
+     * (`pagePublisherCell`). A cell whose query exceeds npm's search text
+     * limit is never probed at all: it is recorded in `overLimit` and leaves
+     * the pin unprobed and unjudged.
      * Judged is not "supplied nothing": it means the run was served as many
      * of the owner's names as the pin's cell answered -- skipped because the
      * window and refinement cells had served exactly as many, and no more by
@@ -3152,6 +3183,16 @@ export async function searchByKeywords(
       for (const [source, users] of [['pinned', order.pinned], ['rotated', order.rotated]] as const) {
         for (const maintainer of users) {
           const cell: Cell = { keywords: [keyword], maintainer }
+          // npm's search API refuses a `text=` longer than
+          // MAX_SEARCH_TEXT_LENGTH with 400 ERR_TEXT_LENGTH. Such a cell can
+          // never be probed; skipping it keeps one long username from ending
+          // the run, and recording the owner keeps the skip visible. A skipped
+          // pin stays in the pinned set and a skipped rotated cell still
+          // advances the rotation (`stepped` came from probeOrder).
+          if (cellQuery(cell).length > MAX_SEARCH_TEXT_LENGTH) {
+            overLimit.push(maintainer)
+            continue
+          }
           const cellTotal = await probePublisherCell(cell)
           // Counted as each probe answers, not taken from the plan: the
           // handoff parser holds `judged` to `pinnedProbed`, because a pin is
@@ -3605,6 +3646,7 @@ export async function searchByKeywords(
         seeded,
         evicted,
         judged: judgedPins(observations),
+        overLimit,
         atRiskNames: atRiskNameCount(seedable, keyword, reachable),
       })
       // The feed step's line waits for the keyword's final count and sets its
