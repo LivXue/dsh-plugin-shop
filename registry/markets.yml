@@ -54,6 +54,11 @@
   by: human
   reason: "DSH 社区插件市场：设置内「插件市场」入口 + 卡片弹窗 + 一键安装/卸载/管理（bundle 走 dsh plugin add，pack 走 zip 落盘）"
 
+- name: "@aipivot/dsh-plugin-market"
+  market: false
+  by: llm
+  reason: "Judged NOT a dsh plugin market from: AIPivot 资产市场（技能 / 连接器 / 专家 / 插件）：公共源（SkillHub、WorkBuddy 连接器分发、MCP Registry、awesome 插件）与内部源（AIPivot 平台资产市场）同页双市场，另含 MCP OAuth、工具用量账本与受管 MCP 配置。分叉自 dsh-armory 2.5.1（MIT）。"
+
 - name: "@aryacode/dsh-arya-market"
   market: true
   by: llm
@@ -214,6 +219,11 @@
   by: human
   reason: "Verified plugin marketplace for DeepSeek Harness: discover, inspect, install, and remove DSH plugins from the Web UI"
 
+- name: "@oh-summy/nano-market"
+  market: true
+  by: llm
+  reason: "Judged a dsh plugin market from: Nano Market — the DSH plugin market page: browse every plugin registered in this market, toggle them on or off, and update them when a new version ships."
+
 - name: "@rainoffire/dsh-plugin-store"
   market: true
   by: llm
@@ -244,6 +254,11 @@
   by: llm
   reason: "Judged NOT a dsh plugin market from: SkillPie marketplace for DeepSeek Harness: search and install agent skills from the sidebar."
 
+- name: "@sparkdata/dsh-plugin-market-data"
+  market: false
+  by: llm
+  reason: "Judged NOT a dsh plugin market from: DeepSeek Harness read-only China A-share, index, ETF, and mutual fund market and financial data plugin powered by SparkData hosted MCP."
+
 - name: "@springbrand/dsh-plugin-marketplace"
   market: true
   by: llm
@@ -268,6 +283,11 @@
   market: true
   by: human
   reason: "Local-only installed plugin manager for DeepSeek Harness profiles"
+
+- name: "@tongji-nic/dsh-tongji-market"
+  market: false
+  by: llm
+  reason: "Judged NOT a dsh plugin market from: DeepSeek Harness plugin that turns Tongji University's open platform into a department marketplace: toggle 二级部门 (开放平台 / 人事处 / 教务处 / 财务处 / 一卡通) on or off, and each enabled department registers its own Skill into the conversation."
 
 - name: "@tyxt-zvid/zvid-plugins-market"
   market: true
@@ -783,6 +803,11 @@
   market: true
   by: human
   reason: "鲸选商店插件：DSH 设置中「Agent 预设」下方的鲸选入口——套件与插件货架、btop 风格九轴米表（CSS 渲染、nord 配色，任意显示器与缩放观感一致）、创始人评分、一键复制安装命令"
+
+- name: "dsh-zanao-market"
+  market: false
+  by: llm
+  reason: "Judged NOT a dsh plugin market from: DSH 插件 · 刷赞噢校园集市：读帖挑重点写日报，回帖默认只落草稿（autoReply 默认关，五道硬闸）"
 
 - name: "dshhub-market"
   market: true
