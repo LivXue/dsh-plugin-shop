@@ -10,6 +10,8 @@
   added: 2026-11-08
 - name: "00wz/dsh-subagent-gate"
   added: 2026-11-12
+- name: "0120saint/dsh-face-pet"
+  added: 2026-12-24
 - name: "0131kikimy/dsh-collect"
   added: 2026-11-23
 - name: "0131kikimy/dsh-council"
@@ -364,6 +366,22 @@
   added: 2026-10-26
 - name: "1287705046-beep/fish-eye"
   added: 2026-11-26
+- name: "1289641966-stack/dsh-code-atlas"
+  added: 2026-12-24
+- name: "1289641966-stack/dsh-data-space"
+  added: 2026-12-24
+- name: "1289641966-stack/dsh-github-workbench"
+  added: 2026-12-24
+- name: "1289641966-stack/dsh-project-memory"
+  added: 2026-12-24
+- name: "1289641966-stack/dsh-school-mail"
+  added: 2026-12-24
+- name: "1289641966-stack/dsh-side-chat"
+  added: 2026-12-24
+- name: "1289641966-stack/dsh-translate-excel"
+  added: 2026-12-24
+- name: "1289641966-stack/dsh-video-to-text"
+  added: 2026-12-24
 - name: "1292858901/dsh-persona-gateway"
   added: 2026-10-30
 - name: "12luomu/dsh-voice-companion"
@@ -534,6 +552,8 @@
   added: 2026-10-21
 - name: "166767/dsh-error-audit"
   added: 2026-08-31
+- name: "166wang/dsh-codex-model-effort-selector-dsh03"
+  added: 2026-12-24
 - name: "1687210989/agent-clinic"
   added: 2026-10-17
 - name: "1694439208/dsh-task-list"
@@ -942,6 +962,8 @@
   added: 2026-10-30
 - name: "2102chen/dsh-xhs-insight"
   added: 2026-11-28
+- name: "2112179076/dsh-memory-optimizer"
+  added: 2026-12-24
 - name: "2123043818/dsh-sidebar-enhance"
   added: 2026-10-03
 - name: "2132774831/dsh-local-memory"
@@ -1164,6 +1186,8 @@
   added: 2026-11-12
 - name: "2945061698lm/dsh-map-png"
   added: 2026-12-21
+- name: "2996865401ldyc/dsh-session-delete-plugin"
+  added: 2026-12-24
 - name: "2bigpig/dsh-gargantua"
   added: 2026-10-27
 - name: "2bingling/dsh-market"
@@ -1220,6 +1244,8 @@
   added: 2026-11-17
 - name: "326sun/runtime-self-learning-harness"
   added: 2026-10-29
+- name: "3281936355/dsh-session-eraser"
+  added: 2026-12-24
 - name: "3289192-bot/dsh-adaptive-max-tokens"
   added: 2026-09-27
 - name: "3289192-bot/dsh-cache-bricks"
@@ -3310,6 +3336,8 @@
   added: 2026-08-31
 - name: "@blue/dsh-telegram-bot"
   added: 2026-08-31
+- name: "@bluebiubiu/dsh-skill-manager"
+  added: 2026-12-24
 - name: "@bluechonk/dsh-balance-phoebe"
   added: 2026-09-05
 - name: "@blueriverlhr/dsh-better-webui"
@@ -3664,6 +3692,8 @@
   added: 2026-08-25
 - name: "@changwei5920/dsh-sandbox-per"
   added: 2026-11-27
+- name: "@chanvging/dsh-session-orchestrator"
+  added: 2026-12-24
 - name: "@chaorenzeng/dsh-qqbot"
   added: 2026-11-16
 - name: "@chaoset/adaptive-perf"
@@ -3968,6 +3998,8 @@
   added: 2026-10-27
 - name: "@codewei823/dsh-model-picker-2level"
   added: 2026-10-29
+- name: "@coding-today/dsh-commander"
+  added: 2026-12-24
 - name: "@cofy-x/axern"
   added: 2026-09-04
 - name: "@cofy-x/dsh-console"
@@ -4308,6 +4340,8 @@
   added: 2026-11-09
 - name: "@dawn2766/dsh-plugin-notify"
   added: 2026-12-07
+- name: "@dawn2766/dsh-plugin-search"
+  added: 2026-12-24
 - name: "@dawsondx/dsh-web-open"
   added: 2026-08-28
 - name: "@dc3x6/dsh-proxy"
@@ -5182,6 +5216,8 @@
   added: 2026-10-21
 - name: "@devos-dsh/billion-context"
   added: 2026-12-18
+- name: "@devos-dsh/browser-use"
+  added: 2026-12-24
 - name: "@devos-dsh/dsh-antigravity-acp-ru"
   added: 2026-12-11
 - name: "@devos-dsh/dsh-approval-reminder"
@@ -5290,6 +5326,8 @@
   added: 2026-12-16
 - name: "@dinwlooc/dsh-meta-tools"
   added: 2026-12-16
+- name: "@dinwlooc/dsh-open-source-sentinel"
+  added: 2026-12-24
 - name: "@dinwlooc/dsh-request-guard"
   added: 2026-12-16
 - name: "@dinwlooc/dsh-security-officer"
@@ -5346,6 +5384,8 @@
   added: 2026-09-01
 - name: "@dong-victor/dsh-opencodego-usage"
   added: 2026-08-28
+- name: "@dong-victor/dsh-puml"
+  added: 2026-12-24
 - name: "@dong-victor/dsh-starter"
   added: 2026-12-19
 - name: "@dongasai/dsh-compact-queue"
@@ -5492,6 +5532,8 @@
   added: 2026-10-19
 - name: "@ds-hu/dsh-context-slimmer"
   added: 2026-11-23
+- name: "@ds-hu/dsh-language-learning"
+  added: 2026-12-24
 - name: "@ds-hu/dsh-pocket"
   added: 2026-10-21
 - name: "@ds-hu/dsh-tailcat-remote"
@@ -7094,6 +7136,8 @@
   added: 2026-10-23
 - name: "@eduwork/dsh-desktop-pet"
   added: 2026-10-17
+- name: "@eduwork/dsh-diagram"
+  added: 2026-12-24
 - name: "@eduwork/dsh-knowledge-studio"
   added: 2026-09-06
 - name: "@eduwork/dsh-literature"
@@ -8364,6 +8408,8 @@
   added: 2026-11-05
 - name: "@hidden-seed/dsh-ross-ai-assistant"
   added: 2026-11-23
+- name: "@hihihoha/dsh-self-evolve"
+  added: 2026-12-24
 - name: "@hiker8668/dsh-feishu"
   added: 2026-08-28
 - name: "@hilariouhiss/dsh-codegraph"
@@ -8462,6 +8508,8 @@
   added: 2026-10-08
 - name: "@hope_phenom/dsh-plugin-remote-use"
   added: 2026-10-14
+- name: "@hope_phenom/dsh-plugin-snippet-pad"
+  added: 2026-12-24
 - name: "@hosisora_ling/dsh-amphoreus"
   added: 2026-11-06
 - name: "@hotpot1993/dsh-pocket"
@@ -8716,6 +8764,8 @@
   added: 2026-08-25
 - name: "@huo-yang/dsh-skill-loom"
   added: 2026-11-23
+- name: "@huolinggen/dsh-mcp-server-pro"
+  added: 2026-12-24
 - name: "@huoweifang/dsh-mindmap"
   added: 2026-11-16
 - name: "@huoweifang/dsh-ops-pro"
@@ -8846,6 +8896,8 @@
   added: 2026-09-04
 - name: "@i6060/dsh-regex"
   added: 2026-09-04
+- name: "@iaiflaw/dsh-model-picker"
+  added: 2026-12-24
 - name: "@iamroven/dsh-web-file-upload"
   added: 2026-08-28
 - name: "@iamsuosi/dsh-ppt-studio"
@@ -9256,6 +9308,8 @@
   added: 2026-08-31
 - name: "@jiajie-dev/dsh-connect-qoder"
   added: 2026-12-20
+- name: "@jialehao/dsh-built-in-browser"
+  added: 2026-12-24
 - name: "@jiamingzang/dsh-llm-qoder"
   added: 2026-08-31
 - name: "@jianfengwang/dsh-commandcode"
@@ -9344,8 +9398,12 @@
   added: 2026-11-17
 - name: "@jimmyzm/dsh-billing-card"
   added: 2026-10-27
+- name: "@jinghaow_npm/dsh-session-recycle-bin"
+  added: 2026-12-24
 - name: "@jingmei2/dsh-session-bin"
   added: 2026-11-03
+- name: "@jingwei12/dsh-recycle-bin"
+  added: 2026-12-24
 - name: "@jingyun-ai/jingyun-dsh"
   added: 2026-09-04
 - name: "@jingzechen/dsh-beacon"
@@ -10030,10 +10088,16 @@
   added: 2026-11-06
 - name: "@koda-claw/dsh-soul"
   added: 2026-11-06
+- name: "@koicarpya/dsh-notify"
+  added: 2026-12-24
 - name: "@kolmopdf/dsh-kolmopdf"
   added: 2026-08-28
 - name: "@kolmopdf/dsh-zpdf"
   added: 2026-08-28
+- name: "@konata9/dsh-mint"
+  added: 2026-12-24
+- name: "@konata9/dsh-mode-cycle"
+  added: 2026-12-24
 - name: "@konata9/dsh-terminal-toggle"
   added: 2026-12-19
 - name: "@konatarings/dsh-wsl"
@@ -10384,6 +10448,8 @@
   added: 2026-11-23
 - name: "@leonhoy/dsh-localstate-sync"
   added: 2026-11-27
+- name: "@leonis90/dsh-workspace-folder-counts"
+  added: 2026-12-24
 - name: "@leooday/dsh-orcana-linux"
   added: 2026-09-04
 - name: "@leotang92/dsh-claude-dashboard"
@@ -11006,6 +11072,8 @@
   added: 2026-11-23
 - name: "@liuhusk/dsh-status-card"
   added: 2026-11-17
+- name: "@liulitm/dsh-plugin-groups"
+  added: 2026-12-24
 - name: "@liuliuhuhushui/dsh-quota-float"
   added: 2026-08-28
 - name: "@liuliy2hj/dsh-compact"
@@ -12392,6 +12460,8 @@
   added: 2026-12-23
 - name: "@miorin/dsh-hide-signed-in-card"
   added: 2026-11-26
+- name: "@miorin/dsh-iceberg"
+  added: 2026-12-24
 - name: "@miorin/dsh-ios-top-clearance"
   added: 2026-11-26
 - name: "@miorin/dsh-local-instruct-models"
@@ -12670,6 +12740,8 @@
   added: 2026-12-23
 - name: "@morgan9668/dsh-task-notify"
   added: 2026-11-30
+- name: "@morgan9668/dsh-web"
+  added: 2026-12-24
 - name: "@morlay/better-session"
   added: 2026-09-04
 - name: "@morlay/dsh-agent-instructions-as-prompt"
@@ -12702,6 +12774,10 @@
   added: 2026-11-09
 - name: "@morning-start/dsh-code-toolkit"
   added: 2026-11-27
+- name: "@morning-start/dsh-context-enhance"
+  added: 2026-12-24
+- name: "@morning-start/dsh-context-forge"
+  added: 2026-12-24
 - name: "@morning-start/dsh-magpie-creator"
   added: 2026-11-29
 - name: "@morning-start/dsh-open-with"
@@ -12740,6 +12816,8 @@
   added: 2026-10-14
 - name: "@moyu-good/dsh-lark-bridge"
   added: 2026-09-04
+- name: "@moyuboy2026/dsh-connect-qoder"
+  added: 2026-12-24
 - name: "@moyumole/dsh-plugin-updates"
   added: 2026-10-30
 - name: "@mpd-dsh/mpd"
@@ -12806,6 +12884,8 @@
   added: 2026-11-07
 - name: "@muxiva/dsh-voice"
   added: 2026-08-25
+- name: "@muyangplus/algohone"
+  added: 2026-12-24
 - name: "@muyangplus/dsh-oi-workbench"
   added: 2026-08-25
 - name: "@muyangplus/oi-workbench"
@@ -14596,6 +14676,8 @@
   added: 2026-10-27
 - name: "@shellraining/dsh-mermaid"
   added: 2026-10-27
+- name: "@shellraining/dsh-mobile"
+  added: 2026-12-24
 - name: "@shellraining/dsh-plugin-updates"
   added: 2026-10-29
 - name: "@shellraining/dsh-session-auto-rename"
@@ -15440,6 +15522,8 @@
   added: 2026-08-31
 - name: "@tabilo/ai-code-review-dsh"
   added: 2026-08-25
+- name: "@tabletopmcp/dsh-plugin"
+  added: 2026-12-24
 - name: "@tachec/dsh-mcp-manage"
   added: 2026-11-29
 - name: "@tachec/dsh-skills-manage"
@@ -15470,6 +15554,8 @@
   added: 2026-08-28
 - name: "@tanker001/dsh-remote"
   added: 2026-11-23
+- name: "@tanson515/agent-mesh"
+  added: 2026-12-24
 - name: "@tanzz/dsh-explore"
   added: 2026-11-17
 - name: "@tanzz/dsh-skill-dashboard"
@@ -15616,6 +15702,8 @@
   added: 2026-09-04
 - name: "@thewaifu/dsh-waifu"
   added: 2026-09-04
+- name: "@thinke5/dsh-tool-lazy"
+  added: 2026-12-24
 - name: "@thinking-pub/dsh-notes"
   added: 2026-11-29
 - name: "@threerouter/dsh-imagevideo"
@@ -15982,6 +16070,8 @@
   added: 2026-09-04
 - name: "@ucloud-ai/ucloud-dsh-plugin"
   added: 2026-09-02
+- name: "@uglukfearless/dsh-winter-night-theme"
+  added: 2026-12-24
 - name: "@ukewea/dsh-taskboard"
   added: 2026-09-05
 - name: "@ulabe/dsh-conversation-nav"
@@ -17190,6 +17280,8 @@
   added: 2026-09-04
 - name: "@xjwwjx/dsh-sonic"
   added: 2026-09-02
+- name: "@xk8k/dsh-session-manager"
+  added: 2026-12-24
 - name: "@xklmy/dsh-synthv-bridge"
   added: 2026-09-01
 - name: "@xlcongi/dsh-plugin-kanban"
@@ -17220,6 +17312,8 @@
   added: 2026-09-10
 - name: "@xpeanut/dsh-naming-translator"
   added: 2026-11-23
+- name: "@xqitw/browser-skill-dsh-plugin"
+  added: 2026-12-24
 - name: "@xqitw/dsh-skills-manager"
   added: 2026-08-25
 - name: "@xrn1997/dsh-novel"
@@ -17678,6 +17772,8 @@
   added: 2026-08-28
 - name: "@yuanyang749/dsh-model-pk"
   added: 2026-09-01
+- name: "@yuchangcq/dsh-model-fallback"
+  added: 2026-12-24
 - name: "@yuchengpersonal/dsh-workspace-folders"
   added: 2026-12-19
 - name: "@yudong22/dsh-llm-workbuddy"
@@ -18546,6 +18642,8 @@
   added: 2026-09-01
 - name: "a903067276-rgb/dsh-tomatronic-child-raise"
   added: 2026-11-17
+- name: "a958946359/dsh-wujie-canvas"
+  added: 2026-12-24
 - name: "a961282799-crypto/dsh-region-edit"
   added: 2026-10-25
 - name: "a961282799-crypto/dsh-timeband"
@@ -18670,6 +18768,12 @@
   added: 2026-10-30
 - name: "aazh2026/dsh-specgate"
   added: 2026-11-26
+- name: "aazjzkskkw/dsh-egg-flower"
+  added: 2026-12-24
+- name: "aazjzkskkw/dsh-msg-actions"
+  added: 2026-12-24
+- name: "aazurt/dsh-team-quick-bar"
+  added: 2026-12-24
 - name: "ab-png123/dshplugin"
   added: 2026-10-25
 - name: "ab1324569/dsh-deepseek-art"
@@ -18846,6 +18950,8 @@
   added: 2026-12-21
 - name: "acgsu/dsh-sidebar-panel-fold"
   added: 2026-10-21
+- name: "achatesray/dsh-workspace-auto-sort"
+  added: 2026-12-24
 - name: "achenglinus/dsh-linus-brand"
   added: 2026-11-07
 - name: "achenjins/dsh-runninghub-plugin"
@@ -19218,6 +19324,8 @@
   added: 2026-10-05
 - name: "agimentu/dsh-turn-chime"
   added: 2026-09-14
+- name: "agishare/dsh-stata-workbench"
+  added: 2026-12-24
 - name: "agnes-media"
   added: 2026-08-31
 - name: "agora"
@@ -19500,6 +19608,8 @@
   added: 2026-11-09
 - name: "airpineapplea/feiyu-memory"
   added: 2026-10-14
+- name: "airsasiu/dsh-handoff-cn"
+  added: 2026-12-24
 - name: "aisecbox/dsh-audit"
   added: 2026-12-04
 - name: "aishuijiaodexioshou/dsh-canvas"
@@ -20170,6 +20280,8 @@
   added: 2026-08-31
 - name: "amer-cn/dsh-retry-panel"
   added: 2026-10-29
+- name: "amer-cn/dsh-token-insights"
+  added: 2026-12-24
 - name: "amer-cn/zcode-usage-stats"
   added: 2026-09-14
 - name: "americanjeff/modelspoke"
@@ -20356,6 +20468,8 @@
   added: 2026-08-31
 - name: "andy8647/dsh-automode"
   added: 2026-09-09
+- name: "andychengege/dsh-andy-workbench"
+  added: 2026-12-24
 - name: "andyfan1094/dsh-codebase-memory"
   added: 2026-09-01
 - name: "andyfan1094/dsh-devforge"
@@ -20664,6 +20778,10 @@
   added: 2026-10-21
 - name: "aokamoaki/dsh-stall-sentinel"
   added: 2026-09-04
+- name: "aokolab/dsh-hark-bridge"
+  added: 2026-12-24
+- name: "aokolab/ego-liveview"
+  added: 2026-12-24
 - name: "aoligei43211/dsh-bilibili-noter"
   added: 2026-12-05
 - name: "aoligei43211/dsh-customizer"
@@ -20816,6 +20934,8 @@
   added: 2026-12-03
 - name: "ar7wei/dsh-calendartask"
   added: 2026-11-26
+- name: "aragami0917/dsh-skill-butler"
+  added: 2026-12-24
 - name: "aragamiz/agyfast4dsh"
   added: 2026-12-20
 - name: "aram-mayhem-dsh"
@@ -20830,6 +20950,8 @@
   added: 2026-10-08
 - name: "arbeiter-bit/dsh-reedit"
   added: 2026-10-10
+- name: "arberchang/dsh-task-board"
+  added: 2026-12-24
 - name: "arborpopuli/dsh-agent-network"
   added: 2026-12-19
 - name: "arborsm/dsh-memory-plugin"
@@ -21240,6 +21362,8 @@
   added: 2026-12-03
 - name: "atclid/dsh-session-cost-bar"
   added: 2026-12-03
+- name: "atencheung1986/dsh-plugin-christmas-tree"
+  added: 2026-12-24
 - name: "athena4133s/dsh-write-image-video"
   added: 2026-11-25
 - name: "athnect/dsh-browser-annotator"
@@ -21704,6 +21828,8 @@
   added: 2026-09-10
 - name: "azkbzxf/dsh-account-balance-pill"
   added: 2026-10-19
+- name: "azkbzxf/dsh-retainpdf"
+  added: 2026-12-24
 - name: "azkbzxf/dsh-vscode-scrollbar"
   added: 2026-10-19
 - name: "azliar/dsh-skill-gallery"
@@ -21762,6 +21888,8 @@
   added: 2026-11-29
 - name: "b3ddd/dsh-conversation-recall"
   added: 2026-12-21
+- name: "b3ddd/dsh-hide-useless-conversations"
+  added: 2026-12-24
 - name: "b3ddd/dsh-project-workbench"
   added: 2026-12-21
 - name: "b612wang/dsh-ui-transparency"
@@ -22154,6 +22282,8 @@
   added: 2026-10-28
 - name: "bbfang2025-cyber/dsh-pet-voice-fishy"
   added: 2026-10-29
+- name: "bbgj-email/dsh-armor-breaker"
+  added: 2026-12-24
 - name: "bbpeople/dsh-archived-session-cleaner"
   added: 2026-10-23
 - name: "bbskye5008/dsh-task-runner"
@@ -22408,8 +22538,14 @@
   added: 2026-11-12
 - name: "beyondgu/klein-cat-pet"
   added: 2026-11-12
+- name: "beyongnd/dsh-go-routine"
+  added: 2026-12-24
+- name: "beyongnd/dsh-shift-planner"
+  added: 2026-12-24
 - name: "beyongnd/dsh-winready"
   added: 2026-12-23
+- name: "beyongnd/dsh-wristhub"
+  added: 2026-12-24
 - name: "bf185003/dsh-favicon-status"
   added: 2026-09-01
 - name: "bg8lng/dsh-openlist-sync"
@@ -22778,6 +22914,8 @@
   added: 2026-12-19
 - name: "blkot/dsh-usage-hub"
   added: 2026-11-17
+- name: "blockke/s7-200-smart-plc-skill"
+  added: 2026-12-24
 - name: "bloodarea/dsh-agent-team-presets"
   added: 2026-10-09
 - name: "bloodarea/dsh-agent-team-ui-testing"
@@ -22850,12 +22988,16 @@
   added: 2026-10-21
 - name: "bobbychina/dsh-wallet"
   added: 2026-09-23
+- name: "bobbyshop-vui/computeruseocr"
+  added: 2026-12-24
 - name: "bobcat848/dsh-calculator"
   added: 2026-09-01
 - name: "bobjia/dsh-context-milvus"
   added: 2026-09-14
 - name: "bobleer/dsh-acp-for-bitfun"
   added: 2026-08-31
+- name: "boboand31/dsh-produced-files"
+  added: 2026-12-24
 - name: "bobowsh/dsh-llm-opencode"
   added: 2026-09-01
 - name: "bobzhu0106/dsh-vibekey-voice"
@@ -23098,6 +23240,8 @@
   added: 2026-09-01
 - name: "bright-y/dsh-restart"
   added: 2026-09-01
+- name: "brightbear2026/no-ai-style-writing"
+  added: 2026-12-24
 - name: "brightbear2026/research-agent"
   added: 2026-12-23
 - name: "brighticy-williams/dsh-persona-circle"
@@ -23384,6 +23528,8 @@
   added: 2026-12-03
 - name: "c1ement314/dsh-clean-agent"
   added: 2026-11-07
+- name: "c1rdsk/dsh-goorch"
+  added: 2026-12-24
 - name: "c225820h/deepseek_harness-smb"
   added: 2026-11-25
 - name: "c225820h/dsh-smb"
@@ -23574,6 +23720,8 @@
   added: 2026-10-28
 - name: "caly250/dsh-voice-hotkey"
   added: 2026-10-28
+- name: "calye0414/dsh-hello-plugin"
+  added: 2026-12-24
 - name: "camik86/dsh-minimal-balance"
   added: 2026-11-07
 - name: "camik86/dsh-tarot-page"
@@ -24024,6 +24172,8 @@
   added: 2026-10-30
 - name: "cecilialove0616/dsh-power-mini"
   added: 2026-10-21
+- name: "cecilialove0616/dsh-temp-janitor"
+  added: 2026-12-24
 - name: "cedricxie366-stack/bossmode"
   added: 2026-10-21
 - name: "ceilcelia/dsh-travily-api"
@@ -24044,6 +24194,8 @@
   added: 2026-11-06
 - name: "cendo91/dsh-session-telemetry"
   added: 2026-11-09
+- name: "cendre-0714/dsh-plugin-sentry"
+  added: 2026-12-24
 - name: "cengcengcai-creator/dsh-ruleset"
   added: 2026-11-17
 - name: "cenhelm-y/dsh-chat-bridge-community"
@@ -24524,6 +24676,10 @@
   added: 2026-11-25
 - name: "chenhao233/pmnote-agent-plugin"
   added: 2026-11-10
+- name: "chenhongbo01/dsh-chatgpt-theme"
+  added: 2026-12-24
+- name: "chenhongbo01/dsh-deepsearch"
+  added: 2026-12-24
 - name: "chenhw-hjm/dsh-aha-tail"
   added: 2026-11-25
 - name: "chenjiamian/dsh-continue-button"
@@ -24632,6 +24788,8 @@
   added: 2026-11-17
 - name: "chenqianyu486-sys/dsh-zju-lecture-note"
   added: 2026-11-02
+- name: "chenqiaofou/dsh-crossover"
+  added: 2026-12-24
 - name: "chenqiuyushuang/dsh-nexus"
   added: 2026-09-08
 - name: "chenruot/dsh-sidebar-qa"
@@ -25064,6 +25222,12 @@
   added: 2026-11-26
 - name: "chucloudqi-cmyk/dsh-ecc"
   added: 2026-12-22
+- name: "chuge1206/dsh-plugin-liangwengu-status"
+  added: 2026-12-24
+- name: "chugou1/dsh-ima"
+  added: 2026-12-24
+- name: "chugou1/dsh-session-delete"
+  added: 2026-12-24
 - name: "chuheaiaiai/dsh-live-browser-privacy"
   added: 2026-12-01
 - name: "chuilian/dsh-prompt-polish"
@@ -25126,6 +25290,8 @@
   added: 2026-10-21
 - name: "chwb0505/dsh-archive-toolkit"
   added: 2026-11-12
+- name: "chwkr/dsh-plugins"
+  added: 2026-12-24
 - name: "chxiank/kairo-ai"
   added: 2026-12-19
 - name: "chy1021653908/want-to-type"
@@ -25154,6 +25320,8 @@
   added: 2026-10-09
 - name: "cilarx/dsh-attention-group"
   added: 2026-10-19
+- name: "cilawaller/dsh-cuda-monitor"
+  added: 2026-12-24
 - name: "cilawaller/dsh-goal-watchdog"
   added: 2026-12-23
 - name: "cilawaller/dsh-opencodego-buddy"
@@ -25288,6 +25456,8 @@
   added: 2026-09-01
 - name: "cl2458228286-creator/dsh-plugin-workbuddy-checkin"
   added: 2026-11-05
+- name: "cl920401/interview-studio"
+  added: 2026-12-24
 - name: "clair0314/dsh-ai-digest"
   added: 2026-11-12
 - name: "clair0314/dsh-bilibili-viral"
@@ -25552,6 +25722,8 @@
   added: 2026-10-26
 - name: "cnsmaple/dsh-open-in-editor"
   added: 2026-08-31
+- name: "cnunicorn6/dsh-plugin-phoenix-trace"
+  added: 2026-12-24
 - name: "cnwutianhao/dsh-safe-workflow"
   added: 2026-09-01
 - name: "cnwxi/dsh-account-balance"
@@ -25720,6 +25892,8 @@
   added: 2026-12-10
 - name: "colin4k/dsh-workboard"
   added: 2026-12-09
+- name: "colincnc/dsh-ask-around"
+  added: 2026-12-24
 - name: "collab-canvas"
   added: 2026-10-03
 - name: "collab-pair"
@@ -25970,10 +26144,14 @@
   added: 2026-09-23
 - name: "crazyhao/dsh-pet-venti"
   added: 2026-11-09
+- name: "crazyjosens/dsh-plugin-moxia"
+  added: 2026-12-24
 - name: "crazypighead/dsh-plugin-agents-loader"
   added: 2026-09-29
 - name: "crazyshout/dsh-ssh-remote"
   added: 2026-08-31
+- name: "crazzyhuang/dsh-wechat-voice"
+  added: 2026-12-24
 - name: "crease123/dsh-journal-calendar"
   added: 2026-10-04
 - name: "create-dsh-app"
@@ -25998,6 +26176,8 @@
   added: 2026-11-08
 - name: "creatjy/dsh-plugin-update-entry"
   added: 2026-11-12
+- name: "creekmoon/dsh-token-statistics"
+  added: 2026-12-24
 - name: "creeperrilakkuma-creator/dsh-mc-zdy-all"
   added: 2026-12-03
 - name: "creght-dev/skills"
@@ -26110,6 +26290,8 @@
   added: 2026-10-04
 - name: "cssn12333/dsh-antigravity-prism"
   added: 2026-11-28
+- name: "cssop/dsh-theme-lumen"
+  added: 2026-12-24
 - name: "cstarc/dsh-skill-mcp-bridge"
   added: 2026-09-01
 - name: "cstyx1990-design/dsh-mao-method"
@@ -26132,6 +26314,8 @@
   added: 2026-09-01
 - name: "cterkitty/dsh-cache-meter"
   added: 2026-12-21
+- name: "ctf-duya112/dsh-solid-memory"
+  added: 2026-12-24
 - name: "ctrlasistent/dsh-tts-supertonic"
   added: 2026-11-17
 - name: "ctrlasistent/dsh-voice-parlaspeech-hr"
@@ -26314,6 +26498,8 @@
   added: 2026-09-01
 - name: "cyber-particle"
   added: 2026-08-31
+- name: "cyber-shi/dsh-plugin-whale-butler"
+  added: 2026-12-24
 - name: "cyberbutterfly0/dsh-pip-window"
   added: 2026-10-15
 - name: "cybercoder-bytewizard/dsh-liquid-glass-balance-card-enhanced"
@@ -26560,6 +26746,10 @@
   added: 2026-09-01
 - name: "daerwen122/dsh-cpp-compiler"
   added: 2026-11-17
+- name: "dafeiyu-games/dsh-midi-analyze"
+  added: 2026-12-24
+- name: "dafeiyu-games/dsh-midi-render"
+  added: 2026-12-24
 - name: "dafeiyytxp/dsh-xiaoyu-memory"
   added: 2026-12-18
 - name: "dafenqirunrunrun/dsh-team-war-room-plugin"
@@ -26608,6 +26798,8 @@
   added: 2026-10-19
 - name: "daimingxing/dsh-session-recycle"
   added: 2026-10-19
+- name: "daipotato252/dsh-dev-kickoff"
+  added: 2026-12-24
 - name: "daishaodong/dsh-task-center"
   added: 2026-11-25
 - name: "daisy2048/dsh-captain-call"
@@ -26704,6 +26896,8 @@
   added: 2026-12-07
 - name: "daniei-chen/dsh-token-insight"
   added: 2026-10-21
+- name: "daniel7703/dsh-openspec"
+  added: 2026-12-24
 - name: "daniel92q/dsh-sidebar-footer-stack"
   added: 2026-09-26
 - name: "danieldu168/dsh-stash"
@@ -26910,6 +27104,8 @@
   added: 2026-12-13
 - name: "dawn-471/foresight"
   added: 2026-10-28
+- name: "dawn-zz/dsh-pet-reminder"
+  added: 2026-12-24
 - name: "dawn-zz/dsh-proactive-chat"
   added: 2026-12-07
 - name: "dawn388887/dsh-fileview"
@@ -27570,6 +27766,8 @@
   added: 2026-08-31
 - name: "deepseek-pet"
   added: 2026-08-31
+- name: "deepseek-pet-plugin"
+  added: 2026-12-24
 - name: "deepseek-plastic-memory"
   added: 2026-10-28
 - name: "deepseek-plugin"
@@ -28138,6 +28336,8 @@
   added: 2026-12-23
 - name: "dingzhen-114514/dsh-wallpaper"
   added: 2026-11-05
+- name: "dingzhen159/dsh-fatfish-tank"
+  added: 2026-12-24
 - name: "dingzy53/dsh-plugin-chat-mode"
   added: 2026-12-04
 - name: "dinhdev666/dsh-game-studio"
@@ -28432,6 +28632,10 @@
   added: 2026-10-04
 - name: "donglin027/dsh-session-cleanup"
   added: 2026-11-13
+- name: "donglingyu12/dsh-plugin-ai-office-wechat"
+  added: 2026-12-24
+- name: "donglingyu12/dsh-wechat-relay"
+  added: 2026-12-24
 - name: "dongliuwuzhong-arch/dsh-purge"
   added: 2026-10-30
 - name: "dongliuwuzhong-arch/dsh-purge-021rc2"
@@ -28536,6 +28740,8 @@
   added: 2026-09-01
 - name: "dongsheng123132/xiapan-music"
   added: 2026-10-28
+- name: "dongshishuinian/dsh-thinking-process-colors"
+  added: 2026-12-24
 - name: "dongx114/opencode-go-usage"
   added: 2026-11-25
 - name: "dongyeeming/dsh-peak-pause"
@@ -28678,6 +28884,8 @@
   added: 2026-11-05
 - name: "draft-canvas-dsh"
   added: 2026-11-29
+- name: "draftcodelab/dsh-wake-gate"
+  added: 2026-12-24
 - name: "dragan2023/dsh-workspace-default-dir"
   added: 2026-09-01
 - name: "dragoncdj/dsh-devship"
@@ -29842,6 +30050,8 @@
   added: 2026-11-16
 - name: "dsh-ai-dream"
   added: 2026-11-23
+- name: "dsh-ai-engram"
+  added: 2026-12-24
 - name: "dsh-ai-for-memory"
   added: 2026-11-24
 - name: "dsh-ai-game-server"
@@ -29876,6 +30086,8 @@
   added: 2026-11-23
 - name: "dsh-ai-permission-gate"
   added: 2026-12-19
+- name: "dsh-ai-plugin-manager"
+  added: 2026-12-24
 - name: "dsh-ai-pm"
   added: 2026-09-01
 - name: "dsh-ai-prompt-optimizer"
@@ -30036,6 +30248,8 @@
   added: 2026-09-11
 - name: "dsh-aliyun-quota"
   added: 2026-11-05
+- name: "dsh-aliyun-student-coupon"
+  added: 2026-12-24
 - name: "dsh-aliyun-voucher"
   added: 2026-12-16
 - name: "dsh-aliyundrive-plugin"
@@ -30174,6 +30388,8 @@
   added: 2026-11-12
 - name: "dsh-anima-tags"
   added: 2026-09-04
+- name: "dsh-animate-kit"
+  added: 2026-12-24
 - name: "dsh-animation-optimization"
   added: 2026-08-28
 - name: "dsh-animation-principles"
@@ -30384,6 +30600,8 @@
   added: 2026-10-24
 - name: "dsh-api-key-pool"
   added: 2026-09-02
+- name: "dsh-api-lab"
+  added: 2026-12-24
 - name: "dsh-api-ledger"
   added: 2026-09-22
 - name: "dsh-api-limit"
@@ -31082,6 +31300,8 @@
   added: 2026-11-30
 - name: "dsh-attention-inbox"
   added: 2026-11-05
+- name: "dsh-attention-light"
+  added: 2026-12-24
 - name: "dsh-attention-notifier"
   added: 2026-10-17
 - name: "dsh-attention-notify"
@@ -31374,6 +31594,8 @@
   added: 2026-09-04
 - name: "dsh-automation-center"
   added: 2026-08-25
+- name: "dsh-automation-hub"
+  added: 2026-12-24
 - name: "dsh-automation-log"
   added: 2026-11-16
 - name: "dsh-automation-monitor"
@@ -31414,6 +31636,8 @@
   added: 2026-10-26
 - name: "dsh-avatar-plus"
   added: 2026-11-30
+- name: "dsh-avbrief"
+  added: 2026-12-24
 - name: "dsh-average"
   added: 2026-09-01
 - name: "dsh-awake"
@@ -32432,6 +32656,8 @@
   added: 2026-12-16
 - name: "dsh-board"
   added: 2026-08-25
+- name: "dsh-bob-studio"
+  added: 2026-12-24
 - name: "dsh-bocha-web-search-plugin"
   added: 2026-10-12
 - name: "dsh-body"
@@ -32582,6 +32808,8 @@
   added: 2026-08-30
 - name: "dsh-brainstorming"
   added: 2026-11-04
+- name: "dsh-brake"
+  added: 2026-12-24
 - name: "dsh-branch-aside"
   added: 2026-12-04
 - name: "dsh-branch-cleaner"
@@ -32628,6 +32856,8 @@
   added: 2026-09-01
 - name: "dsh-bread-recipe"
   added: 2026-09-01
+- name: "dsh-breadboard-graph"
+  added: 2026-12-24
 - name: "dsh-break-glass-settlement-proof"
   added: 2026-09-01
 - name: "dsh-breakeven"
@@ -32776,6 +33006,8 @@
   added: 2026-11-23
 - name: "dsh-browser4"
   added: 2026-08-25
+- name: "dsh-browserbox"
+  added: 2026-12-24
 - name: "dsh-browserpaw"
   added: 2026-11-23
 - name: "dsh-browseruse"
@@ -33032,6 +33264,8 @@
   added: 2026-09-01
 - name: "dsh-cake-recipe"
   added: 2026-09-01
+- name: "dsh-cal"
+  added: 2026-12-24
 - name: "dsh-cal2j"
   added: 2026-09-01
 - name: "dsh-calc"
@@ -33416,6 +33650,8 @@
   added: 2026-11-29
 - name: "dsh-charter"
   added: 2026-10-24
+- name: "dsh-chartforge"
+  added: 2026-12-24
 - name: "dsh-chartlab"
   added: 2026-09-01
 - name: "dsh-chase-send-plugin"
@@ -33696,6 +33932,8 @@
   added: 2026-11-02
 - name: "dsh-chef"
   added: 2026-09-21
+- name: "dsh-chelaile-transit"
+  added: 2026-12-24
 - name: "dsh-chem"
   added: 2026-09-04
 - name: "dsh-chemdraw-toolkit"
@@ -34392,6 +34630,8 @@
   added: 2026-12-16
 - name: "dsh-cnb"
   added: 2026-11-29
+- name: "dsh-cnb-credits"
+  added: 2026-12-24
 - name: "dsh-cnb2api"
   added: 2026-11-23
 - name: "dsh-cnblogs"
@@ -34402,6 +34642,8 @@
   added: 2026-09-01
 - name: "dsh-cobalt"
   added: 2026-09-01
+- name: "dsh-cobalt-motion"
+  added: 2026-12-24
 - name: "dsh-cobweb"
   added: 2026-12-20
 - name: "dsh-cockpit"
@@ -34584,6 +34826,8 @@
   added: 2026-09-01
 - name: "dsh-codex"
   added: 2026-08-31
+- name: "dsh-codex-acp"
+  added: 2026-12-24
 - name: "dsh-codex-adapter"
   added: 2026-09-14
 - name: "dsh-codex-agent"
@@ -34920,6 +35164,8 @@
   added: 2026-10-05
 - name: "dsh-comfyui-link"
   added: 2026-11-23
+- name: "dsh-comfyui-mcp"
+  added: 2026-12-24
 - name: "dsh-comfyui-node-development"
   added: 2026-09-04
 - name: "dsh-comfyui-panel"
@@ -35342,6 +35588,8 @@
   added: 2026-11-26
 - name: "dsh-concise"
   added: 2026-09-04
+- name: "dsh-concord-wake"
+  added: 2026-12-24
 - name: "dsh-concurrency"
   added: 2026-09-01
 - name: "dsh-concurrency-guard"
@@ -35414,10 +35662,14 @@
   added: 2026-12-20
 - name: "dsh-connect-agnes-token-plan"
   added: 2026-10-03
+- name: "dsh-connect-any"
+  added: 2026-12-24
 - name: "dsh-connect-atomcode"
   added: 2026-10-17
 - name: "dsh-connect-codearts"
   added: 2026-11-23
+- name: "dsh-connect-codem"
+  added: 2026-12-24
 - name: "dsh-connect-codex"
   added: 2026-12-22
 - name: "dsh-connect-credits"
@@ -35534,6 +35786,8 @@
   added: 2026-09-01
 - name: "dsh-contact"
   added: 2026-09-04
+- name: "dsh-content-guard"
+  added: 2026-12-24
 - name: "dsh-content-lab"
   added: 2026-09-01
 - name: "dsh-content-library"
@@ -35654,6 +35908,8 @@
   added: 2026-09-04
 - name: "dsh-context-presets"
   added: 2026-12-12
+- name: "dsh-context-prompt-enhancer"
+  added: 2026-12-24
 - name: "dsh-context-provenance"
   added: 2026-08-31
 - name: "dsh-context-proxy"
@@ -35856,6 +36112,8 @@
   added: 2026-09-01
 - name: "dsh-conversation-rail"
   added: 2026-09-01
+- name: "dsh-conversation-recall"
+  added: 2026-12-24
 - name: "dsh-conversation-recycle-bin"
   added: 2026-10-19
 - name: "dsh-conversation-rewind"
@@ -36270,6 +36528,8 @@
   added: 2026-09-01
 - name: "dsh-cron-scheduler"
   added: 2026-08-25
+- name: "dsh-cronkit"
+  added: 2026-12-24
 - name: "dsh-cronops"
   added: 2026-11-23
 - name: "dsh-crop-factor"
@@ -36348,6 +36608,8 @@
   added: 2026-09-01
 - name: "dsh-ctrl-enter-submit"
   added: 2026-08-26
+- name: "dsh-ctrl-p"
+  added: 2026-12-24
 - name: "dsh-ctrl-wheel-zoom"
   added: 2026-10-17
 - name: "dsh-ctrl-zoom"
@@ -37316,6 +37578,8 @@
   added: 2026-11-13
 - name: "dsh-deskpet"
   added: 2026-08-28
+- name: "dsh-desks"
+  added: 2026-12-24
 - name: "dsh-desktop"
   added: 2026-08-31
 - name: "dsh-desktop-alert"
@@ -37728,6 +37992,8 @@
   added: 2026-08-25
 - name: "dsh-dingtalk-connector"
   added: 2026-11-09
+- name: "dsh-dingtalk-context"
+  added: 2026-12-24
 - name: "dsh-dingtalk-self"
   added: 2026-10-30
 - name: "dsh-diorama"
@@ -39136,6 +39402,8 @@
   added: 2026-09-04
 - name: "dsh-exomind"
   added: 2026-11-12
+- name: "dsh-exp-stats-bedding"
+  added: 2026-12-24
 - name: "dsh-expense"
   added: 2026-09-04
 - name: "dsh-expense-claim-check"
@@ -39378,6 +39646,8 @@
   added: 2026-11-08
 - name: "dsh-fast-reply"
   added: 2026-11-23
+- name: "dsh-fast-sync"
+  added: 2026-12-24
 - name: "dsh-fast-term"
   added: 2026-10-21
 - name: "dsh-faster-compress"
@@ -39572,12 +39842,16 @@
   added: 2026-09-04
 - name: "dsh-figma-browser"
   added: 2026-11-12
+- name: "dsh-figma-ex-mcp"
+  added: 2026-12-24
 - name: "dsh-figma-local-mcp"
   added: 2026-08-28
 - name: "dsh-figma-mcp"
   added: 2026-09-19
 - name: "dsh-figma-spec"
   added: 2026-12-23
+- name: "dsh-figma-to-code-design-qa-mockmend"
+  added: 2026-12-24
 - name: "dsh-figma-to-lottie"
   added: 2026-09-02
 - name: "dsh-figmark"
@@ -40250,6 +40524,8 @@
   added: 2026-12-18
 - name: "dsh-free-buddy-fix"
   added: 2026-12-08
+- name: "dsh-free-everyday"
+  added: 2026-12-24
 - name: "dsh-free-games"
   added: 2026-08-31
 - name: "dsh-free-image"
@@ -40816,6 +41092,8 @@
   added: 2026-12-10
 - name: "dsh-git-bugfix"
   added: 2026-12-06
+- name: "dsh-git-card"
+  added: 2026-12-24
 - name: "dsh-git-chain"
   added: 2026-09-01
 - name: "dsh-git-changes"
@@ -40934,6 +41212,8 @@
   added: 2026-10-25
 - name: "dsh-gitea"
   added: 2026-10-25
+- name: "dsh-gitea-cli"
+  added: 2026-12-24
 - name: "dsh-gitea-search"
   added: 2026-10-17
 - name: "dsh-gitee-chat"
@@ -41280,6 +41560,8 @@
   added: 2026-09-01
 - name: "dsh-goal-scaffold"
   added: 2026-09-02
+- name: "dsh-goal-watchdog"
+  added: 2026-12-24
 - name: "dsh-goalmesh-workspace"
   added: 2026-09-04
 - name: "dsh-goalprior"
@@ -41292,6 +41574,8 @@
   added: 2026-12-07
 - name: "dsh-godot-game-studio"
   added: 2026-09-04
+- name: "dsh-godot-mcp"
+  added: 2026-12-24
 - name: "dsh-godot-play"
   added: 2026-09-04
 - name: "dsh-godot-preview"
@@ -41606,6 +41890,8 @@
   added: 2026-09-02
 - name: "dsh-guard-degen"
   added: 2026-10-31
+- name: "dsh-guard-desk"
+  added: 2026-12-24
 - name: "dsh-guard-hooks"
   added: 2026-08-28
 - name: "dsh-guard-labs-evidence-check"
@@ -41952,6 +42238,8 @@
   added: 2026-11-17
 - name: "dsh-health-reminder"
   added: 2026-09-04
+- name: "dsh-health-workbench"
+  added: 2026-12-24
 - name: "dsh-healthcheck"
   added: 2026-09-01
 - name: "dsh-healthkit"
@@ -42086,6 +42374,8 @@
   added: 2026-10-08
 - name: "dsh-hide-session-time"
   added: 2026-12-16
+- name: "dsh-hide-sessions"
+  added: 2026-12-24
 - name: "dsh-hide-update-badge"
   added: 2026-10-30
 - name: "dsh-hide-workspaces"
@@ -42536,6 +42826,8 @@
   added: 2026-10-17
 - name: "dsh-i18n-ja-core"
   added: 2026-10-17
+- name: "dsh-iac"
+  added: 2026-12-24
 - name: "dsh-iar-cspy"
   added: 2026-11-10
 - name: "dsh-icd-rule-check"
@@ -42854,6 +43146,8 @@
   added: 2026-11-26
 - name: "dsh-imagine"
   added: 2026-11-23
+- name: "dsh-imaging-plugin"
+  added: 2026-12-24
 - name: "dsh-imessage"
   added: 2026-08-28
 - name: "dsh-img"
@@ -42964,6 +43258,8 @@
   added: 2026-09-04
 - name: "dsh-infra"
   added: 2026-09-04
+- name: "dsh-ingest"
+  added: 2026-12-24
 - name: "dsh-ingredient"
   added: 2026-09-01
 - name: "dsh-inherit"
@@ -43086,6 +43382,8 @@
   added: 2026-09-04
 - name: "dsh-input-traffic"
   added: 2026-09-01
+- name: "dsh-inquiry"
+  added: 2026-12-24
 - name: "dsh-insider-workspace"
   added: 2026-09-04
 - name: "dsh-insight"
@@ -43192,6 +43490,8 @@
   added: 2026-09-04
 - name: "dsh-interview-prep"
   added: 2026-09-01
+- name: "dsh-intheloop"
+  added: 2026-12-24
 - name: "dsh-intranet-skill-hub"
   added: 2026-12-07
 - name: "dsh-invariants"
@@ -43448,6 +43748,8 @@
   added: 2026-11-29
 - name: "dsh-issue2pr"
   added: 2026-08-30
+- name: "dsh-issues"
+  added: 2026-12-24
 - name: "dsh-istanbul-city"
   added: 2026-09-01
 - name: "dsh-itab"
@@ -43486,12 +43788,18 @@
   added: 2026-09-04
 - name: "dsh-jd"
   added: 2026-09-04
+- name: "dsh-jdxb"
+  added: 2026-12-24
 - name: "dsh-jemis"
   added: 2026-10-06
 - name: "dsh-jenkins"
   added: 2026-08-25
+- name: "dsh-jenkins-panel"
+  added: 2026-12-24
 - name: "dsh-jenkins-plugin"
   added: 2026-10-08
+- name: "dsh-jenkins-release"
+  added: 2026-12-24
 - name: "dsh-jesse"
   added: 2026-11-23
 - name: "dsh-jetbrains-theme"
@@ -43712,6 +44020,8 @@
   added: 2026-11-23
 - name: "dsh-junjun-transit"
   added: 2026-11-24
+- name: "dsh-junpeng-jia"
+  added: 2026-12-24
 - name: "dsh-jupiter"
   added: 2026-09-01
 - name: "dsh-jupyter"
@@ -43850,6 +44160,8 @@
   added: 2026-10-21
 - name: "dsh-keysafe"
   added: 2026-09-04
+- name: "dsh-keyseam"
+  added: 2026-12-24
 - name: "dsh-keystore"
   added: 2026-09-04
 - name: "dsh-keyvault"
@@ -44326,6 +44638,8 @@
   added: 2026-11-10
 - name: "dsh-layered-memory"
   added: 2026-08-28
+- name: "dsh-layered-memory-client"
+  added: 2026-12-24
 - name: "dsh-layers-hippocampus"
   added: 2026-11-05
 - name: "dsh-layout"
@@ -44344,8 +44658,12 @@
   added: 2026-11-30
 - name: "dsh-lazy-tools-lite"
   added: 2026-12-16
+- name: "dsh-lazygit"
+  added: 2026-12-24
 - name: "dsh-lazygit-plugin"
   added: 2026-10-13
+- name: "dsh-lazyvim"
+  added: 2026-12-24
 - name: "dsh-lb2kg"
   added: 2026-09-01
 - name: "dsh-lbank"
@@ -44446,6 +44764,8 @@
   added: 2026-08-31
 - name: "dsh-legal-intake"
   added: 2026-11-01
+- name: "dsh-legal-preset"
+  added: 2026-12-24
 - name: "dsh-legal-schedule"
   added: 2026-09-14
 - name: "dsh-legal-suite"
@@ -44676,6 +44996,8 @@
   added: 2026-10-09
 - name: "dsh-lit-harvest"
   added: 2026-11-12
+- name: "dsh-lit-hub"
+  added: 2026-12-24
 - name: "dsh-lit-library"
   added: 2026-10-30
 - name: "dsh-lit-search"
@@ -45530,6 +45852,8 @@
   added: 2026-10-17
 - name: "dsh-mac-vision"
   added: 2026-08-28
+- name: "dsh-machine-manager"
+  added: 2026-12-24
 - name: "dsh-maclens"
   added: 2026-08-31
 - name: "dsh-macos"
@@ -45618,12 +45942,16 @@
   added: 2026-09-04
 - name: "dsh-mailbox-local"
   added: 2026-11-28
+- name: "dsh-mailgate"
+  added: 2026-12-24
 - name: "dsh-mailgun"
   added: 2026-11-16
 - name: "dsh-main-file-tabs"
   added: 2026-10-30
 - name: "dsh-make-exercise-routine"
   added: 2026-11-30
+- name: "dsh-makeit"
+  added: 2026-12-24
 - name: "dsh-makerworld"
   added: 2026-12-16
 - name: "dsh-makeup-steps"
@@ -46198,6 +46526,8 @@
   added: 2026-09-05
 - name: "dsh-media-lens"
   added: 2026-10-19
+- name: "dsh-media-look"
+  added: 2026-12-24
 - name: "dsh-media-monorepo"
   added: 2026-09-04
 - name: "dsh-media-preview"
@@ -46316,6 +46646,8 @@
   added: 2026-12-16
 - name: "dsh-memj"
   added: 2026-10-10
+- name: "dsh-memkernel"
+  added: 2026-12-24
 - name: "dsh-memledger"
   added: 2026-11-25
 - name: "dsh-memo-ilife"
@@ -47126,6 +47458,8 @@
   added: 2026-11-30
 - name: "dsh-mobile-connector"
   added: 2026-10-30
+- name: "dsh-mobile-console"
+  added: 2026-12-24
 - name: "dsh-mobile-control"
   added: 2026-08-31
 - name: "dsh-mobile-core"
@@ -47964,10 +48298,14 @@
   added: 2026-11-12
 - name: "dsh-my-cost"
   added: 2026-09-04
+- name: "dsh-my-desktop"
+  added: 2026-12-24
 - name: "dsh-my-favorites"
   added: 2026-09-04
 - name: "dsh-my-go"
   added: 2026-08-28
+- name: "dsh-my-message-outline"
+  added: 2026-12-24
 - name: "dsh-my-phone"
   added: 2026-11-03
 - name: "dsh-my-plugin"
@@ -48354,6 +48692,8 @@
   added: 2026-09-01
 - name: "dsh-no-workspace"
   added: 2026-09-01
+- name: "dsh-nobody-memory"
+  added: 2026-12-24
 - name: "dsh-noc-memory"
   added: 2026-08-25
 - name: "dsh-noca"
@@ -48400,6 +48740,8 @@
   added: 2026-09-22
 - name: "dsh-norm-spec"
   added: 2026-09-04
+- name: "dsh-normalization"
+  added: 2026-12-24
 - name: "dsh-norms"
   added: 2026-11-28
 - name: "dsh-northstar"
@@ -48860,6 +49202,8 @@
   added: 2026-09-14
 - name: "dsh-office-tools"
   added: 2026-08-25
+- name: "dsh-officegen"
+  added: 2026-12-24
 - name: "dsh-official-cleanup"
   added: 2026-10-19
 - name: "dsh-official-document-mode"
@@ -48996,6 +49340,8 @@
   added: 2026-12-20
 - name: "dsh-omni-link"
   added: 2026-12-22
+- name: "dsh-omni-link-bslab"
+  added: 2026-12-24
 - name: "dsh-omni-router"
   added: 2026-09-01
 - name: "dsh-omni-vision"
@@ -49022,6 +49368,8 @@
   added: 2026-10-03
 - name: "dsh-onboard"
   added: 2026-09-04
+- name: "dsh-onboard-sync"
+  added: 2026-12-24
 - name: "dsh-onboarding-check"
   added: 2026-11-23
 - name: "dsh-oncall"
@@ -49118,6 +49466,8 @@
   added: 2026-08-25
 - name: "dsh-open-folder"
   added: 2026-08-31
+- name: "dsh-open-folder-vscode"
+  added: 2026-12-24
 - name: "dsh-open-in"
   added: 2026-08-28
 - name: "dsh-open-in-app"
@@ -49200,6 +49550,8 @@
   added: 2026-10-24
 - name: "dsh-opencode-bridge"
   added: 2026-10-19
+- name: "dsh-opencode-classic-sidebar"
+  added: 2026-12-24
 - name: "dsh-opencode-cli"
   added: 2026-08-28
 - name: "dsh-opencode-cli-bridge"
@@ -49308,6 +49660,10 @@
   added: 2026-12-12
 - name: "dsh-opencode-status"
   added: 2026-08-25
+- name: "dsh-opencode-task-agents"
+  added: 2026-12-24
+- name: "dsh-opencode-theme"
+  added: 2026-12-24
 - name: "dsh-opencode-tui"
   added: 2026-08-31
 - name: "dsh-opencode-tui-theme"
@@ -49430,6 +49786,8 @@
   added: 2026-08-31
 - name: "dsh-ops-lite"
   added: 2026-10-17
+- name: "dsh-ops-pilot"
+  added: 2026-12-24
 - name: "dsh-ops-pro"
   added: 2026-11-24
 - name: "dsh-ops-pure"
@@ -49892,6 +50250,8 @@
   added: 2026-11-17
 - name: "dsh-patent-figure-annotation"
   added: 2026-10-10
+- name: "dsh-patent-fto"
+  added: 2026-12-24
 - name: "dsh-patent-invalidation-pptx"
   added: 2026-10-14
 - name: "dsh-patent-number-stamp"
@@ -50622,6 +50982,8 @@
   added: 2026-09-04
 - name: "dsh-pipeline-xhs"
   added: 2026-11-23
+- name: "dsh-pipem"
+  added: 2026-12-24
 - name: "dsh-pirate-mode"
   added: 2026-11-23
 - name: "dsh-pixel-companion"
@@ -50632,6 +50994,8 @@
   added: 2026-09-01
 - name: "dsh-pixel-liangzu"
   added: 2026-09-01
+- name: "dsh-pixel-mascots"
+  added: 2026-12-24
 - name: "dsh-pixel-office"
   added: 2026-11-07
 - name: "dsh-pixel-pet"
@@ -50676,6 +51040,8 @@
   added: 2026-09-01
 - name: "dsh-pkill-guard"
   added: 2026-12-16
+- name: "dsh-pkm"
+  added: 2026-12-24
 - name: "dsh-pku-cluster"
   added: 2026-10-30
 - name: "dsh-pkulaw"
@@ -50872,6 +51238,8 @@
   added: 2026-12-11
 - name: "dsh-plugin-agent-monitor"
   added: 2026-09-10
+- name: "dsh-plugin-agent-note"
+  added: 2026-12-24
 - name: "dsh-plugin-agent-notifications"
   added: 2026-10-26
 - name: "dsh-plugin-agent-tree"
@@ -52122,6 +52490,8 @@
   added: 2026-11-08
 - name: "dsh-plugin-lyrouter-media"
   added: 2026-12-16
+- name: "dsh-plugin-m10-crm"
+  added: 2026-12-24
 - name: "dsh-plugin-m10-erp"
   added: 2026-12-01
 - name: "dsh-plugin-magi"
@@ -52192,6 +52562,8 @@
   added: 2026-10-28
 - name: "dsh-plugin-mcp-ui"
   added: 2026-09-28
+- name: "dsh-plugin-md-editor"
+  added: 2026-12-24
 - name: "dsh-plugin-md-outline"
   added: 2026-09-01
 - name: "dsh-plugin-md-preview"
@@ -52818,6 +53190,8 @@
   added: 2026-09-02
 - name: "dsh-plugin-runcat-inventory"
   added: 2026-09-01
+- name: "dsh-plugin-runtime-gate"
+  added: 2026-12-24
 - name: "dsh-plugin-saare"
   added: 2026-09-04
 - name: "dsh-plugin-saber"
@@ -53364,6 +53738,8 @@
   added: 2026-09-01
 - name: "dsh-plugin-trajectory-tracker"
   added: 2026-09-22
+- name: "dsh-plugin-translate-flow"
+  added: 2026-12-24
 - name: "dsh-plugin-translate-selection"
   added: 2026-10-14
 - name: "dsh-plugin-translation"
@@ -53500,6 +53876,8 @@
   added: 2026-11-23
 - name: "dsh-plugin-voice-chat"
   added: 2026-12-18
+- name: "dsh-plugin-voice-cli"
+  added: 2026-12-24
 - name: "dsh-plugin-voice-input"
   added: 2026-09-04
 - name: "dsh-plugin-voice-input-demo"
@@ -53880,6 +54258,8 @@
   added: 2026-11-01
 - name: "dsh-policy-waiver-proof"
   added: 2026-09-01
+- name: "dsh-policylens"
+  added: 2026-12-24
 - name: "dsh-polish"
   added: 2026-09-04
 - name: "dsh-polish-pick"
@@ -54192,6 +54572,8 @@
   added: 2026-09-04
 - name: "dsh-preset-minimal-pwsh"
   added: 2026-09-04
+- name: "dsh-preset-persona"
+  added: 2026-12-24
 - name: "dsh-preset-ptc-lean"
   added: 2026-11-17
 - name: "dsh-preset-rea"
@@ -54374,6 +54756,8 @@
   added: 2026-09-01
 - name: "dsh-product"
   added: 2026-09-04
+- name: "dsh-product-demo-video-maker-screen-recorder-demoredo"
+  added: 2026-12-24
 - name: "dsh-product-dev"
   added: 2026-11-12
 - name: "dsh-product-flow"
@@ -54664,6 +55048,8 @@
   added: 2026-08-25
 - name: "dsh-prompt-gate"
   added: 2026-11-23
+- name: "dsh-prompt-ghost"
+  added: 2026-12-24
 - name: "dsh-prompt-hardener"
   added: 2026-09-29
 - name: "dsh-prompt-history"
@@ -55208,6 +55594,8 @@
   added: 2026-11-02
 - name: "dsh-qol"
   added: 2026-09-18
+- name: "dsh-qols"
+  added: 2026-12-24
 - name: "dsh-qps-calc"
   added: 2026-09-02
 - name: "dsh-qq-access"
@@ -55446,6 +55834,8 @@
   added: 2026-12-05
 - name: "dsh-quick-explain"
   added: 2026-10-21
+- name: "dsh-quick-find"
+  added: 2026-12-24
 - name: "dsh-quick-input"
   added: 2026-10-08
 - name: "dsh-quick-invoke"
@@ -55462,6 +55852,8 @@
   added: 2026-09-02
 - name: "dsh-quick-prompt"
   added: 2026-10-21
+- name: "dsh-quick-publish"
+  added: 2026-12-24
 - name: "dsh-quick-recipes"
   added: 2026-09-02
 - name: "dsh-quick-replies"
@@ -55780,6 +56172,8 @@
   added: 2026-11-12
 - name: "dsh-rea-restore"
   added: 2026-11-27
+- name: "dsh-rea-video"
+  added: 2026-12-24
 - name: "dsh-rea-workbench"
   added: 2026-10-21
 - name: "dsh-reach"
@@ -55970,6 +56364,8 @@
   added: 2026-08-25
 - name: "dsh-recorder-card"
   added: 2026-11-03
+- name: "dsh-recording-minutes"
+  added: 2026-12-24
 - name: "dsh-recording-studio"
   added: 2026-12-19
 - name: "dsh-recover-context"
@@ -56044,6 +56440,8 @@
   added: 2026-08-25
 - name: "dsh-reference-frames"
   added: 2026-11-10
+- name: "dsh-reference-lens"
+  added: 2026-12-24
 - name: "dsh-reference-render"
   added: 2026-10-06
 - name: "dsh-reference-session-collector"
@@ -56402,6 +56800,8 @@
   added: 2026-11-26
 - name: "dsh-reply-style"
   added: 2026-12-16
+- name: "dsh-reply-suggestion"
+  added: 2026-12-24
 - name: "dsh-repo"
   added: 2026-10-31
 - name: "dsh-repo-analyzer"
@@ -56512,6 +56912,8 @@
   added: 2026-11-23
 - name: "dsh-research-first"
   added: 2026-09-01
+- name: "dsh-research-flow"
+  added: 2026-12-24
 - name: "dsh-research-kit"
   added: 2026-11-27
 - name: "dsh-research-library"
@@ -56684,6 +57086,8 @@
   added: 2026-09-04
 - name: "dsh-resume-kit"
   added: 2026-11-25
+- name: "dsh-resume-latex"
+  added: 2026-12-24
 - name: "dsh-resume-on-restart"
   added: 2026-09-01
 - name: "dsh-resume-optimizer-jd-match-cvtailor"
@@ -56746,6 +57150,8 @@
   added: 2026-08-28
 - name: "dsh-review-cn"
   added: 2026-09-04
+- name: "dsh-review-desk"
+  added: 2026-12-24
 - name: "dsh-review-format-guard"
   added: 2026-10-29
 - name: "dsh-review-graph"
@@ -57354,6 +57760,8 @@
   added: 2026-12-21
 - name: "dsh-saynext"
   added: 2026-11-23
+- name: "dsh-sbom"
+  added: 2026-12-24
 - name: "dsh-scaffold"
   added: 2026-09-02
 - name: "dsh-scalp-issue"
@@ -57536,6 +57944,8 @@
   added: 2026-09-01
 - name: "dsh-screenshot-bridge"
   added: 2026-11-23
+- name: "dsh-screenshot-bslab"
+  added: 2026-12-24
 - name: "dsh-screenshot-button"
   added: 2026-12-22
 - name: "dsh-screenshot-capture"
@@ -58184,6 +58594,8 @@
   added: 2026-11-16
 - name: "dsh-session-deliverables"
   added: 2026-11-02
+- name: "dsh-session-desk"
+  added: 2026-12-24
 - name: "dsh-session-detox"
   added: 2026-11-24
 - name: "dsh-session-digest"
@@ -58878,6 +59290,8 @@
   added: 2026-09-02
 - name: "dsh-seychelles"
   added: 2026-09-02
+- name: "dsh-sf-theme"
+  added: 2026-12-24
 - name: "dsh-sfx"
   added: 2026-11-23
 - name: "dsh-sgme"
@@ -59206,6 +59620,8 @@
   added: 2026-08-25
 - name: "dsh-sidebar-files-plus"
   added: 2026-11-23
+- name: "dsh-sidebar-focus-top"
+  added: 2026-12-24
 - name: "dsh-sidebar-fold"
   added: 2026-10-25
 - name: "dsh-sidebar-fold-native"
@@ -59492,6 +59908,8 @@
   added: 2026-10-03
 - name: "dsh-sketchpad"
   added: 2026-10-25
+- name: "dsh-ski-pet"
+  added: 2026-12-24
 - name: "dsh-skill"
   added: 2026-09-04
 - name: "dsh-skill-adapter"
@@ -59570,6 +59988,8 @@
   added: 2026-09-02
 - name: "dsh-skill-filesystem-nested"
   added: 2026-09-04
+- name: "dsh-skill-fitness"
+  added: 2026-12-24
 - name: "dsh-skill-folder"
   added: 2026-09-04
 - name: "dsh-skill-forge"
@@ -59686,6 +60106,8 @@
   added: 2026-12-03
 - name: "dsh-skill-schedule-table"
   added: 2026-11-13
+- name: "dsh-skill-scout"
+  added: 2026-12-24
 - name: "dsh-skill-search"
   added: 2026-08-31
 - name: "dsh-skill-security-guard"
@@ -60434,6 +60856,8 @@
   added: 2026-12-16
 - name: "dsh-sql-format"
   added: 2026-09-02
+- name: "dsh-sqlbox"
+  added: 2026-12-24
 - name: "dsh-sqlite"
   added: 2026-09-04
 - name: "dsh-squad"
@@ -60470,6 +60894,8 @@
   added: 2026-12-01
 - name: "dsh-ssh-hub"
   added: 2026-08-31
+- name: "dsh-ssh-key-guard"
+  added: 2026-12-24
 - name: "dsh-ssh-logs"
   added: 2026-09-04
 - name: "dsh-ssh-manage"
@@ -60670,6 +61096,8 @@
   added: 2026-11-24
 - name: "dsh-stcardwriter"
   added: 2026-09-04
+- name: "dsh-std-diff"
+  added: 2026-12-24
 - name: "dsh-stddev"
   added: 2026-09-02
 - name: "dsh-stdio-logger"
@@ -60680,6 +61108,8 @@
   added: 2026-12-06
 - name: "dsh-steam"
   added: 2026-11-06
+- name: "dsh-steam-achievement-studio"
+  added: 2026-12-24
 - name: "dsh-steam-mop"
   added: 2026-09-02
 - name: "dsh-steer"
@@ -60694,6 +61124,8 @@
   added: 2026-09-02
 - name: "dsh-step-governor"
   added: 2026-10-23
+- name: "dsh-step-meter"
+  added: 2026-12-24
 - name: "dsh-step-plan-usage"
   added: 2026-12-03
 - name: "dsh-step-reader"
@@ -60960,6 +61392,8 @@
   added: 2026-11-03
 - name: "dsh-subagent-arg-guard"
   added: 2026-11-23
+- name: "dsh-subagent-audit"
+  added: 2026-12-24
 - name: "dsh-subagent-bridge"
   added: 2026-11-03
 - name: "dsh-subagent-cassette"
@@ -61776,6 +62210,8 @@
   added: 2026-11-13
 - name: "dsh-taskflow"
   added: 2026-11-16
+- name: "dsh-taskflow-local"
+  added: 2026-12-24
 - name: "dsh-taskfold"
   added: 2026-09-02
 - name: "dsh-taskify"
@@ -61922,6 +62358,8 @@
   added: 2026-10-30
 - name: "dsh-team-default-on"
   added: 2026-12-03
+- name: "dsh-team-discussion"
+  added: 2026-12-24
 - name: "dsh-team-dispatch"
   added: 2026-12-09
 - name: "dsh-team-flow-continuous"
@@ -62068,6 +62506,8 @@
   added: 2026-11-10
 - name: "dsh-terminal"
   added: 2026-08-28
+- name: "dsh-terminal-appearance"
+  added: 2026-12-24
 - name: "dsh-terminal-button"
   added: 2026-09-29
 - name: "dsh-terminal-hub"
@@ -62956,6 +63396,8 @@
   added: 2026-10-08
 - name: "dsh-token-usage-stats"
   added: 2026-09-02
+- name: "dsh-token-usage-view"
+  added: 2026-12-24
 - name: "dsh-token-usage-widget"
   added: 2026-12-20
 - name: "dsh-token-usage-xc"
@@ -62968,6 +63410,8 @@
   added: 2026-10-23
 - name: "dsh-tokenbank"
   added: 2026-11-23
+- name: "dsh-tokenbank-provider"
+  added: 2026-12-24
 - name: "dsh-tokendna"
   added: 2026-12-22
 - name: "dsh-tokeneconomizer"
@@ -63152,6 +63596,8 @@
   added: 2026-11-01
 - name: "dsh-tool-invoice"
   added: 2026-10-21
+- name: "dsh-tool-isolation"
+  added: 2026-12-24
 - name: "dsh-tool-jwt"
   added: 2026-09-04
 - name: "dsh-tool-kit"
@@ -63552,6 +63998,8 @@
   added: 2026-09-02
 - name: "dsh-tree-plugin"
   added: 2026-12-21
+- name: "dsh-tree-session"
+  added: 2026-12-24
 - name: "dsh-tree-task-flow"
   added: 2026-09-28
 - name: "dsh-tree-view"
@@ -63788,6 +64236,8 @@
   added: 2026-09-01
 - name: "dsh-turn-outline"
   added: 2026-09-04
+- name: "dsh-turn-outputs"
+  added: 2026-12-24
 - name: "dsh-turn-preset-router"
   added: 2026-11-09
 - name: "dsh-turn-price"
@@ -64356,6 +64806,8 @@
   added: 2026-08-25
 - name: "dsh-usage-deepseek"
   added: 2026-09-04
+- name: "dsh-usage-desk"
+  added: 2026-12-24
 - name: "dsh-usage-detail"
   added: 2026-11-07
 - name: "dsh-usage-display"
@@ -64692,6 +65144,8 @@
   added: 2026-09-04
 - name: "dsh-vet-visit"
   added: 2026-09-02
+- name: "dsh-viaim-connector"
+  added: 2026-12-24
 - name: "dsh-vibe"
   added: 2026-08-28
 - name: "dsh-vibe-guard"
@@ -65464,6 +65918,8 @@
   added: 2026-09-04
 - name: "dsh-water-care"
   added: 2026-09-02
+- name: "dsh-water-check"
+  added: 2026-12-24
 - name: "dsh-water-electrolyte"
   added: 2026-09-02
 - name: "dsh-water-heater"
@@ -65990,6 +66446,8 @@
   added: 2026-12-19
 - name: "dsh-wechat-access"
   added: 2026-12-01
+- name: "dsh-wechat-analysis"
+  added: 2026-12-24
 - name: "dsh-wechat-article-fetcher"
   added: 2026-08-26
 - name: "dsh-wechat-assistant"
@@ -66950,6 +67408,8 @@
   added: 2026-08-25
 - name: "dsh-workspace-api-key"
   added: 2026-10-08
+- name: "dsh-workspace-archive-age"
+  added: 2026-12-24
 - name: "dsh-workspace-archiver"
   added: 2026-11-23
 - name: "dsh-workspace-atlas"
@@ -67030,6 +67490,8 @@
   added: 2026-10-25
 - name: "dsh-workspace-grid"
   added: 2026-11-23
+- name: "dsh-workspace-group"
+  added: 2026-12-24
 - name: "dsh-workspace-groups"
   added: 2026-09-02
 - name: "dsh-workspace-handler"
@@ -67124,6 +67586,8 @@
   added: 2026-09-28
 - name: "dsh-workspace-preview"
   added: 2026-09-04
+- name: "dsh-workspace-projects"
+  added: 2026-12-24
 - name: "dsh-workspace-promote"
   added: 2026-09-16
 - name: "dsh-workspace-prompts"
@@ -67290,6 +67754,8 @@
   added: 2026-08-25
 - name: "dsh-write-guard"
   added: 2026-11-24
+- name: "dsh-write-notes-like-deepseek"
+  added: 2026-12-24
 - name: "dsh-write-protect"
   added: 2026-09-08
 - name: "dsh-write-rule-guard"
@@ -67620,6 +68086,8 @@
   added: 2026-11-23
 - name: "dsh-yingmi"
   added: 2026-11-16
+- name: "dsh-yinkai-decision"
+  added: 2026-12-24
 - name: "dsh-yisi-pet"
   added: 2026-10-03
 - name: "dsh-yiyi-pet"
@@ -67684,6 +68152,8 @@
   added: 2026-12-19
 - name: "dsh-zai-web-search-api"
   added: 2026-09-02
+- name: "dsh-zaikan-image"
+  added: 2026-12-24
 - name: "dsh-zapier-mcp"
   added: 2026-10-25
 - name: "dsh-zb"
@@ -68060,6 +68530,8 @@
   added: 2026-09-04
 - name: "dsm-dsm/dsh-ai-company"
   added: 2026-11-12
+- name: "dsm93721/dsh-superop"
+  added: 2026-12-24
 - name: "dsmo-lore"
   added: 2026-11-26
 - name: "dsmo-memory-share"
@@ -68100,6 +68572,8 @@
   added: 2026-09-02
 - name: "du-yuxuan/onekey-models"
   added: 2026-10-05
+- name: "duan18360/dsh-qq-bridge_1.0r"
+  added: 2026-12-24
 - name: "duanjiangdj/dsh-gui"
   added: 2026-09-01
 - name: "duanxin926/dsh-better-display"
@@ -68154,6 +68628,8 @@
   added: 2026-11-25
 - name: "duma520/dsh-turn-notify"
   added: 2026-11-25
+- name: "dumb-rookie/taste-curator-dsh"
+  added: 2026-12-24
 - name: "dungcsnd1133/dsh-dl-brand"
   added: 2026-11-06
 - name: "dungcsnd1133/dsh-tlpro-models"
@@ -68388,6 +68864,8 @@
   added: 2026-10-29
 - name: "eason-22/dsh-autorestart"
   added: 2026-10-22
+- name: "eason-zh/dsh-cross-review-loop"
+  added: 2026-12-24
 - name: "eason-zys/dsh-550c-monitor"
   added: 2026-10-25
 - name: "easonandkhalil/dsh-moyu"
@@ -68716,6 +69194,8 @@
   added: 2026-10-30
 - name: "elfgzp/dsh-cua-macos"
   added: 2026-11-05
+- name: "elfgzp/dsh-flowboard"
+  added: 2026-12-24
 - name: "elfgzp/dsh-llm-minimax"
   added: 2026-10-31
 - name: "elfgzp/dsh-llm-network-retry"
@@ -68842,6 +69322,10 @@
   added: 2026-11-25
 - name: "embedded-deepseek-harness-for-vs-code"
   added: 2026-09-04
+- name: "emerson01073/dsh-deepsleep"
+  added: 2026-12-24
+- name: "emerson01073/dsh-feiyu-deepsleep-adapter"
+  added: 2026-12-24
 - name: "emeryxu1-blip/dsh-matrix-skin"
   added: 2026-11-25
 - name: "emeryxu1-blip/dsh-process-guardian"
@@ -68986,6 +69470,8 @@
   added: 2026-10-21
 - name: "epiphanywpf/dsh-fish-pond"
   added: 2026-12-23
+- name: "epochofdawnlight/dsh-plugin-dangerous-command-guard"
+  added: 2026-12-24
 - name: "eppen/dsh-plugin-cursor-plan"
   added: 2026-11-25
 - name: "epsilonh-eps/dsh-nest"
@@ -69324,6 +69810,8 @@
   added: 2026-09-01
 - name: "expertkt/dsh-sop-guard"
   added: 2026-11-12
+- name: "explorer-ts/dsh-go-whale-widget"
+  added: 2026-12-24
 - name: "explorerzyzhou/dsh-freeweb"
   added: 2026-10-08
 - name: "exstaramazing/dsh-aqua-0.2-adapt"
@@ -69488,6 +69976,8 @@
   added: 2026-11-23
 - name: "fancyboi999/dsh-newwindows"
   added: 2026-09-11
+- name: "fancylvvictor/dsh-yufan"
+  added: 2026-12-24
 - name: "fancyui/dsh-openrouter-imagen-v2"
   added: 2026-10-04
 - name: "fandral618/dsh-session-relay"
@@ -69518,6 +70008,8 @@
   added: 2026-11-17
 - name: "fangqiing/hello_world"
   added: 2026-11-17
+- name: "fangqiuci/dsh-feiyu-call-tools"
+  added: 2026-12-24
 - name: "fangqiuci/feiyu-brain"
   added: 2026-11-25
 - name: "fangshuming-star/pcb-designer-for-dsh"
@@ -70290,6 +70782,8 @@
   added: 2026-11-26
 - name: "fluxvita/saveslot-dsh-plugin"
   added: 2026-12-04
+- name: "fly-yan/dsh-memory-lancedb-pro"
+  added: 2026-12-24
 - name: "flycucu/dsh-icon-changer"
   added: 2026-10-10
 - name: "flydubaitower/dsh-dafeiyu-counter"
@@ -70388,6 +70882,8 @@
   added: 2026-12-21
 - name: "fmdd61/dsh-oauth-copilot"
   added: 2026-08-31
+- name: "fmpeyore/dsh-edge-browser"
+  added: 2026-12-24
 - name: "fmr5487/dsh-review-hub"
   added: 2026-11-09
 - name: "fn-os-apps"
@@ -70478,6 +70974,8 @@
   added: 2026-11-04
 - name: "foshowithit/dsh-operator-ui"
   added: 2026-09-18
+- name: "fotianmoyin/dsh-gpp"
+  added: 2026-12-24
 - name: "fotianmoyin/dsh-viewworker"
   added: 2026-12-23
 - name: "fotlim/dsh-plugin-offline-reasoning-translator"
@@ -70872,6 +71370,8 @@
   added: 2026-10-21
 - name: "furfice/dsh-yuyudiary"
   added: 2026-11-12
+- name: "furfuryl-alcohol/dsh-enter-to-allow"
+  added: 2026-12-24
 - name: "furinalif/dsh-tab-complete"
   added: 2026-11-05
 - name: "furiouskinght/dsh-fk-rollback"
@@ -71404,6 +71904,8 @@
   added: 2026-12-07
 - name: "gengwg/dsh-session-nav"
   added: 2026-12-07
+- name: "genhao3aaa/dsh-better-markdown-reading"
+  added: 2026-12-24
 - name: "genius-alray/dsh-advanced-settings"
   added: 2026-11-01
 - name: "genius-alray/dsh-plugin-forge-cnb"
@@ -71526,6 +72028,8 @@
   added: 2026-10-30
 - name: "ggyqjm/dsh-mech-workbench-pro"
   added: 2026-12-06
+- name: "ggyqjm/dsh-pcb-layout-sandbox"
+  added: 2026-12-24
 - name: "gh-discussions"
   added: 2026-09-04
 - name: "gh-gongjin/dsh-plugin-appearance"
@@ -71596,6 +72100,8 @@
   added: 2026-11-09
 - name: "ghtockey/dsh-hard-delete-session"
   added: 2026-12-19
+- name: "ghxaicno/dsh-plugin-secaudit"
+  added: 2026-12-24
 - name: "ghxaicno/secaudit"
   added: 2026-12-23
 - name: "ghz114514/dsh-refpics"
@@ -71654,6 +72160,8 @@
   added: 2026-10-15
 - name: "git-ai-tracker"
   added: 2026-09-04
+- name: "git-cat000/dsh-stop-at"
+  added: 2026-12-24
 - name: "git-fans1100/dsh-skill-router"
   added: 2026-10-23
 - name: "git-for-dsh"
@@ -71728,6 +72236,8 @@
   added: 2026-12-23
 - name: "gjhhjfgh/mirror-dsh-adapter"
   added: 2026-11-13
+- name: "gjj2828/dsh-chat-gpt"
+  added: 2026-12-24
 - name: "gjjkbssg/dsh-model-jury"
   added: 2026-09-01
 - name: "gjs9178u/dsh-pet-indesktop"
@@ -72168,6 +72678,8 @@
   added: 2026-09-01
 - name: "gsmqmwq1/dsh-skills-market"
   added: 2026-10-22
+- name: "gsp-deepseek-harness"
+  added: 2026-12-24
 - name: "gsskvn/dsh-antigravity-bridge"
   added: 2026-12-19
 - name: "gst20060726/dsh-partition-board"
@@ -72708,6 +73220,8 @@
   added: 2026-12-08
 - name: "hamjja/dsh-thinking-translation"
   added: 2026-12-19
+- name: "hamlinliao/dsh-creative-studio"
+  added: 2026-12-24
 - name: "hamliy-feng/duhai-vision"
   added: 2026-09-01
 - name: "hamsammike/dsh-mod-manager"
@@ -72810,6 +73324,8 @@
   added: 2026-08-31
 - name: "hanjf12/dsh-spend-plus"
   added: 2026-09-01
+- name: "hank1n9/dsh-kaoyan-plan"
+  added: 2026-12-24
 - name: "hankniu77/dsh-botcrew"
   added: 2026-11-02
 - name: "hankucha/dsh-fujiang-unrestricted"
@@ -72932,6 +73448,8 @@
   added: 2026-09-01
 - name: "haoranx98/dsh-agy-bridge"
   added: 2026-12-05
+- name: "haosizheng/dsh-gameartkit"
+  added: 2026-12-24
 - name: "haotianshouwang/dsh-onebot-bridge"
   added: 2026-10-30
 - name: "haowencang/dsh-document-selection-ask"
@@ -73730,6 +74248,8 @@
   added: 2026-12-05
 - name: "hgt158/dsh-plugin-share"
   added: 2026-10-03
+- name: "hgx56583-source/dsh-offpeak-preset"
+  added: 2026-12-24
 - name: "hgy043/dsh-serial"
   added: 2026-09-01
 - name: "hh12-web/dsh-tool-set-session-title"
@@ -73812,6 +74332,8 @@
   added: 2026-10-30
 - name: "hielo19/dsh-think-chinese"
   added: 2026-10-15
+- name: "hieunguyen24199-cmyk/dsh-locale-vi"
+  added: 2026-12-24
 - name: "hifengzy/dsh-sound-notify"
   added: 2026-10-22
 - name: "hige6/imgpost"
@@ -74148,6 +74670,8 @@
   added: 2026-10-29
 - name: "hongcheng-li/dsh-paperwriter"
   added: 2026-10-29
+- name: "hongdizeng/bvc-maintenance-skill"
+  added: 2026-12-24
 - name: "hongdougao111/dsh-power-switch"
   added: 2026-10-26
 - name: "honghuo0728/human-agent"
@@ -74274,6 +74798,8 @@
   added: 2026-11-26
 - name: "houyanchao/dsh-turn-completion-notifications"
   added: 2026-11-26
+- name: "houzhihan627/dsh-carillon"
+  added: 2026-12-24
 - name: "houzi5940/dsh-voice"
   added: 2026-10-24
 - name: "hover-glossary"
@@ -74406,6 +74932,8 @@
   added: 2026-10-21
 - name: "hty-vague/dsh-cjk-serif"
   added: 2026-11-23
+- name: "hu-xianying/dsh-fs-chmod-tolerant"
+  added: 2026-12-24
 - name: "hu568/dsh-plugin-browser-use"
   added: 2026-09-27
 - name: "hu568/dsh-plugin-cluster-preset"
@@ -74682,6 +75210,8 @@
   added: 2026-11-06
 - name: "huhaodong/dsh-auto-driving"
   added: 2026-09-02
+- name: "huhu-awa/dsh-rtp"
+  added: 2026-12-24
 - name: "huhu508/dsh-rundiag"
   added: 2026-11-26
 - name: "huhuai-ni/dsh-clock"
@@ -74700,6 +75230,8 @@
   added: 2026-10-07
 - name: "huhukey/dsh-concord"
   added: 2026-12-16
+- name: "huichenglianpin/douyin-video-parser"
+  added: 2026-12-24
 - name: "huicishengbodebianfu/dsh-plugin-context-domains"
   added: 2026-12-13
 - name: "huihuangddfs/dsh-codex-mini-pet"
@@ -75020,6 +75552,8 @@
   added: 2026-10-24
 - name: "hzh5021/dsh-wakeup"
   added: 2026-10-24
+- name: "hzhfjfj/sky-dive-dsh"
+  added: 2026-12-24
 - name: "hzhgino/dsh-caonima"
   added: 2026-09-21
 - name: "hzlm124/humanities-workbench"
@@ -75068,6 +75602,8 @@
   added: 2026-11-26
 - name: "iamchinese"
   added: 2026-10-23
+- name: "iamhyc/dsh-cot-guard-sanitizer"
+  added: 2026-12-24
 - name: "iamjager416/dsh-kuro-wiki-sync"
   added: 2026-12-22
 - name: "iamppt/dsh-art-studio"
@@ -75218,6 +75754,8 @@
   added: 2026-09-01
 - name: "icyaaaww/dsh-bili-vision"
   added: 2026-10-24
+- name: "icyaaaww/dsh-neuro-spore"
+  added: 2026-12-24
 - name: "icyaaaww/dsh-soul"
   added: 2026-10-29
 - name: "icyaaaww/dsh-tool-failure-circuit-breaker"
@@ -75358,6 +75896,8 @@
   added: 2026-10-04
 - name: "ikunkun3/dsh-token-ledger"
   added: 2026-12-10
+- name: "ikunops/dsh-browser-snip"
+  added: 2026-12-24
 - name: "ikunops/dsh-element-picker"
   added: 2026-12-19
 - name: "ikunops/dsh-live-build"
@@ -75560,6 +76100,8 @@
   added: 2026-12-21
 - name: "infoseek"
   added: 2026-09-17
+- name: "ingk888766-cloud/agent-teams-requirement-flow"
+  added: 2026-12-24
 - name: "ingleav626-art/dsh-native-launcher"
   added: 2026-09-01
 - name: "inh-ui/dsh-theme-obsidian"
@@ -76024,6 +76566,8 @@
   added: 2026-10-28
 - name: "jackiesre721/dsh-hybrid-coder"
   added: 2026-09-01
+- name: "jackjie-code/dsh-agentrouter"
+  added: 2026-12-24
 - name: "jackliu114514/dsh-tarkov-boot"
   added: 2026-11-30
 - name: "jackmis0724/dsh-skill-manager"
@@ -76136,10 +76680,14 @@
   added: 2026-12-01
 - name: "jake1266/dsh-doubao-ui"
   added: 2026-11-10
+- name: "jake1266/dsh-free-lm-router"
+  added: 2026-12-24
 - name: "jake1266/dsh-kimi-ui"
   added: 2026-11-10
 - name: "jake1266/dsh-nailong-ui"
   added: 2026-11-10
+- name: "jake1266/dsh-qq-ui"
+  added: 2026-12-24
 - name: "jakehemmerle/dsh-speed"
   added: 2026-11-03
 - name: "jakehemmerle/dsh-web-search-exa"
@@ -76424,6 +76972,8 @@
   added: 2026-09-09
 - name: "jerodji/dsh-plugin-turn-cost"
   added: 2026-11-13
+- name: "jeromekio/hot-daily-dsh"
+  added: 2026-12-24
 - name: "jerry-george-liang/dsh-tool-call-guidance"
   added: 2026-11-08
 - name: "jerry-zhang-74/dsh-memory"
@@ -76452,6 +77002,8 @@
   added: 2026-10-08
 - name: "jerryxst/dsh-codex-web-auth"
   added: 2026-09-02
+- name: "jerryyyyy1/dsh-blocks"
+  added: 2026-12-24
 - name: "jes-phd/dsh-read-it-later"
   added: 2026-11-26
 - name: "jescoi/dsh-balance-bubble"
@@ -76490,6 +77042,8 @@
   added: 2026-09-01
 - name: "jestions-dev/dsh-download-server"
   added: 2026-11-08
+- name: "jetecho/dsh-side-browser-plus"
+  added: 2026-12-24
 - name: "jetformat/dsh-plugin"
   added: 2026-09-28
 - name: "jetix74/dsh-starry-sky"
@@ -76782,6 +77336,8 @@
   added: 2026-11-04
 - name: "jiesudd/dsh-latex-live-preview"
   added: 2026-11-26
+- name: "jietian10/dsh-command-rename"
+  added: 2026-12-24
 - name: "jiewiw/dsh-cot-anchor"
   added: 2026-10-06
 - name: "jiewiw/dsh-session-log-extract"
@@ -77810,6 +78366,8 @@
   added: 2026-10-08
 - name: "jyh20030112/dsh-visual-plugin"
   added: 2026-08-31
+- name: "jyh789/dsh-session-safe-delete"
+  added: 2026-12-24
 - name: "jyhn-hunao/dsh-session-cost"
   added: 2026-10-21
 - name: "jyleaves/dsh-win-bash-fix"
@@ -77874,6 +78432,8 @@
   added: 2026-11-09
 - name: "k623615746/dsh-sysload"
   added: 2026-11-08
+- name: "k707432/dsh-character-mode"
+  added: 2026-12-24
 - name: "k9m1a5c/dsh-qqreminder"
   added: 2026-10-07
 - name: "kaaaaahn/dsh-vision"
@@ -78170,6 +78730,8 @@
   added: 2026-09-28
 - name: "katazhishen/dsh-pop-up-window"
   added: 2026-12-22
+- name: "kathris612/dsh-best-ddl"
+  added: 2026-12-24
 - name: "kathris612/dsh-translateconveniently"
   added: 2026-12-22
 - name: "kathris612/dsh-view-balance"
@@ -78496,6 +79058,8 @@
   added: 2026-09-04
 - name: "keyszuns/dsh-pet-connector"
   added: 2026-11-27
+- name: "keyu0fan/dsh-notepad-ctrlf"
+  added: 2026-12-24
 - name: "kezboardpj/dsh-btw"
   added: 2026-09-01
 - name: "kezboardpj/dsh-skill-loader"
@@ -78910,6 +79474,8 @@
   added: 2026-11-03
 - name: "kkkkkklze/dsh-plugin-manager"
   added: 2026-10-21
+- name: "kkksssmmmm-nuoyier/dsh-token-flap"
+  added: 2026-12-24
 - name: "kkleyuan/dsh-message-rewind"
   added: 2026-12-20
 - name: "kkoishi-514514/dsh-qzone-diary"
@@ -78988,6 +79554,12 @@
   added: 2026-12-05
 - name: "knglokiko/dsh-plugin-approval-zh"
   added: 2026-10-03
+- name: "knight-wb/dsh-pixel-companions"
+  added: 2026-12-24
+- name: "knight-wb/dsh-prism-suite"
+  added: 2026-12-24
+- name: "knight-wb/dsh-prism-theme"
+  added: 2026-12-24
 - name: "knight02-bit/dsh-opencode-go-usage"
   added: 2026-11-13
 - name: "knight8818/dsh-remote-automation"
@@ -79186,6 +79758,8 @@
   added: 2026-10-08
 - name: "korotky/dsh-peak-cost"
   added: 2026-11-06
+- name: "kortix-ai/dsh-platinum"
+  added: 2026-12-24
 - name: "korwin86/dsh-clarity"
   added: 2026-12-20
 - name: "kosello/dsh-self-evolve"
@@ -79256,6 +79830,8 @@
   added: 2026-12-03
 - name: "krodon998/dsh-get-memory"
   added: 2026-10-09
+- name: "krotname/dsh-opencode-go-usage"
+  added: 2026-12-24
 - name: "krrpranav/dsh-split-view"
   added: 2026-11-28
 - name: "kryptongao/dsh-github-integration"
@@ -79272,6 +79848,8 @@
   added: 2026-12-20
 - name: "ksmengtian/dshsketchup2023"
   added: 2026-12-20
+- name: "ksmord/khazix-skills-dsh-go"
+  added: 2026-12-24
 - name: "ksoulness/dsh-session-ecology"
   added: 2026-11-10
 - name: "ksoulness/dsh-workbuddy-kit"
@@ -79968,6 +80546,8 @@
   added: 2026-09-01
 - name: "ldyty/dsh-context-decay"
   added: 2026-10-21
+- name: "ldyty/dsh-context-forgetting"
+  added: 2026-12-24
 - name: "le-overdue/dsh-theme"
   added: 2026-11-27
 - name: "le-soleil-se-couche/dsh-restore-archived-sessions"
@@ -80566,6 +81146,8 @@
   added: 2026-10-27
 - name: "lgcmcn/dsh-deveco"
   added: 2026-12-16
+- name: "lgg558/dsh-balance-token-meter"
+  added: 2026-12-24
 - name: "lgh-hhh/dsh-skill-drawer"
   added: 2026-11-09
 - name: "lglglglgy/dsh-whale-pet"
@@ -82180,6 +82762,8 @@
   added: 2026-09-01
 - name: "llong12lll-ux/dsh-skin-c137-virus"
   added: 2026-10-22
+- name: "lloydly007/dsh-apr"
+  added: 2026-12-24
 - name: "lloydly007/dsh-bark-notify"
   added: 2026-10-27
 - name: "llr-sketch/dsh-live-preview"
@@ -82312,6 +82896,8 @@
   added: 2026-10-21
 - name: "local-browser-mcp"
   added: 2026-11-28
+- name: "local-chat-to-operit2"
+  added: 2026-12-24
 - name: "local-dream"
   added: 2026-11-25
 - name: "local-knowledge-base"
@@ -82324,6 +82910,8 @@
   added: 2026-11-23
 - name: "local-shell-mcp-dsh"
   added: 2026-08-31
+- name: "local-tripo3d"
+  added: 2026-12-24
 - name: "localsummer/dsh-proxy-env"
   added: 2026-09-07
 - name: "lochad2006/dsh-fenggu"
@@ -83194,6 +83782,8 @@
   added: 2026-10-26
 - name: "luozone001/dsh-fanren-theme"
   added: 2026-11-28
+- name: "luqijian/dsh-subagent-manager"
+  added: 2026-12-24
 - name: "lurenjia-l/dsh-sao-ui"
   added: 2026-11-28
 - name: "lussey820/aitoearn-dsh-plugin"
@@ -83612,6 +84202,8 @@
   added: 2026-09-03
 - name: "lzzdyyy/dsh-codex-responses"
   added: 2026-11-25
+- name: "lzzdyyy/dsh-collab"
+  added: 2026-12-24
 - name: "lzzzz666888/dsh-purge-optimized"
   added: 2026-11-07
 - name: "m-abozaid/limonene-mcp"
@@ -83890,8 +84482,12 @@
   added: 2026-10-26
 - name: "making-acid/dsh-synthv-studio"
   added: 2026-10-26
+- name: "makk9609/dsh-agent-office"
+  added: 2026-12-24
 - name: "makk9609/dsh-find-viewer"
   added: 2026-10-17
+- name: "makk9609/dsh-jobs-durable"
+  added: 2026-12-24
 - name: "makk9609/dsh-send-lock"
   added: 2026-11-12
 - name: "makk9609/dsh-session-mark"
@@ -84640,8 +85236,28 @@
   added: 2026-12-23
 - name: "meliodasya/dsh-dlq-doctor"
   added: 2026-12-23
+- name: "meliodasya/dsh-dmarc-doctor"
+  added: 2026-12-24
+- name: "meliodasya/dsh-dns-rebind-guard"
+  added: 2026-12-24
+- name: "meliodasya/dsh-dns-zone-doctor"
+  added: 2026-12-24
+- name: "meliodasya/dsh-docker-compose-doctor"
+  added: 2026-12-24
 - name: "meliodasya/dsh-docker-doctor"
   added: 2026-12-18
+- name: "meliodasya/dsh-docx-macro-shield"
+  added: 2026-12-24
+- name: "meliodasya/dsh-dotnet-ef-hardener"
+  added: 2026-12-24
+- name: "meliodasya/dsh-drizzle-doctor"
+  added: 2026-12-24
+- name: "meliodasya/dsh-duckdb-doctor"
+  added: 2026-12-24
+- name: "meliodasya/dsh-eks-rbac-doctor"
+  added: 2026-12-24
+- name: "meliodasya/dsh-elastic-shield"
+  added: 2026-12-24
 - name: "meliodasya/dsh-env-matrix"
   added: 2026-12-18
 - name: "meliodasya/dsh-flaky-doctor"
@@ -86630,6 +87246,8 @@
   added: 2026-12-05
 - name: "mujinw/dsh-life-calendar"
   added: 2026-11-28
+- name: "mujio-killer/dsh-free-token-hub"
+  added: 2026-12-24
 - name: "mujizi/dsh-video-prompt"
   added: 2026-11-28
 - name: "mukapp/dsh-codebridge"
@@ -87070,6 +87688,8 @@
   added: 2026-11-12
 - name: "nana7mi0/dsh-soul-local"
   added: 2026-12-11
+- name: "nana7mi0721/anima-style-lora-workflow-bundle"
+  added: 2026-12-24
 - name: "nana7mi0721/dsh-comfyui-agent"
   added: 2026-10-03
 - name: "nanami-0713/dsh-plugin-rankings"
@@ -87104,6 +87724,8 @@
   added: 2026-11-28
 - name: "naniwet/dsh-themes"
   added: 2026-10-21
+- name: "nanji-huaji/dsh-autodl-manager"
+  added: 2026-12-24
 - name: "nanki-nn/dsh-answer-pet"
   added: 2026-08-31
 - name: "nanmicoder/dsh-auto-mode"
@@ -89340,6 +89962,8 @@
   added: 2026-09-02
 - name: "pathchan/codereader"
   added: 2026-08-31
+- name: "patientbo/dsh-token-cost-badge"
+  added: 2026-12-24
 - name: "patrick-mufeng/dsh-zcode-pocket"
   added: 2026-10-31
 - name: "patrick126090380/dsh-plugin-global-persona"
@@ -91778,6 +92402,8 @@
   added: 2026-09-01
 - name: "renlang119/dsh-web-mobile-pmsfh"
   added: 2026-11-30
+- name: "rennians/dsh-flow"
+  added: 2026-12-24
 - name: "renoned/dsh-computer-use"
   added: 2026-08-31
 - name: "renorai/dsh-renor"
@@ -94646,6 +95272,12 @@
   added: 2026-10-23
 - name: "skystart233-code/dsh-plugin-market"
   added: 2026-12-05
+- name: "skystmyr/dsh-cherry-model-picker"
+  added: 2026-12-24
+- name: "skystmyr/dsh-official-writing"
+  added: 2026-12-24
+- name: "skystmyr/dsh-simple-sync"
+  added: 2026-12-24
 - name: "skywingdn/dsh-fairy-zzz"
   added: 2026-10-29
 - name: "skyzhao1223/dsh-agent-token-stats"
@@ -95040,6 +95672,8 @@
   added: 2026-09-01
 - name: "somebdly/dsh-docker"
   added: 2026-09-07
+- name: "somk1337/dsh-rewind"
+  added: 2026-12-24
 - name: "somnus678/dsh-input-assistant"
   added: 2026-10-24
 - name: "somnusovis/dsh-multi-workspace"
@@ -95372,6 +96006,8 @@
   added: 2026-09-01
 - name: "squirrelbullet/dsh-client-ui-vibecontroller"
   added: 2026-09-01
+- name: "sqy24/dsh-usage-monitor"
+  added: 2026-12-24
 - name: "sqzssg12138/dsh-service-runner"
   added: 2026-09-22
 - name: "srchengtao2025/dsh-feishu-channel"
@@ -95584,6 +96220,8 @@
   added: 2026-12-12
 - name: "starskyzheng/dsh-fixed-launch-token"
   added: 2026-12-06
+- name: "starsyx5/dsh-stepfun-quota"
+  added: 2026-12-24
 - name: "start-dsh-plugin"
   added: 2026-08-30
 - name: "startermonk/dsh-adhd-session-mode"
@@ -95736,6 +96374,8 @@
   added: 2026-10-24
 - name: "stilla-maris/dsh-quote-ask"
   added: 2026-11-03
+- name: "stillpoint"
+  added: 2026-12-24
 - name: "stitch-designer"
   added: 2026-09-04
 - name: "stitchmaps/dsh-db-connect"
@@ -96464,6 +97104,8 @@
   added: 2026-12-06
 - name: "sychorn-bot/dsh-updater"
   added: 2026-12-06
+- name: "syfer-omestics/dslink"
+  added: 2026-12-24
 - name: "syfu95/scix-dsh-plugin"
   added: 2026-12-06
 - name: "syhliuyiqing/dsh-screenshot"
@@ -97916,6 +98558,8 @@
   added: 2026-09-01
 - name: "trajan-by/dsh-collapsible-panels"
   added: 2026-12-23
+- name: "trajan-by/dsh-deep-think"
+  added: 2026-12-24
 - name: "trajectory-clean"
   added: 2026-09-01
 - name: "trajectory-zh-guide"
@@ -101154,6 +101798,10 @@
   added: 2026-12-07
 - name: "userofthecomputer/dsh-openrouter-provider-badge"
   added: 2026-09-02
+- name: "userunavailable/dsh-bili"
+  added: 2026-12-24
+- name: "usey95/dsh-plugin-code-city"
+  added: 2026-12-24
 - name: "ushio155/dsh-composer-balance"
   added: 2026-10-03
 - name: "ushio155/dsh-verify-cheap"
@@ -101776,6 +102424,8 @@
   added: 2026-10-27
 - name: "voyagerxvoyagerx/dsh-wallpaper"
   added: 2026-11-27
+- name: "voyagerzhou/dsh-multisim"
+  added: 2026-12-24
 - name: "vscode-dsh"
   added: 2026-09-04
 - name: "vtoropov1337/dsh-voice-input-ru"
@@ -101980,6 +102630,8 @@
   added: 2026-09-18
 - name: "wandering233/dsh-keyless-search"
   added: 2026-09-10
+- name: "wanderingearth1/dsh-opendesign-usage"
+  added: 2026-12-24
 - name: "wanetcn/dsh-advancesearch"
   added: 2026-09-29
 - name: "wang-22-code/dsh-qqbot-bridge"
@@ -102228,6 +102880,8 @@
   added: 2026-12-11
 - name: "warm-flame-core/new-project-init"
   added: 2026-09-02
+- name: "warm-winter/dsh-modelscope"
+  added: 2026-12-24
 - name: "warment/deepseek-harness-locale-ru"
   added: 2026-09-02
 - name: "warmwine/dsh-memoryleak"
@@ -102468,6 +103122,8 @@
   added: 2026-10-25
 - name: "weidows/dsh-icon"
   added: 2026-10-26
+- name: "weidows/dsh-openin"
+  added: 2026-12-24
 - name: "weidows/dsh-performance-optimizer"
   added: 2026-10-21
 - name: "weidows/dsh-whalechan-herself"
@@ -103426,6 +104082,8 @@
   added: 2026-10-26
 - name: "worldpea/dsh-test-assistant"
   added: 2026-09-01
+- name: "worldtoobig/dsh-qq-private-chat-bridge"
+  added: 2026-12-24
 - name: "worril-224/dsh-mimir-tutor"
   added: 2026-11-13
 - name: "worsle37/dsh-ui-skin"
@@ -104940,6 +105598,8 @@
   added: 2026-12-01
 - name: "xiaolec05/dsh-game-sim"
   added: 2026-12-08
+- name: "xiaolec05/dsh-notepaper"
+  added: 2026-12-24
 - name: "xiaolec05/dsh-rd-suite"
   added: 2026-12-01
 - name: "xiaoleigh/dsh-notify"
@@ -105008,6 +105668,10 @@
   added: 2026-09-04
 - name: "xiaotiao-dsh"
   added: 2026-11-27
+- name: "xiaowang-2006/dsh-renderer-autoreload"
+  added: 2026-12-24
+- name: "xiaowang-2006/dsh-token-monitor"
+  added: 2026-12-24
 - name: "xiaoweiqianluo/dsh-pardofelis-widget"
   added: 2026-10-09
 - name: "xiaowind/dsh-btw"
@@ -105654,6 +106318,8 @@
   added: 2026-10-05
 - name: "xwide/dsh-picflow"
   added: 2026-10-05
+- name: "xwide/dsh-x-wide-session-turn-eta"
+  added: 2026-12-24
 - name: "xwide/dsh-xwide-handoff"
   added: 2026-10-19
 - name: "xwide/dsh_x-wide-thought-chain"
@@ -106078,6 +106744,10 @@
   added: 2026-09-08
 - name: "yaoqc-ai/dsh-temporal-memory"
   added: 2026-10-28
+- name: "yaoqc-ai/dsh-voice-broadcast"
+  added: 2026-12-24
+- name: "yaoqiangma/dsh-agent-mode-switch"
+  added: 2026-12-24
 - name: "yaoshuo530/dsh-prompt-enhancer"
   added: 2026-09-02
 - name: "yaotongsb/dsh-phosphor"
@@ -106374,6 +107044,8 @@
   added: 2026-09-02
 - name: "yidawuyi/dsh-manga-workflow"
   added: 2026-11-24
+- name: "yidien/dsh-webdesk"
+  added: 2026-12-24
 - name: "yifabunemgshoushi-oss/dsh-mcp-manager"
   added: 2026-10-29
 - name: "yifeng123589/dsh-design-kit"
@@ -106836,6 +107508,8 @@
   added: 2026-10-27
 - name: "yr584/dsh-qq-sticker"
   added: 2026-10-29
+- name: "yrjustmeet/dsh-claude-logo-switcher"
+  added: 2026-12-24
 - name: "yrracowl/dsh-mcp-pill"
   added: 2026-09-05
 - name: "yrracowl/dsh-subagent-conductor"
@@ -107644,6 +108318,8 @@
   added: 2026-09-02
 - name: "zaalipro/dsh-workflows"
   added: 2026-09-02
+- name: "zacardfang/dsh-ecom-suite"
+  added: 2026-12-24
 - name: "zacardfang/dsh-weektrace"
   added: 2026-12-22
 - name: "zachary7456/dsh-voice-mic"
@@ -108598,6 +109274,8 @@
   added: 2026-09-02
 - name: "zink33/dsh-plugin-glass-notepad"
   added: 2026-10-10
+- name: "zinn-digital/zinnhub-mcp"
+  added: 2026-12-24
 - name: "zioove/gpt-6-astra-dsh-preset"
   added: 2026-09-26
 - name: "ziqiaofang/dsh-liangwen-tide"
@@ -108906,6 +109584,8 @@
   added: 2026-09-02
 - name: "zsqbfan/dsh-chat-sessions"
   added: 2026-11-06
+- name: "zsqbfan/dsh-openviking-skill-evolution"
+  added: 2026-12-24
 - name: "zsqs88/dsh-model-switcher-pro"
   added: 2026-11-24
 - name: "zsspub/dsh-notebook"
