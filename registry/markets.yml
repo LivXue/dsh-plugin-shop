@@ -104,6 +104,11 @@
   by: llm
   reason: "Judged NOT a dsh plugin market from: DeepSeek Harness desktop app"
 
+- name: "@digitstaff/dsh-skill-market"
+  market: false
+  by: llm
+  reason: "Judged NOT a dsh plugin market from: 数字员工（digitstaff）技能市场 · DSH 插件：浏览并一键安装 digitstaff.cn 上的技能"
+
 - name: "@dsh-external/dsh-plugin-market"
   market: true
   by: llm
@@ -503,6 +508,11 @@
   market: false
   by: human
   reason: "极简收纳规则 — minimalist tidying rules. \"store\" is the verb."
+
+- name: "dsh-my-market"
+  market: true
+  by: llm
+  reason: "Judged a dsh plugin market from: A publishable DeepSeek Harness plugin marketplace: agent tools plus a web panel"
 
 - name: "dsh-nano-market"
   market: false
