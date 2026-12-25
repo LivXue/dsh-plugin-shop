@@ -879,6 +879,11 @@
   by: llm
   reason: "Judged NOT a dsh plugin market from: OmniMux 插件市场：技能 · 插件 · 专家 · 连接器（基于 @cocofhu/skillhub 二次开发，MIT）"
 
+- name: "plugin-store"
+  market: true
+  by: llm
+  reason: "Judged a dsh plugin market from: dsh-store-arthur0724 — App Store-inspired plugin storefront for DeepSeek Harness: Today, Top, Library, Search, README previews, full details, background installs, pre-install Git manifest checks, and automatic npm fallback."
+
 - name: "portfolio-os-marketplace"
   market: false
   by: llm
