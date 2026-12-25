@@ -282,6 +282,17 @@ These block a real launch, not the code.
     including 12/12 e2e and 3/3 real-install with
     `DSH_SHOP_EXPECT_DSH=0.3.0-rc.2`.
     [2026-12-15-dsh-030-rc2.md](../design/2026-12-15-dsh-030-rc2.md).
+    **2026-12-25: the 0.3.0 leg now runs rc.5.** dsh 0.3.0-rc.5 is npm's
+    `next` (published 2026-12-23); `latest` is 0.3.0-rc.4. Between rc.2 and
+    rc.5 the seven packages the shop reads are byte-identical apart from
+    their package.json, so the existing `<0.4.0-0` range admits both and no
+    shop source changed. The full suite is green against rc.5: 57 files /
+    2031 tests, 0 skipped, including 12/12 e2e and 3/3 real-install with
+    `DSH_SHOP_EXPECT_DSH=0.3.0-rc.5`. **0.4.0-alpha.1** (npm's `alpha`,
+    published 2026-12-23) is the next minor line: dsh refuses the published
+    shop's `<0.4.0-0` peers there, and its cordis and Plugins-page UI changes
+    need an adaptation pass when the 0.4 line reaches rc.
+    [2026-12-25-dsh-030-rc5.md](../design/2026-12-25-dsh-030-rc5.md).
     No open item.
 
 ## P1 — the Host half (done 2026-08-25)

@@ -62,11 +62,13 @@ jobs:
     # replacing it: its own Settings has no plugin section and its Plugins
     # page is the management surface, and the shop's harness peers had to
     # widen to `<0.4.0-0` for dsh to install it at all (design
-    # 2026-12-13-dsh-030-rc1.md). 0.3.0-rc.2 (npm's `latest` and `next`,
-    # published 2026-12-14) replaces rc.1 on the same 0.3.0 line: its
-    # Computer Use bundle move and legacy-profile migration sit inside dsh,
-    # the shop-facing surfaces do not move, and the full suite passes against
-    # rc.2 (design 2026-12-15-dsh-030-rc2.md). repo-guards.test.ts reads this
+    # 2026-12-13-dsh-030-rc1.md). 0.3.0-rc.2 (published 2026-12-14) took
+    # rc.1's place on the same 0.3.0 line (design 2026-12-15-dsh-030-rc2.md),
+    # and 0.3.0-rc.5 (`next` since 2026-12-23; `latest` is 0.3.0-rc.4) has
+    # taken rc.2's: rc.3 through rc.5 move CUA defaults and tool parameter
+    # parsing inside dsh, the shop-facing packages are byte-identical to rc.2
+    # apart from their package.json, and the full suite passes against rc.5
+    # (design 2026-12-25-dsh-030-rc5.md). repo-guards.test.ts reads this
     # list, holds it equal to the e2e contract header's, and fails when the
     # shop's own harness peers refuse an entry.
     #
@@ -78,7 +80,7 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest]
-        dsh: ['0.1.5-rc.3', '0.1.7-rc.2', '0.2.0-rc.2', '0.2.1-rc.5', '0.2.2-rc.5', '0.3.0-rc.2']
+        dsh: ['0.1.5-rc.3', '0.1.7-rc.2', '0.2.0-rc.2', '0.2.1-rc.5', '0.2.2-rc.5', '0.3.0-rc.5']
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

@@ -235,19 +235,19 @@ const DECLARED: Record<string, string> = {
   '@deepseek-ai/dsh-typert-protocol': '>=0.1.1-rc.2 <0.4.0-0',
 }
 
-/** The versions those peers actually resolve at, re-measured 2026-12-15 by a
- * bare `require` of each package out of the tree dsh 0.3.0-rc.2 installs —
+/** The versions those peers actually resolve at, re-measured 2026-12-25 by a
+ * bare `require` of each package out of the tree dsh 0.3.0-rc.5 installs —
  * NOT a reading of this repo's lockfile, which pins the harness dev deps at
  * the floor on purpose (`.github/workflows/plugin.yml` owns why).
  *
  * One table, used by every case that means "the real install". There were two
  * the first time this moved, and only one of them was re-measured. */
 const INSTALLED: Record<string, string> = {
-  '@deepseek-ai/cordis': '4.2.0',
-  '@deepseek-ai/cordis-plugin-include': '1.2.0',
-  '@deepseek-ai/dsh-app-boot': '0.3.0-rc.2',
-  '@deepseek-ai/dsh-home-paths': '0.3.0-rc.2',
-  '@deepseek-ai/dsh-typert-protocol': '0.3.0-rc.2',
+  '@deepseek-ai/cordis': '4.2.1',
+  '@deepseek-ai/cordis-plugin-include': '1.2.1',
+  '@deepseek-ai/dsh-app-boot': '0.3.0-rc.5',
+  '@deepseek-ai/dsh-home-paths': '0.3.0-rc.5',
+  '@deepseek-ai/dsh-typert-protocol': '0.3.0-rc.5',
 }
 
 /** A resolver over a fixed table: a name the table does not carry yields no
