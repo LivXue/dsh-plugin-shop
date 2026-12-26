@@ -230,24 +230,24 @@ describe('nodeResolver', () => {
 const DECLARED: Record<string, string> = {
   '@deepseek-ai/cordis': '^4.0.1',
   '@deepseek-ai/cordis-plugin-include': '^1.0.6',
-  '@deepseek-ai/dsh-app-boot': '>=0.1.1-rc.2 <0.4.0-0',
-  '@deepseek-ai/dsh-home-paths': '>=0.1.1-rc.2 <0.4.0-0',
-  '@deepseek-ai/dsh-typert-protocol': '>=0.1.1-rc.2 <0.4.0-0',
+  '@deepseek-ai/dsh-app-boot': '>=0.1.1-rc.2 <0.5.0-0',
+  '@deepseek-ai/dsh-home-paths': '>=0.1.1-rc.2 <0.5.0-0',
+  '@deepseek-ai/dsh-typert-protocol': '>=0.1.1-rc.2 <0.5.0-0',
 }
 
-/** The versions those peers actually resolve at, re-measured 2026-12-25 by a
- * bare `require` of each package out of the tree dsh 0.3.0-rc.5 installs —
+/** The versions those peers actually resolve at, re-measured 2026-12-26 by a
+ * bare `require` of each package out of the tree dsh 0.4.0-rc.1 installs —
  * NOT a reading of this repo's lockfile, which pins the harness dev deps at
  * the floor on purpose (`.github/workflows/plugin.yml` owns why).
  *
  * One table, used by every case that means "the real install". There were two
  * the first time this moved, and only one of them was re-measured. */
 const INSTALLED: Record<string, string> = {
-  '@deepseek-ai/cordis': '4.2.1',
-  '@deepseek-ai/cordis-plugin-include': '1.2.1',
-  '@deepseek-ai/dsh-app-boot': '0.3.0-rc.5',
-  '@deepseek-ai/dsh-home-paths': '0.3.0-rc.5',
-  '@deepseek-ai/dsh-typert-protocol': '0.3.0-rc.5',
+  '@deepseek-ai/cordis': '4.3.0',
+  '@deepseek-ai/cordis-plugin-include': '1.3.0',
+  '@deepseek-ai/dsh-app-boot': '0.4.0-rc.1',
+  '@deepseek-ai/dsh-home-paths': '0.4.0-rc.1',
+  '@deepseek-ai/dsh-typert-protocol': '0.4.0-rc.1',
 }
 
 /** A resolver over a fixed table: a name the table does not carry yields no
@@ -259,8 +259,8 @@ describe('peerVersionMismatches', () => {
   it('is silent for the versions installed today', () => {
     // The three harness rows are the discriminating ones: the harness ships
     // nothing but -rc versions, and strict semver admits a prerelease only on
-    // a comparator's own [major.minor.patch] — 0.1.1 and 0.4.0 here — so it
-    // rejects all three against `>=0.1.1-rc.2 <0.4.0-0`, and this test is what
+    // a comparator's own [major.minor.patch] — 0.1.1 and 0.5.0 here — so it
+    // rejects all three against `>=0.1.1-rc.2 <0.5.0-0`, and this test is what
     // fails if the comparison ever regresses to strict mode. The two cordis
     // peers are plain releases that satisfy it either way — they are here
     // because INSTALLED is the real shape, not because they carry a case of
@@ -300,7 +300,7 @@ describe('peerVersionMismatches', () => {
   })
 
   it('accepts an rc ahead of the installed one on the same minor line', () => {
-    // Deliberately hypothetical: `0.3.9-rc.3` is published nowhere and stands
+    // Deliberately hypothetical: `0.4.9-rc.3` is published nowhere and stands
     // for whatever the next rc is. The harness moving forward underneath a
     // fixed range is the event §7 of the harness-compatibility design doc
     // (docs/design/2026-09-01-harness-compatibility.md) was written after, and
@@ -308,20 +308,21 @@ describe('peerVersionMismatches', () => {
     // a single version.
     expect(peerVersionMismatches(DECLARED, versions({
       ...INSTALLED,
-      '@deepseek-ai/dsh-typert-protocol': '0.3.9-rc.3',
+      '@deepseek-ai/dsh-typert-protocol': '0.4.9-rc.3',
     }))).toEqual([])
   })
 
   it('reports a minor-line move — the real breaking change', () => {
     // On 0.x the next minor line is semver's breaking move, and DECLARED's
-    // harness range stops before 0.4. Until 2026-10-05 it stopped before 0.2,
-    // and until 2026-12-13 before 0.3; each line was admitted once the suite
-    // had run on it (design 2026-10-05-dsh-020-readiness and
-    // 2026-12-13-dsh-030-rc1).
+    // harness range stops before 0.5. Until 2026-10-05 it stopped before 0.2,
+    // until 2026-12-13 before 0.3, and until 2026-12-26 before 0.4; each line
+    // was admitted once the suite had run on it (design
+    // 2026-10-05-dsh-020-readiness, 2026-12-13-dsh-030-rc1 and
+    // 2026-12-26-dsh-040-rc1).
     expect(peerVersionMismatches(
-      { '@deepseek-ai/dsh-app-boot': '>=0.1.1-rc.2 <0.4.0-0' },
-      versions({ '@deepseek-ai/dsh-app-boot': '0.4.0-rc.1' }),
-    )).toEqual([{ spec: '@deepseek-ai/dsh-app-boot', range: '>=0.1.1-rc.2 <0.4.0-0', found: '0.4.0-rc.1' }])
+      { '@deepseek-ai/dsh-app-boot': '>=0.1.1-rc.2 <0.5.0-0' },
+      versions({ '@deepseek-ai/dsh-app-boot': '0.5.0-rc.1' }),
+    )).toEqual([{ spec: '@deepseek-ai/dsh-app-boot', range: '>=0.1.1-rc.2 <0.5.0-0', found: '0.5.0-rc.1' }])
   })
 
   it('reports a version older than the pinned prerelease', () => {
@@ -344,8 +345,8 @@ describe('peerVersionMismatches', () => {
     // nothing at all: absence is not a version violation, and the presence
     // machinery (incompatibilityMap) is what covers it.
     expect(peerVersionMismatches(DECLARED, versions({
-      '@deepseek-ai/dsh-home-paths': '0.4.0-rc.1',
-    }))).toEqual([{ spec: '@deepseek-ai/dsh-home-paths', range: '>=0.1.1-rc.2 <0.4.0-0', found: '0.4.0-rc.1' }])
+      '@deepseek-ai/dsh-home-paths': '0.5.0-rc.1',
+    }))).toEqual([{ spec: '@deepseek-ai/dsh-home-paths', range: '>=0.1.1-rc.2 <0.5.0-0', found: '0.5.0-rc.1' }])
   })
 
   it('treats a throwing resolver as no verdict rather than as a violation', () => {

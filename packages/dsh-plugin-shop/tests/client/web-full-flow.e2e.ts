@@ -90,7 +90,7 @@
  * arms were asserted by nothing, and the divergence they now pin was found
  * as an opaque 10s timeout on a host behaving exactly as designed.
  *
- * Written against harnesses 0.1.5-rc.3, 0.1.7-rc.2, 0.2.0-rc.2, 0.2.1-rc.5, 0.2.2-rc.5 and 0.3.0-rc.5:
+ * Written against harnesses 0.1.5-rc.3, 0.1.7-rc.2, 0.2.0-rc.2, 0.2.1-rc.5, 0.2.2-rc.5, 0.3.0-rc.5 and 0.4.0-rc.1:
  * the versions `.github/workflows/plugin.yml` installs globally, one per leg of
  * its `dsh` matrix, and therefore the ones every selector below was measured
  * on. The two are held together mechanically: `repo-guards.test.ts` fails the
@@ -128,7 +128,11 @@
  * - dsh's own Plugins page: `openDshPluginsPage` presses that 插件 row and
  *   waits for what the case reads there; a list dsh could not read whole is
  *   its `role="alert"` (`DSH_PLUGINS_PARTIAL`) beside a button named 重试,
- *   which it presses
+ *   which it presses. From 0.4.0-alpha.1 the page is a two-column workspace:
+ *   `openDshPluginsPage` first selects the bundle's sidebar entry — an entry
+ *   button whose accessible name is the bundle title, its package name when
+ *   it declares none — and the detail pane then carries the switch, the
+ *   `查看 <title>` replacement and the shop's `plugins.detail.actions` buttons
  * - shop panel + entry: `[data-shop-tab]`, `[data-shop-entry=<name>]`
  * - install: `[data-shop-install]` (one click, no dialog; a refused install
  *   shows `[data-shop-refused]` instead of the button); failure view: 安装失败
@@ -325,42 +329,58 @@ const DSH_PLUGINS_RETRY_MS = 15_000
  * nothing on dsh's page, so a partial list cannot fail it, and it does not
  * wait for one.
  */
-async function openDshPluginsPage(app: Page, needed: Locator, dshVersion: string): Promise<void> {
+async function openDshPluginsPage(app: Page, needed: Locator, dshVersion: string, bundle?: string): Promise<void> {
   await app.getByRole('button', { name: '插件', exact: true }).click({ timeout: 15_000 })
   const partial = app.getByRole('alert').filter({ hasText: DSH_PLUGINS_PARTIAL })
-  try {
-    await needed.or(partial).first().waitFor({ state: 'visible', timeout: DSH_PLUGINS_SETTLE_MS })
-  } catch (error) {
-    throw new Error(
-      `dsh's Plugins page showed neither what the case needs nor its partial-list alert within ${DSH_PLUGINS_SETTLE_MS} ms (openDshPluginsPage)`,
-      { cause: error },
-    )
-  }
-  let lastTimeout: unknown
-  for (let presses = 0; await partial.isVisible() || !await needed.isVisible(); presses += 1) {
-    if (presses === DSH_PLUGINS_RETRIES) {
-      const shows = await partial.isVisible() ? `"${(await partial.textContent() ?? '').trim()}"` : 'no alert, and not what the case needs'
+  /** Wait until `ready` (or the partial-list alert) shows, pressing dsh's 重试
+   * through the retries this helper allows. */
+  const settle = async (ready: Locator, what: string): Promise<void> => {
+    try {
+      await ready.or(partial).first().waitFor({ state: 'visible', timeout: DSH_PLUGINS_SETTLE_MS })
+    } catch (error) {
       throw new Error(
-        `dsh's Plugins page did not bring its list back after ${presses} presses of its 重试, each given ${DSH_PLUGINS_RETRY_MS} ms; it shows ${shows} (openDshPluginsPage)`,
-        { cause: lastTimeout },
+        `dsh's Plugins page showed neither ${what} nor its partial-list alert within ${DSH_PLUGINS_SETTLE_MS} ms (openDshPluginsPage)`,
+        { cause: error },
       )
     }
-    const caseName = expect.getState().currentTestName?.split(' > ').pop() ?? 'an unnamed case'
-    console.log(`dsh Plugins page reported a partial list; pressing 重试 (attempt ${presses + 1} of ${DSH_PLUGINS_RETRIES}, dsh ${dshVersion}) in "${caseName}"`)
-    const deadline = Date.now() + DSH_PLUGINS_RETRY_MS
-    // Never 0, which Playwright reads as no timeout at all.
-    const left = (): number => Math.max(1, deadline - Date.now())
-    try {
-      await app.getByRole('button', { name: '重试', exact: true }).click({ timeout: left() })
-      await partial.waitFor({ state: 'hidden', timeout: left() })
-      await needed.or(partial).first().waitFor({ state: 'visible', timeout: left() })
-    } catch (error) {
-      // Only this press's time running out is swallowed: the loop then reads
-      // the page again, and presses once more or fails by name above.
-      if (!(error instanceof errors.TimeoutError)) throw error
-      lastTimeout = error
+    let lastTimeout: unknown
+    for (let presses = 0; await partial.isVisible() || !await ready.isVisible(); presses += 1) {
+      if (presses === DSH_PLUGINS_RETRIES) {
+        const shows = await partial.isVisible() ? `"${(await partial.textContent() ?? '').trim()}"` : `no alert, and not ${what}`
+        throw new Error(
+          `dsh's Plugins page did not bring its list back after ${presses} presses of its 重试, each given ${DSH_PLUGINS_RETRY_MS} ms; it shows ${shows} (openDshPluginsPage)`,
+          { cause: lastTimeout },
+        )
+      }
+      const caseName = expect.getState().currentTestName?.split(' > ').pop() ?? 'an unnamed case'
+      console.log(`dsh Plugins page reported a partial list; pressing 重试 (attempt ${presses + 1} of ${DSH_PLUGINS_RETRIES}, dsh ${dshVersion}) in "${caseName}"`)
+      const deadline = Date.now() + DSH_PLUGINS_RETRY_MS
+      // Never 0, which Playwright reads as no timeout at all.
+      const left = (): number => Math.max(1, deadline - Date.now())
+      try {
+        await app.getByRole('button', { name: '重试', exact: true }).click({ timeout: left() })
+        await partial.waitFor({ state: 'hidden', timeout: left() })
+        await ready.or(partial).first().waitFor({ state: 'visible', timeout: left() })
+      } catch (error) {
+        // Only this press's time running out is swallowed: the loop then reads
+        // the page again, and presses once more or fails by name above.
+        if (!(error instanceof errors.TimeoutError)) throw error
+        lastTimeout = error
+      }
     }
   }
+  // From 0.4.0-alpha.1 the Plugins page is a two-column workspace: its list
+  // holds no bundle switch, no `查看 <title>` title button and no detail slot.
+  // The reader selects the bundle's sidebar entry first — an entry button
+  // whose accessible name is the bundle title, its package name when it
+  // declares none — and the detail pane then carries all three. `bundle`
+  // names the entry to select; older harnesses ignore it.
+  if (bundle !== undefined && gte(dshVersion, '0.4.0-alpha.1')) {
+    const entry = app.getByRole('button', { name: bundle, exact: true })
+    await settle(entry, `the sidebar entry "${bundle}"`)
+    await entry.click({ timeout: 15_000 })
+  }
+  await settle(needed, 'what the case needs')
 }
 
 /** The sidebar foot's way into Settings on this harness: a Settings button
@@ -2776,7 +2796,7 @@ describe.skipIf(!hasDsh || !hasChromium)('web full flow', () => {
         // dsh's own Plugins page shows for the package. dsh takes the package
         // out of the selection and leaves it installed.
         const dshSwitch = fresh.getByRole('switch', { name: '启用 dsh-shop-e2e-update' })
-        await openDshPluginsPage(fresh, dshSwitch, launchedDshVersion)
+        await openDshPluginsPage(fresh, dshSwitch, launchedDshVersion, 'dsh-shop-e2e-update')
         expect(await dshSwitch.getAttribute('aria-checked')).toBe('true')
         await dshSwitch.click()
         await expect.poll(selected, { timeout: 15_000 }).not.toContain('dsh-shop-e2e-update')
@@ -2834,9 +2854,17 @@ describe.skipIf(!hasDsh || !hasChromium)('web full flow', () => {
       // A card opens from its title button, which dsh names `查看 <title>`
       // (`openDetail`, the same on 0.1.7-rc.2 and 0.2.0-rc.2), and these
       // packages declare no title, so it is their name.
-      const shopCard = app.getByRole('button', { name: '查看 dsh-plugin-shop', exact: true })
-      await openDshPluginsPage(app, shopCard, launchedDshVersion)
-      await shopCard.click({ timeout: 15_000 })
+      const ownBundle = 'dsh-plugin-shop'
+      const shopCard = app.getByRole('button', {
+        name: gte(launchedDshVersion, '0.4.0-alpha.1') ? ownBundle : `查看 ${ownBundle}`,
+        exact: true,
+      })
+      if (gte(launchedDshVersion, '0.4.0-alpha.1')) {
+        await openDshPluginsPage(app, app.locator('[data-shop-open-shop]'), launchedDshVersion, ownBundle)
+      } else {
+        await openDshPluginsPage(app, shopCard, launchedDshVersion)
+        await shopCard.click({ timeout: 15_000 })
+      }
       const openShop = app.locator('[data-shop-open-shop]')
       await openShop.waitFor({ state: 'visible', timeout: 15_000 })
       expect(await openShop.textContent()).toBe(zh.openShop)
@@ -2851,9 +2879,17 @@ describe.skipIf(!hasDsh || !hasChromium)('web full flow', () => {
       // shelf opens on that plugin alone, its card expanded. The search is
       // replaced, and the category and the filter are cleared (design
       // 2026-10-16-shop-sidebar-page §7).
-      const updateCard = app.getByRole('button', { name: '查看 dsh-shop-e2e-update', exact: true })
-      await openDshPluginsPage(app, updateCard, launchedDshVersion)
-      await updateCard.click({ timeout: 15_000 })
+      const updateBundle = 'dsh-shop-e2e-update'
+      const updateCard = app.getByRole('button', {
+        name: gte(launchedDshVersion, '0.4.0-alpha.1') ? updateBundle : `查看 ${updateBundle}`,
+        exact: true,
+      })
+      if (gte(launchedDshVersion, '0.4.0-alpha.1')) {
+        await openDshPluginsPage(app, app.locator('[data-shop-view-in-shop]'), launchedDshVersion, updateBundle)
+      } else {
+        await openDshPluginsPage(app, updateCard, launchedDshVersion)
+        await updateCard.click({ timeout: 15_000 })
+      }
       const viewInShop = app.locator('[data-shop-view-in-shop]')
       await viewInShop.waitFor({ state: 'visible', timeout: 15_000 })
       expect(await viewInShop.textContent()).toBe(zh.viewInShop)

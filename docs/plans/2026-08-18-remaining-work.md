@@ -293,6 +293,22 @@ These block a real launch, not the code.
     shop's `<0.4.0-0` peers there, and its cordis and Plugins-page UI changes
     need an adaptation pass when the 0.4 line reaches rc.
     [2026-12-25-dsh-030-rc5.md](../design/2026-12-25-dsh-030-rc5.md).
+    **2026-12-26: the 0.4.0 line opens and earns its own leg.** npm now
+    serves `latest` 0.3.0-rc.5, `next` 0.4.0-rc.1 and `alpha` 0.4.0-alpha.3;
+    the 0.4.0 line ran alpha.1 (12-23), alpha.2, alpha.3 and rc.1 (all
+    12-26). The three harness peers widen to `>=0.1.1-rc.2 <0.5.0-0`. No
+    shop source changed; dsh's breaking plugin changes (Cordis `:` service
+    keys, `ctx.on` options, removed agent APIs) do not touch the shop, and
+    its exported surfaces, `PluginManager` members and `PROFILE_TEMPLATES`
+    hold. The e2e's Plugins-page navigation follows 0.4.0's two-column
+    workspace: `openDshPluginsPage` selects the bundle's sidebar entry before
+    waiting for the detail pane's switch and shop buttons. The full suite is
+    green against both 0.4.0-alpha.1 and 0.4.0-rc.1: 57 files / 2031 tests,
+    0 skipped, including 12/12 e2e and 3/3 real-install with
+    `DSH_SHOP_EXPECT_DSH` set. The CI matrix adds a `0.4.0-rc.1` leg beside
+    `0.3.0-rc.5`; published 0.9.6 still refuses 0.4.0 until a release carries
+    the widened range.
+    [2026-12-26-dsh-040-rc1.md](../design/2026-12-26-dsh-040-rc1.md).
     No open item.
 
 ## P1 — the Host half (done 2026-08-25)
