@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-shop",
-  "version": "0.9.6",
+  "version": "0.9.7",
   "description": "Browse, install, enable, and update plugins for DeepSeek Harness.",
   "icon": "./assets/icon.png",
   "keywords": [
