@@ -314,6 +314,11 @@
   by: human
   reason: "Stores each project’s session logs under its own directory. \"store\" is the verb; npm keywords are session, project-local."
 
+- name: "agent-plugin-market"
+  market: false
+  by: llm
+  reason: "Judged NOT a dsh plugin market from: Agent Hub · Multi-tenant marketplace and CLI for Agent Skills and MCP servers"
+
 - name: "aiko-dsh-market"
   market: true
   by: llm
