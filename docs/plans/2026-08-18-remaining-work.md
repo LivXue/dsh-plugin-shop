@@ -309,6 +309,7 @@ These block a real launch, not the code.
     `0.3.0-rc.5`; published 0.9.6 still refuses 0.4.0 until a release carries
     the widened range.
     [2026-12-26-dsh-040-rc1.md](../design/2026-12-26-dsh-040-rc1.md).
+    **Shipped as 0.9.7 on 2026-12-28** (npm `latest`, tag `v0.9.7`).
     No open item.
 
 ## P1 — the Host half (done 2026-08-25)
