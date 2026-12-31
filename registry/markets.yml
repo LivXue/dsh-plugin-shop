@@ -429,6 +429,11 @@
   by: llm
   reason: "Judged a dsh plugin market from: Curated plugin market for DeepSeek Harness: daily heat leaderboard, bilingual notes, side-by-side comparison, directional compatibility advice, README summaries and a local maintainer dashboard for stars, downloads and feedback."
 
+- name: "dsh-fish-shop"
+  market: false
+  by: llm
+  reason: "Judged NOT a dsh plugin market from: 小肥鱼商店：把本机消耗的 token 折算成虚拟鱼币，在侧边栏商店里兑换虚拟食物和小物。纯模拟，不涉及现实支付。"
+
 - name: "dsh-game-market"
   market: false
   by: llm
