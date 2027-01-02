@@ -829,6 +829,11 @@
   by: llm
   reason: "Judged NOT a dsh plugin market from: DSH 插件 · 刷赞噢校园集市：读帖挑重点写日报，回帖默认只落草稿（autoReply 默认关，五道硬闸）"
 
+- name: "dshfind-market"
+  market: true
+  by: llm
+  reason: "Judged a dsh plugin market from: dshfind plugin market inside DeepSeek Harness: browse and install community plugins, check which installed plugins survive a DSH upgrade, and find replacements. · dshfind 插件市场：逛插件、装插件、升级体检、找替代品。"
+
 - name: "dshhub-market"
   market: true
   by: human
